@@ -1,0 +1,59 @@
+{
+  "model_name": "Tier 4b: Blended Ensemble + OOF-CQR",
+  "version": "task5_v1.0",
+  "course": "IT4930/IT4142 Group 10",
+  "target": "Monthly IT salary [P10, P50, P90] in million VND (log-transformed training target)",
+  "intended_use": "Task 6b Streamlit interactive estimator (structured inputs + raw Vietnamese/English JD text)",
+  "feature_blocks": [
+    "A_metadata",
+    "B_company_language_OOF_TE",
+    "C_multilayer_skills_SVD12",
+    "D_safe_title_seniority"
+  ],
+  "n_features_final": 302,
+  "oof_metrics_5fold_groupkfold": {
+    "mae_m": 12.6577,
+    "mdae_m": 7.257,
+    "r2_log": 0.4506,
+    "mean_pinball_m": 4.1372,
+    "coverage_80_pct": 80.0501,
+    "mean_width_m": 39.9465,
+    "winkler_80_m": 60.8267,
+    "crossing_rate_pct": 0.0
+  },
+  "wave2_oot_metrics": {
+    "n": 164.0,
+    "mae_m": 10.797,
+    "rmse_m": 15.1802,
+    "mdae_m": 7.832,
+    "mape_pct": 35.3561,
+    "mae_log": 0.3081,
+    "rmse_log": 0.3956,
+    "r2_log": 0.4338,
+    "r2_m": 0.402,
+    "pinball_p10_m": 1.9718,
+    "pinball_p50_m": 5.3985,
+    "pinball_p90_m": 3.3689,
+    "mean_pinball_m": 3.5797,
+    "coverage_80_pct": 81.7073,
+    "mean_width_m": 43.2895,
+    "median_width_m": 40.7116,
+    "winkler_80_m": 53.4073,
+    "crossing_rate_pct": 0.0,
+    "baseline_mae_m": 13.7564
+  },
+  "api_usage": {
+    "class": "src.task5.predictor_api.SalaryIntervalPredictor",
+    "methods": [
+      "predict_from_structured",
+      "predict_from_raw_jd"
+    ],
+    "mean_latency_ms": 20.9,
+    "stateless": true
+  },
+  "limitations": [
+    "Salary listings over-represent ITviec (64.6%) and disclosed ranges vs negotiable postings.",
+    "Errors widen above 70-80M VND/month where equity/bonus/foreign currency variance increases.",
+    "Skill importance reflects controlled associations in disclosed JDs, not causal wage effects."
+  ]
+}

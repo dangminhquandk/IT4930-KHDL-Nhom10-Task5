@@ -1,0 +1,1199 @@
+﻿stt,job_uid,site,role_group,level_norm,city3,salary_mid_m,pred_p10_m,pred_p50_m,pred_p90_m,interval_width_m,is_covered_80,baseline_p10_m,baseline_p50_m,baseline_p90_m
+4,vietnamworks:2111557,vietnamworks,data_analyst_bi,unknown,Hà Nội,37.5,17.0,28.72,48.03,31.03,1,14.0,20.0,26.25
+5,vietnamworks:2111569,vietnamworks,system_network,senior,Hà Nội,31.25,24.22,38.54,66.47,42.24,1,25.0,37.5,70.59
+6,vietnamworks:2107428,vietnamworks,devops_cloud,senior,Hà Nội,50.0,22.1,34.98,61.82,39.72,1,35.0,37.5,59.51
+7,vietnamworks:2113581,vietnamworks,other,senior,Hồ Chí Minh,47.52,17.52,33.48,71.24,53.73,1,26.25,42.5,81.25
+9,vietnamworks:2109185,vietnamworks,pm_po,manager,Hồ Chí Minh,170.0,22.81,39.45,75.49,52.68,0,26.09,37.5,50.04
+11,vietnamworks:2117983,vietnamworks,frontend,unknown,Hà Nội,24.0,15.66,24.01,41.02,25.36,1,19.73,50.0,63.1
+12,vietnamworks:2117981,vietnamworks,business_analyst,unknown,Hà Nội,30.0,16.04,24.76,39.38,23.34,1,26.32,28.0,32.7
+13,vietnamworks:2117977,vietnamworks,pm_po,unknown,Hà Nội,45.0,19.5,35.78,58.66,39.16,1,19.5,42.5,66.25
+14,vietnamworks:2117942,vietnamworks,qa_tester,unknown,Hà Nội,30.0,17.18,26.22,43.98,26.8,1,16.58,31.25,60.97
+15,vietnamworks:2117937,vietnamworks,other,lead,Hà Nội,57.5,20.27,34.39,53.27,33.01,0,32.58,53.03,112.5
+16,vietnamworks:2117928,vietnamworks,other,manager,Hà Nội,57.5,24.07,43.35,68.91,44.84,1,30.84,42.5,64.93
+18,vietnamworks:2111719,vietnamworks,other,unknown,Hà Nội,33.75,18.21,26.58,46.15,27.94,1,14.87,27.5,55.93
+21,vietnamworks:2117713,vietnamworks,other,unknown,Hà Nội,55.0,15.2,25.87,50.93,35.74,0,15.1,27.5,51.73
+24,vietnamworks:2117692,vietnamworks,qa_tester,unknown,Hà Nội,29.2,16.99,27.8,46.24,29.25,1,16.58,31.25,60.97
+28,vietnamworks:2108190,vietnamworks,security,unknown,Hồ Chí Minh,41.25,22.54,36.77,67.84,45.29,1,13.79,37.5,44.98
+34,vietnamworks:2093670,vietnamworks,security,unknown,Tỉnh khác / nhiều tỉnh,14.0,16.46,26.89,40.96,24.51,0,18.78,42.5,50.31
+45,vietnamworks:2115502,vietnamworks,system_network,unknown,Tỉnh khác / nhiều tỉnh,17.5,15.75,23.23,41.23,25.48,1,15.79,32.5,61.69
+54,vietnamworks:2111954,vietnamworks,pm_po,unknown,Hà Nội,40.0,22.44,36.24,61.0,38.57,1,19.5,42.5,66.25
+56,vietnamworks:2111956,vietnamworks,other,unknown,Hà Nội,50.0,18.77,33.4,57.5,38.72,1,15.1,27.5,51.73
+57,vietnamworks:2117946,vietnamworks,other,unknown,Hà Nội,65.0,18.75,29.25,43.47,24.72,0,15.1,27.5,51.73
+58,vietnamworks:2117897,vietnamworks,other,unknown,Hồ Chí Minh,25.0,16.01,29.16,54.74,38.74,1,17.29,31.12,55.52
+62,vietnamworks:2117812,vietnamworks,other,unknown,Hồ Chí Minh,30.0,20.83,35.83,65.54,44.72,1,16.87,27.5,61.76
+65,vietnamworks:2113965,vietnamworks,system_network,unknown,Hà Nội,13.5,15.79,23.7,42.64,26.85,0,16.29,28.75,58.24
+66,vietnamworks:2117784,vietnamworks,other,unknown,Hồ Chí Minh,27.5,18.12,29.37,47.58,29.46,1,16.87,27.5,61.76
+67,vietnamworks:2117794,vietnamworks,other,unknown,Hồ Chí Minh,42.5,18.86,30.3,52.35,33.49,1,16.87,27.5,61.76
+89,vietnamworks:2114144,vietnamworks,backend,unknown,Hà Nội,37.5,18.35,27.3,46.1,27.75,1,20.45,37.75,60.0
+94,vietnamworks:2110671,vietnamworks,erp,unknown,Hà Nội,43.75,18.75,30.02,59.56,40.81,1,16.73,20.0,36.24
+99,vietnamworks:2110327,vietnamworks,data_scientist_ai,unknown,Hà Nội,35.0,19.83,32.05,66.12,46.29,1,20.47,35.0,112.5
+101,vietnamworks:2110213,vietnamworks,backend,unknown,Hà Nội,35.0,17.37,30.8,60.97,43.6,1,22.29,37.75,60.0
+102,vietnamworks:2107094,vietnamworks,other,unknown,Hà Nội,22.0,16.29,26.24,40.42,24.12,1,17.29,31.12,55.52
+107,vietnamworks:2115575,vietnamworks,other,manager,Hồ Chí Minh,50.0,24.03,37.34,63.81,39.78,1,27.4,39.25,62.5
+111,vietnamworks:2105576,vietnamworks,qa_tester,unknown,Hà Nội,31.25,19.65,29.23,50.05,30.4,1,21.46,29.17,32.41
+113,vietnamworks:2114901,vietnamworks,other,unknown,Hà Nội,68.75,19.23,36.3,68.58,49.35,0,15.1,27.5,51.73
+116,vietnamworks:2107313,vietnamworks,data_scientist_ai,unknown,Hà Nội,130.0,20.72,32.96,63.84,43.11,0,18.4,35.0,112.5
+117,vietnamworks:2112432,vietnamworks,other,unknown,Hồ Chí Minh,32.2,15.64,25.71,40.51,24.87,1,14.87,27.5,55.93
+129,vietnamworks:2105761,vietnamworks,other,unknown,Hà Nội,27.08,15.56,26.25,42.75,27.19,1,17.29,31.12,55.52
+138,vietnamworks:2105661,vietnamworks,pm_po,unknown,Hà Nội,27.5,18.47,31.66,59.57,41.1,1,19.5,42.5,66.25
+143,vietnamworks:2105574,vietnamworks,embedded,unknown,Hà Nội,35.62,23.08,34.79,54.49,31.41,1,21.21,37.5,54.22
+145,vietnamworks:2112454,vietnamworks,other,unknown,Hồ Chí Minh,40.5,22.49,36.54,61.18,38.7,1,16.87,27.5,61.76
+150,vietnamworks:2111440,vietnamworks,other,unknown,Tỉnh khác / nhiều tỉnh,15.5,13.21,20.11,36.43,23.22,1,15.0,27.5,55.0
+155,vietnamworks:2097376,vietnamworks,other,unknown,Hà Nội,22.5,15.25,27.05,44.58,29.34,1,15.1,27.5,51.73
+165,vietnamworks:2107031,vietnamworks,other,unknown,Hà Nội,40.0,19.36,29.45,49.04,29.68,1,15.1,27.5,51.73
+168,vietnamworks:2111955,vietnamworks,business_analyst,unknown,Hà Nội,37.5,20.91,36.12,62.89,41.98,1,26.32,28.0,32.7
+170,vietnamworks:2111921,vietnamworks,business_analyst,unknown,Hà Nội,50.0,18.65,27.01,40.8,22.14,0,26.32,28.0,32.7
+175,vietnamworks:2108713,vietnamworks,other,senior,Hồ Chí Minh,100.0,30.93,52.38,104.17,73.25,1,24.37,42.5,84.32
+184,vietnamworks:2108683,vietnamworks,data_engineer,unknown,Hà Nội,80.0,22.14,34.43,58.93,36.79,0,21.05,27.47,45.99
+200,vietnamworks:2117109,vietnamworks,system_network,unknown,Hà Nội,32.0,15.73,25.47,41.32,25.59,1,15.79,32.5,61.69
+203,vietnamworks:2095514,vietnamworks,business_analyst,manager,Hà Nội,37.5,21.11,31.11,49.47,28.36,1,25.0,28.85,42.77
+210,vietnamworks:2107886,vietnamworks,pm_po,senior,Hà Nội,35.0,22.43,33.56,54.33,31.9,1,30.91,43.75,63.6
+216,vietnamworks:2097286,vietnamworks,data_engineer,unknown,Hà Nội,40.0,16.85,24.0,39.94,23.08,0,21.05,27.47,45.99
+217,vietnamworks:2097288,vietnamworks,system_network,unknown,Hà Nội,16.0,12.67,23.49,37.43,24.76,1,16.29,28.75,58.24
+221,vietnamworks:2114433,vietnamworks,other,director,Tỉnh khác / nhiều tỉnh,87.5,24.27,44.7,75.9,51.63,0,15.5,31.25,75.0
+222,vietnamworks:2110321,vietnamworks,data_scientist_ai,senior,Hà Nội,49.0,20.54,33.69,66.37,45.83,1,31.25,35.0,112.5
+224,vietnamworks:2110333,vietnamworks,backend,middle,Hà Nội,38.0,18.45,31.62,51.55,33.1,1,22.3,35.0,57.22
+226,vietnamworks:2110303,vietnamworks,data_scientist_ai,unknown,Hà Nội,35.0,20.06,32.96,67.58,47.52,1,20.47,35.0,112.5
+233,vietnamworks:2112499,vietnamworks,business_analyst,middle,Hà Nội,18.5,18.3,28.92,45.58,27.28,1,25.0,28.85,42.77
+234,vietnamworks:2112397,vietnamworks,devops_cloud,unknown,Hà Nội,21.25,17.93,27.75,44.1,26.18,1,21.25,35.0,53.7
+241,vietnamworks:2098450,vietnamworks,business_analyst,unknown,Hà Nội,25.0,16.73,26.61,38.04,21.3,1,26.32,28.0,32.7
+250,vietnamworks:2115310,vietnamworks,other,lead,Hà Nội,20.0,15.7,29.92,46.72,31.01,1,32.58,53.03,112.5
+259,vietnamworks:2105461,vietnamworks,qa_tester,senior,Hồ Chí Minh,35.0,19.83,34.52,55.1,35.26,1,31.25,32.5,39.49
+265,vietnamworks:2114324,vietnamworks,other,unknown,Hà Nội,52.5,19.04,32.83,58.84,39.8,1,16.87,27.5,61.76
+266,vietnamworks:2097400,vietnamworks,data_engineer,unknown,Hà Nội,26.5,17.39,25.41,38.71,21.33,1,21.05,27.47,45.99
+267,vietnamworks:2097379,vietnamworks,other,unknown,Hà Nội,22.5,15.35,22.71,38.46,23.11,1,15.1,27.5,51.73
+282,vietnamworks:2117703,vietnamworks,security,unknown,Hà Nội,37.5,16.78,27.61,45.53,28.75,1,18.78,42.5,50.31
+283,vietnamworks:2117701,vietnamworks,qa_tester,unknown,Hà Nội,29.17,15.78,26.08,40.75,24.97,1,16.58,31.25,60.97
+285,vietnamworks:2117698,vietnamworks,data_engineer,unknown,Hà Nội,37.5,14.35,23.53,37.47,23.11,0,21.05,27.47,45.99
+287,vietnamworks:2117661,vietnamworks,other,unknown,Hà Nội,11.5,11.23,20.27,37.15,25.92,1,17.29,31.12,55.52
+289,vietnamworks:2117559,vietnamworks,qa_tester,unknown,Hà Nội,31.25,20.72,32.03,53.61,32.88,1,25.89,29.17,30.37
+301,vietnamworks:2108771,vietnamworks,other,unknown,Tỉnh khác / nhiều tỉnh,75.0,20.59,34.51,64.28,43.69,0,15.0,27.5,55.0
+316,vietnamworks:2110931,vietnamworks,pm_po,unknown,Hà Nội,16.25,18.64,30.57,53.45,34.82,0,21.88,37.5,66.25
+317,vietnamworks:2117227,vietnamworks,other,unknown,Hà Nội,25.0,20.58,30.65,52.46,31.88,1,17.29,31.12,55.52
+318,vietnamworks:2092071,vietnamworks,system_network,senior,Hà Nội,14.38,15.06,24.11,42.3,27.24,0,25.0,37.5,70.59
+327,vietnamworks:2110161,vietnamworks,data_analyst_bi,unknown,Hồ Chí Minh,18.75,18.7,26.46,46.23,27.53,1,13.84,20.0,37.55
+333,vietnamworks:2109513,vietnamworks,other,unknown,Hồ Chí Minh,32.5,18.25,29.85,48.71,30.46,1,15.1,27.5,51.73
+340,vietnamworks:2097390,vietnamworks,business_analyst,unknown,Hà Nội,28.5,14.23,23.91,38.63,24.4,1,26.32,28.0,32.7
+343,vietnamworks:2089049,vietnamworks,other,senior,Hà Nội,31.25,22.5,36.44,68.53,46.02,1,26.25,42.5,81.25
+345,vietnamworks:2092920,vietnamworks,business_analyst,unknown,Hà Nội,30.0,16.12,25.62,40.78,24.66,1,25.73,28.85,39.23
+346,vietnamworks:2109889,vietnamworks,other,manager,Tỉnh khác / nhiều tỉnh,106.25,20.99,37.35,71.6,50.6,0,27.4,39.25,62.5
+350,vietnamworks:2106177,vietnamworks,backend,senior,Hồ Chí Minh,43.75,20.83,33.8,53.78,32.94,1,32.23,41.25,112.5
+360,vietnamworks:2103755,vietnamworks,erp,director,Hồ Chí Minh,55.0,23.45,39.74,67.28,43.83,1,15.4,21.0,36.6
+370,vietnamworks:2099361,vietnamworks,data_analyst_bi,unknown,Hà Nội,37.5,14.06,21.17,35.77,21.72,0,14.0,20.0,37.5
+377,vietnamworks:2091726,vietnamworks,business_analyst,unknown,Hồ Chí Minh,40.0,19.54,30.3,47.84,28.3,1,25.0,30.0,37.5
+379,vietnamworks:2097396,vietnamworks,qa_tester,unknown,Hà Nội,27.5,14.85,21.26,36.43,21.57,1,16.58,31.25,60.97
+386,vietnamworks:2117840,vietnamworks,other,unknown,Hà Nội,31.25,18.44,31.29,52.37,33.93,1,14.87,27.5,55.93
+391,vietnamworks:2117697,vietnamworks,qa_tester,unknown,Hà Nội,29.17,15.18,25.97,39.73,24.56,1,16.58,31.25,60.97
+392,vietnamworks:2117696,vietnamworks,business_analyst,unknown,Hà Nội,29.2,16.53,25.28,37.45,20.92,1,26.32,28.0,32.7
+393,vietnamworks:2117694,vietnamworks,devops_cloud,unknown,Hà Nội,29.2,17.5,25.49,40.97,23.47,1,21.25,35.0,58.75
+406,vietnamworks:2116707,vietnamworks,data_scientist_ai,unknown,Hà Nội,21.0,22.99,36.83,65.95,42.96,0,28.75,35.0,112.5
+407,vietnamworks:2110677,vietnamworks,embedded,unknown,Hồ Chí Minh,31.25,15.67,26.09,42.99,27.31,1,24.21,34.67,46.39
+409,vietnamworks:2116734,vietnamworks,system_network,unknown,Hà Nội,24.0,14.74,25.22,39.96,25.22,1,15.79,32.5,61.69
+414,vietnamworks:2109856,vietnamworks,data_analyst_bi,unknown,Tỉnh khác / nhiều tỉnh,14.0,13.44,21.49,37.59,24.15,1,14.32,22.91,37.5
+419,vietnamworks:2098492,vietnamworks,data_engineer,middle,Hà Nội,36.0,17.41,27.09,44.24,26.83,1,20.8,37.5,57.45
+421,vietnamworks:2112538,vietnamworks,other,manager,Hà Nội,32.5,19.57,34.55,64.48,44.9,1,30.84,42.5,64.93
+426,vietnamworks:2112532,vietnamworks,fullstack,middle,Hà Nội,22.5,22.61,34.88,57.71,35.1,0,28.75,38.0,80.6
+430,vietnamworks:2115366,vietnamworks,other,manager,Hà Nội,31.25,15.99,29.48,53.09,37.1,1,30.84,42.5,64.93
+453,vietnamworks:2112283,vietnamworks,business_analyst,junior,Hà Nội,14.5,15.21,23.17,37.32,22.1,0,24.24,30.0,44.57
+465,vietnamworks:2108475,vietnamworks,other,unknown,Đà Nẵng,81.25,21.65,42.32,83.29,61.64,1,17.29,31.12,55.52
+471,vietnamworks:2109787,vietnamworks,business_analyst,unknown,Hồ Chí Minh,30.0,17.61,28.12,42.37,24.76,1,25.0,28.5,38.98
+472,vietnamworks:2105874,vietnamworks,other,unknown,Tỉnh khác / nhiều tỉnh,21.25,10.31,16.27,33.34,23.03,1,14.87,27.5,55.93
+486,vietnamworks:2117699,vietnamworks,mobile,unknown,Hà Nội,29.17,15.44,24.03,40.15,24.71,1,17.5,28.5,43.75
+487,vietnamworks:2100708,vietnamworks,other,unknown,Tỉnh khác / nhiều tỉnh,13.75,14.9,21.85,39.07,24.16,0,17.29,31.12,55.52
+497,vietnamworks:2117446,vietnamworks,embedded,unknown,Hà Nội,17.71,18.61,31.12,51.79,33.18,0,21.21,37.5,54.22
+498,vietnamworks:2117441,vietnamworks,backend,unknown,Hà Nội,17.71,19.34,30.85,49.99,30.65,0,22.5,37.5,60.0
+500,vietnamworks:2111301,vietnamworks,erp,unknown,Hà Nội,31.25,17.77,27.48,47.84,30.07,1,16.29,20.5,40.72
+502,vietnamworks:2117193,vietnamworks,pm_po,senior,Hà Nội,130.0,29.48,49.46,91.39,61.91,0,33.48,43.75,58.75
+507,vietnamworks:2114153,vietnamworks,pm_po,unknown,Hà Nội,18.5,20.3,32.53,51.28,30.98,0,23.75,43.75,66.25
+509,vietnamworks:2117153,vietnamworks,qa_tester,unknown,Hà Nội,14.0,17.25,26.16,38.86,21.61,0,25.89,29.17,30.37
+520,vietnamworks:2106858,vietnamworks,business_analyst,unknown,Hà Nội,30.0,15.89,26.01,41.48,25.59,1,26.32,28.0,32.7
+524,vietnamworks:2113466,vietnamworks,other,unknown,Hà Nội,35.0,14.43,22.26,38.1,23.67,1,16.87,27.5,61.76
+532,vietnamworks:2116495,vietnamworks,other,unknown,Hồ Chí Minh,11.0,12.56,21.07,40.51,27.95,0,15.1,27.5,51.73
+537,vietnamworks:2098769,vietnamworks,qa_tester,unknown,Hà Nội,45.0,20.02,32.87,58.47,38.45,1,25.89,29.17,30.37
+538,vietnamworks:2106828,vietnamworks,other,unknown,Hà Nội,10.5,13.95,24.96,49.41,35.46,0,16.87,27.5,61.76
+547,vietnamworks:2106857,vietnamworks,backend,senior,Hà Nội,40.0,18.73,29.55,48.78,30.04,1,33.75,50.0,84.7
+550,vietnamworks:2115735,vietnamworks,other,unknown,Hồ Chí Minh,15.0,14.45,26.22,45.54,31.09,1,16.87,27.5,61.76
+560,vietnamworks:2111853,vietnamworks,other,unknown,Hà Nội,27.5,15.81,26.77,40.97,25.15,1,15.1,27.5,51.73
+576,vietnamworks:2110805,vietnamworks,business_analyst,unknown,Hà Nội,27.5,17.11,29.06,43.98,26.87,1,25.0,30.0,37.5
+602,vietnamworks:2111773,vietnamworks,data_analyst_bi,senior,Hồ Chí Minh,20.0,15.4,27.88,42.62,27.22,1,27.98,40.0,78.75
+607,vietnamworks:2110829,vietnamworks,erp,unknown,Hà Nội,20.0,16.14,23.75,42.42,26.27,1,16.29,20.5,40.72
+612,vietnamworks:2108501,vietnamworks,other,senior,Hà Nội,81.25,25.39,43.31,77.01,51.62,0,26.25,42.5,75.0
+617,vietnamworks:2107111,vietnamworks,business_analyst,unknown,Hà Nội,27.5,19.67,31.59,54.91,35.24,1,25.0,30.0,37.5
+618,vietnamworks:2107108,vietnamworks,business_analyst,unknown,Hà Nội,27.5,19.07,28.92,46.34,27.27,1,25.0,30.0,37.5
+624,vietnamworks:2106760,vietnamworks,other,senior,Hồ Chí Minh,50.0,22.48,36.37,69.62,47.13,1,24.37,42.5,84.32
+634,vietnamworks:2109346,vietnamworks,backend,unknown,Hà Nội,30.0,19.28,32.53,55.73,36.45,1,20.25,36.87,60.0
+646,vietnamworks:2115859,vietnamworks,backend,unknown,Hồ Chí Minh,25.0,22.0,35.31,60.5,38.5,1,20.45,37.75,60.0
+647,vietnamworks:2092943,vietnamworks,business_analyst,unknown,Hà Nội,25.0,17.67,26.79,40.82,23.16,1,26.32,28.0,32.7
+648,vietnamworks:2098272,vietnamworks,frontend,unknown,Hà Nội,68.75,17.93,29.48,48.42,30.49,0,20.0,50.0,58.75
+650,vietnamworks:2112756,vietnamworks,other,junior,Hồ Chí Minh,16.0,15.92,29.53,53.46,37.54,1,17.87,31.72,73.07
+653,vietnamworks:2101291,vietnamworks,business_analyst,senior,Hồ Chí Minh,25.0,27.4,45.89,85.06,57.66,0,27.98,38.0,67.2
+658,vietnamworks:2115479,vietnamworks,data_engineer,senior,Hồ Chí Minh,37.5,24.54,39.09,72.32,47.78,1,27.11,38.99,46.77
+667,vietnamworks:2113933,vietnamworks,fullstack,unknown,Hà Nội,28.75,22.17,35.05,54.87,32.7,1,24.14,37.5,64.82
+674,vietnamworks:2097653,vietnamworks,business_analyst,unknown,Hà Nội,28.5,18.16,28.85,45.06,26.9,1,25.0,30.0,37.5
+680,vietnamworks:2110180,vietnamworks,other,unknown,Hà Nội,31.25,24.47,37.66,64.42,39.95,1,15.0,27.5,55.0
+683,vietnamworks:2109245,vietnamworks,backend,unknown,Hồ Chí Minh,27.5,21.25,34.28,49.09,27.84,1,20.25,36.87,60.0
+694,vietnamworks:2106066,vietnamworks,qa_tester,unknown,Hà Nội,28.75,19.12,29.54,48.33,29.2,1,21.46,29.18,32.41
+697,vietnamworks:2105873,vietnamworks,other,unknown,Tỉnh khác / nhiều tỉnh,21.25,17.08,25.54,44.37,27.29,1,14.87,27.5,55.93
+706,vietnamworks:2100819,vietnamworks,other,manager,Hồ Chí Minh,62.5,15.63,33.27,67.67,52.04,1,29.89,42.5,63.7
+726,vietnamworks:2112627,vietnamworks,frontend,middle,Hà Nội,22.5,17.47,26.36,41.95,24.49,1,20.0,41.25,57.24
+728,vietnamworks:2110864,vietnamworks,other,unknown,Hà Nội,27.5,15.1,24.92,45.52,30.42,1,15.0,27.5,55.0
+736,vietnamworks:2109591,vietnamworks,data_analyst_bi,unknown,Hồ Chí Minh,12.5,14.42,23.39,38.89,24.48,0,14.0,26.25,37.5
+738,vietnamworks:2108726,vietnamworks,other,unknown,Hồ Chí Minh,48.75,14.78,23.56,43.47,28.69,0,15.0,27.5,55.0
+748,vietnamworks:2105712,vietnamworks,business_analyst,senior,Hồ Chí Minh,30.0,16.7,27.97,44.82,28.12,1,26.72,34.91,74.43
+754,vietnamworks:2108816,vietnamworks,business_analyst,unknown,Hà Nội,23.75,17.14,26.79,42.33,25.19,1,25.73,28.85,39.23
+755,vietnamworks:2118066,vietnamworks,data_analyst_bi,senior,Hồ Chí Minh,28.75,16.61,26.31,40.82,24.21,1,27.98,40.0,78.75
+759,vietnamworks:2103892,vietnamworks,pm_po,unknown,Hà Nội,37.5,20.24,33.9,53.04,32.8,1,21.88,37.5,66.25
+760,vietnamworks:2102736,vietnamworks,system_network,unknown,Hồ Chí Minh,21.25,14.3,21.67,36.01,21.72,1,15.79,28.75,56.25
+761,vietnamworks:2118221,vietnamworks,pm_po,senior,Hồ Chí Minh,37.5,18.72,30.11,54.22,35.51,1,29.4,43.75,64.72
+762,vietnamworks:2118169,vietnamworks,other,unknown,Hà Nội,33.75,17.87,28.26,48.62,30.75,1,14.87,27.5,55.93
+763,vietnamworks:2118191,vietnamworks,embedded,unknown,Hà Nội,33.75,20.62,31.66,51.43,30.81,1,21.21,37.5,54.22
+766,vietnamworks:2118266,vietnamworks,data_engineer,junior,Hồ Chí Minh,17.5,13.59,23.32,39.57,25.99,1,25.64,36.74,49.25
+767,vietnamworks:2118281,vietnamworks,backend,unknown,Hồ Chí Minh,20.0,15.07,26.55,49.64,34.58,1,22.29,37.75,60.0
+780,vietnamworks:2118921,vietnamworks,data_engineer,unknown,Hồ Chí Minh,23.75,19.23,29.87,45.07,25.84,1,22.52,32.5,57.16
+782,vietnamworks:2118377,vietnamworks,business_analyst,senior,Tỉnh khác / nhiều tỉnh,69.5,22.01,40.04,65.18,43.18,0,27.0,32.5,56.19
+814,vietnamworks:2119566,vietnamworks,other,unknown,Tỉnh khác / nhiều tỉnh,60.42,16.1,27.32,43.34,27.24,0,14.87,27.5,55.93
+816,vietnamworks:2119272,vietnamworks,system_network,unknown,Hà Nội,20.0,14.34,20.85,38.15,23.81,1,15.79,32.5,61.69
+818,vietnamworks:2119270,vietnamworks,other,unknown,Hồ Chí Minh,33.75,13.96,23.64,44.89,30.93,1,15.0,27.5,55.0
+819,vietnamworks:2118732,vietnamworks,other,senior,Hà Nội,50.0,31.24,51.07,102.29,71.05,1,24.37,42.5,84.32
+848,vietnamworks:2119934,vietnamworks,erp,senior,Hà Nội,31.25,20.91,33.75,58.76,37.85,1,23.91,43.75,71.09
+857,vietnamworks:2118541,vietnamworks,pm_po,senior,Hồ Chí Minh,43.75,27.81,44.35,88.24,60.42,1,32.5,43.75,61.73
+861,vietnamworks:2120433,vietnamworks,other,unknown,Hà Nội,27.5,12.19,21.57,37.74,25.55,1,17.29,31.12,55.52
+872,vietnamworks:2120588,vietnamworks,other,unknown,Tỉnh khác / nhiều tỉnh,18.75,14.16,23.97,40.3,26.15,1,14.87,27.5,55.93
+880,vietnamworks:2104725,vietnamworks,system_network,lead,Hà Nội,40.0,24.97,43.23,70.45,45.48,1,16.0,30.98,57.49
+894,vietnamworks:2120295,vietnamworks,mobile,senior,Hồ Chí Minh,68.75,19.45,33.98,55.86,36.4,0,25.0,37.5,70.59
+916,vietnamworks:2120814,vietnamworks,other,unknown,Hà Nội,17.5,14.66,21.97,38.64,23.98,1,16.87,27.5,61.76
+917,vietnamworks:2120757,vietnamworks,other,unknown,Hà Nội,19.0,13.88,20.61,37.87,23.99,1,16.87,27.5,61.76
+921,vietnamworks:2120915,vietnamworks,other,unknown,Hà Nội,17.5,15.22,25.95,41.44,26.22,1,15.1,27.5,51.73
+925,vietnamworks:2121353,vietnamworks,system_network,senior,Hà Nội,43.75,23.04,38.66,69.79,46.76,1,25.0,37.5,70.59
+935,vietnamworks:2121346,vietnamworks,security,junior,Hà Nội,18.75,18.33,28.42,45.11,26.78,1,14.58,39.92,70.86
+946,vietnamworks:2121800,vietnamworks,qa_tester,unknown,Hà Nội,22.5,14.49,22.71,36.37,21.88,1,16.58,31.25,60.97
+947,vietnamworks:2121812,vietnamworks,other,unknown,Hà Nội,40.0,18.75,31.29,51.97,33.22,1,15.1,27.5,51.73
+979,vietnamworks:2123028,vietnamworks,data_engineer,unknown,Hồ Chí Minh,31.25,19.57,29.26,53.49,33.92,1,23.05,33.73,53.46
+1004,vietnamworks:2122516,vietnamworks,other,unknown,Hà Nội,22.5,16.39,27.21,41.17,24.78,1,15.0,27.5,55.0
+1014,vietnamworks:2122640,vietnamworks,other,unknown,Hồ Chí Minh,31.0,16.58,29.0,58.78,42.2,1,15.1,27.5,51.73
+1015,vietnamworks:2122579,vietnamworks,other,unknown,Hà Nội,17.5,13.43,21.01,35.31,21.88,1,15.1,27.5,51.73
+1022,vietnamworks:2122598,vietnamworks,system_network,unknown,Hà Nội,32.5,15.99,23.82,37.8,21.8,1,16.29,28.75,58.24
+1023,vietnamworks:2122536,vietnamworks,erp,unknown,Hà Nội,23.0,16.75,26.86,47.64,30.89,1,16.73,20.0,36.24
+1029,vietnamworks:2122143,vietnamworks,game,unknown,Hà Nội,28.12,17.08,27.71,46.95,29.87,1,16.0,29.17,48.75
+1032,vietnamworks:2123291,vietnamworks,other,unknown,Tỉnh khác / nhiều tỉnh,18.75,17.24,31.86,62.63,45.39,1,15.1,27.5,51.73
+1033,vietnamworks:2123265,vietnamworks,erp,unknown,Tỉnh khác / nhiều tỉnh,40.0,21.12,35.61,68.47,47.35,1,15.79,20.49,39.55
+1045,vietnamworks:2122070,vietnamworks,pm_po,senior,Hồ Chí Minh,27.5,25.48,40.34,63.8,38.31,1,33.48,43.75,58.75
+1050,vietnamworks:2122079,vietnamworks,other,senior,Hồ Chí Minh,25.0,21.18,34.05,52.71,31.53,1,26.25,42.5,81.25
+1053,itviec:https://itviec.com/it-jobs/project-manager-transformation-division-ngan-hang-tmcp-sai-gon-ha-noi-shb-3242,itviec,pm_po,unknown,Hà Nội,43.75,24.72,40.77,65.79,41.08,1,23.75,43.75,75.0
+1054,itviec:https://itviec.com/it-jobs/all-levels-fullstack-dev-cloud-ci-cd-vietlink-3351,itviec,fullstack,unknown,Hồ Chí Minh,43.75,29.55,50.66,99.15,69.6,1,28.75,36.87,99.62
+1057,itviec:https://itviec.com/it-jobs/c-rust-software-engineer-vsec-4350,itviec,other,unknown,Hà Nội,28.75,17.7,32.96,62.92,45.22,1,26.25,39.92,75.0
+1058,itviec:https://itviec.com/it-jobs/senior-system-architect-distributed-systems-solarbk-3417,itviec,other,senior,Hồ Chí Minh,75.0,26.8,42.58,89.13,62.33,1,26.25,42.5,75.0
+1059,itviec:https://itviec.com/it-jobs/mobile-community-design-system-architect-android-ios-gotymex-0521,itviec,mobile,unknown,Hồ Chí Minh,16.25,20.18,42.31,90.43,70.25,0,23.75,37.5,75.0
+1060,itviec:https://itviec.com/it-jobs/middle-frontend-developer-react-next-js-cong-ty-co-phan-dev-fromvietnam-1414,itviec,frontend,middle,Hà Nội,21.25,19.84,32.02,57.9,38.05,1,26.37,37.5,68.75
+1061,itviec:https://itviec.com/it-jobs/senior-database-developer-sql-server-titan-dms-1207,itviec,data_engineer,senior,Hồ Chí Minh,32.5,31.16,49.19,89.15,57.99,1,35.29,42.5,62.95
+1062,itviec:https://itviec.com/it-jobs/api-integration-engineer-core-banking-hdbank-2514,itviec,other,unknown,Hồ Chí Minh,37.5,24.92,44.51,78.78,53.87,1,25.47,39.92,75.0
+1064,itviec:https://itviec.com/it-jobs/middle-backend-developer-nestjs-cong-ty-tnhh-skydev-4851,itviec,backend,middle,Hồ Chí Minh,20.0,27.36,40.69,65.63,38.27,0,28.75,41.25,58.75
+1065,itviec:https://itviec.com/it-jobs/manual-qa-tester-qc-workbuddy-3042,itviec,qa_tester,unknown,Hồ Chí Minh,31.25,21.36,31.88,54.6,33.24,1,22.5,36.25,62.5
+1066,itviec:https://itviec.com/it-jobs/senior-backend-engineer-timo-3956,itviec,backend,senior,Hồ Chí Minh,112.5,34.49,57.9,107.78,73.28,0,33.75,50.0,112.5
+1067,itviec:https://itviec.com/it-jobs/technical-service-desk-agent-japanese-speaker-accenture-0032,itviec,other,unknown,Hồ Chí Minh,46.25,18.62,31.14,61.71,43.09,1,25.99,39.92,75.0
+1069,itviec:https://itviec.com/it-jobs/all-level-ai-engineer-computer-vision-nlp-llm-mb-bank-3528,itviec,data_scientist_ai,unknown,Hồ Chí Minh,35.0,17.42,36.24,98.66,81.24,1,28.75,35.0,112.5
+1070,itviec:https://itviec.com/it-jobs/cv-cvcc-phat-trien-he-thong-quan-tri-tai-chinh-k-cntt-pvcombank-0130,itviec,other,senior,Hà Nội,26.25,23.97,34.92,59.31,35.33,1,25.22,49.0,96.75
+1072,itviec:https://itviec.com/it-jobs/technical-product-owner-ol-vietnam-3558,itviec,pm_po,unknown,Hồ Chí Minh,43.75,27.91,49.1,90.02,62.12,1,23.75,43.75,67.91
+1073,itviec:https://itviec.com/it-jobs/senior-developer-cube-system-viet-nam-4325,itviec,other,senior,Hồ Chí Minh,31.25,24.77,34.65,57.67,32.9,1,26.25,42.5,75.0
+1074,itviec:https://itviec.com/it-jobs/data-engineer-english-required-ho-chi-minh-ha-noi-fullerton-health-5950,itviec,data_engineer,unknown,Hồ Chí Minh,98.75,26.82,38.61,70.46,43.64,0,26.25,35.0,49.23
+1075,itviec:https://itviec.com/it-jobs/project-manager-java-chinese-english-mysql-sql-cong-ty-tnhh-clever-creations-tech-4416,itviec,pm_po,unknown,Hồ Chí Minh,32.5,26.05,42.21,72.18,46.13,1,23.75,43.75,67.91
+1076,itviec:https://itviec.com/it-jobs/fullstack-engineer-react-python-fastapi-shopify-app-brarista-3257,itviec,fullstack,unknown,Hồ Chí Minh,35.0,25.82,35.43,62.21,36.39,1,28.75,38.0,62.5
+1080,itviec:https://itviec.com/it-jobs/chuyen-vien-van-hanh-ung-dung-shs-chung-khoan-sai-gon-ha-noi-0848,itviec,other,unknown,Hà Nội,26.25,24.33,38.0,62.35,38.03,1,24.97,37.5,75.0
+1081,itviec:https://itviec.com/it-jobs/senior-java-software-engineer-fullstack-saas-product-rakus-vietnam-company-4048,itviec,fullstack,senior,Hồ Chí Minh,36.25,29.45,43.57,83.05,53.6,1,34.98,46.77,95.61
+1082,itviec:https://itviec.com/it-jobs/process-quality-assurance-lg-cns-viet-nam-5618,itviec,other,unknown,Hà Nội,56.25,20.32,31.84,58.82,38.5,1,24.97,37.5,75.0
+1083,itviec:https://itviec.com/it-jobs/senior-backend-engineer-ai-platform-vnggames-2149,itviec,backend,senior,Hồ Chí Minh,36.25,32.42,47.53,99.79,67.37,1,33.75,50.0,112.5
+1084,itviec:https://itviec.com/it-jobs/project-manager-english-good-business-analysis-powergate-software-0349,itviec,pm_po,unknown,Hà Nội,23.75,26.11,45.06,72.33,46.23,0,23.75,43.75,67.91
+1085,itviec:https://itviec.com/it-jobs/mobile-game-developer-fullstack-5exp-java-c-c-php-568e-0952,itviec,fullstack,unknown,Hồ Chí Minh,28.75,24.05,37.06,65.94,41.89,1,28.75,38.0,103.74
+1086,itviec:https://itviec.com/it-jobs/senior-lead-php-developer-symfony-english-ekino-vietnam-4657,itviec,backend,senior,Hồ Chí Minh,58.75,28.22,40.94,77.5,49.28,1,33.75,42.48,112.5
+1087,itviec:https://itviec.com/it-jobs/senior-backend-engineer-grab-vietnam-ltd-5117,itviec,backend,senior,Hồ Chí Minh,37.5,28.0,40.82,73.78,45.78,1,34.62,50.0,112.5
+1088,itviec:https://itviec.com/it-jobs/project-manager-english-shinhan-ds-5203,itviec,pm_po,unknown,Hồ Chí Minh,58.75,29.6,48.52,78.37,48.77,1,23.75,43.75,75.0
+1090,itviec:https://itviec.com/it-jobs/manual-qc-engineer-middle-saigon-technology-5140,itviec,qa_tester,middle,Hồ Chí Minh,32.5,24.88,35.3,57.89,33.01,1,25.59,34.32,47.8
+1091,itviec:https://itviec.com/it-jobs/senior-qa-engineer-qa-leader-blogic-systems-0438,itviec,qa_tester,senior,Hồ Chí Minh,31.25,27.03,37.71,73.25,46.22,1,31.25,32.5,52.28
+1092,itviec:https://itviec.com/it-jobs/automation-qa-engineer-panasonic-vietnam-group-panasonic-r-d-center-vietnam-prdcv-3014,itviec,qa_tester,unknown,Hà Nội,31.25,21.32,32.81,56.23,34.91,1,22.87,33.73,62.5
+1093,itviec:https://itviec.com/it-jobs/data-cong-ty-co-phan-bm-windows-0616,itviec,data_engineer,unknown,Hồ Chí Minh,43.75,21.3,31.04,56.42,35.12,1,26.25,37.5,50.0
+1094,itviec:https://itviec.com/it-jobs/chief-technology-officer-ai-software-architecture-zeya-labs-ai-3631,itviec,other,director,Hồ Chí Minh,75.0,30.62,50.16,99.08,68.46,1,25.99,38.0,75.0
+1095,itviec:https://itviec.com/it-jobs/quality-control-engineer-middle-senior-emesoft-2534,itviec,qa_tester,middle,Hồ Chí Minh,32.5,27.4,35.93,63.03,35.63,1,30.99,36.25,48.52
+1096,itviec:https://itviec.com/it-jobs/technical-program-manager-skylab-1232,itviec,other,unknown,Hồ Chí Minh,32.5,24.76,40.52,72.72,47.96,1,24.97,37.5,75.0
+1097,itviec:https://itviec.com/it-jobs/senior-machine-learning-engineer-ai-ml-7-10-yoe-dai-ichi-life-viet-nam-2833,itviec,data_scientist_ai,senior,Hồ Chí Minh,112.5,32.61,48.86,104.41,71.79,0,31.25,49.0,112.5
+1098,itviec:https://itviec.com/it-jobs/fullstack-java-react-nitori-digital-base-vietnam-4457,itviec,fullstack,unknown,Hà Nội,31.25,25.62,38.5,62.25,36.63,1,28.75,38.0,62.5
+1099,itviec:https://itviec.com/it-jobs/senior-technical-project-manager-lhv-software-4955,itviec,pm_po,senior,Hồ Chí Minh,32.5,31.71,49.49,99.66,67.95,1,32.74,50.31,58.75
+1100,itviec:https://itviec.com/it-jobs/scrum-master-scrum-coach-one-mount-group-4211,itviec,pm_po,unknown,Hà Nội,23.75,26.89,43.05,74.32,47.43,0,23.75,43.75,67.08
+1101,itviec:https://itviec.com/it-jobs/senior-frontend-dev-english-ivc-isb-vietnam-4726,itviec,frontend,senior,Hồ Chí Minh,50.0,27.54,40.72,70.66,43.12,1,28.75,42.5,88.56
+1103,itviec:https://itviec.com/it-jobs/middle-qa-qc-engineer-automation-siraya-technologies-pte-ltd-2622,itviec,qa_tester,middle,Hồ Chí Minh,31.25,25.09,35.5,58.38,33.29,1,32.12,36.25,44.84
+1104,itviec:https://itviec.com/it-jobs/signing-bonus-brse-upto-60m-rikkeisoft-0345,itviec,other,unknown,Hà Nội,28.75,24.41,37.56,59.22,34.81,1,26.25,42.5,75.0
+1105,itviec:https://itviec.com/it-jobs/middle-senior-qa-test-automation-engineer-ivc-isb-vietnam-3058,itviec,qa_tester,middle,Hồ Chí Minh,43.75,26.15,35.44,60.33,34.18,1,30.73,32.5,49.56
+1106,itviec:https://itviec.com/it-jobs/it-executive-retail-infrastructure-cong-ty-tnhh-thuong-mai-skechers-viet-nam-4831,itviec,system_network,unknown,Hồ Chí Minh,28.75,25.42,42.31,69.91,44.49,1,34.01,50.0,75.0
+1107,itviec:https://itviec.com/it-jobs/ai-expert-computer-vision-nlp-llm-mb-bank-4024,itviec,data_scientist_ai,unknown,Hồ Chí Minh,49.0,26.2,40.97,96.26,70.06,1,28.75,35.0,112.5
+1108,itviec:https://itviec.com/it-jobs/nhan-vien-quan-tri-mang-network-administrator-tong-cong-ty-tan-cang-sai-gon-saigon-newport-corporation-2459,itviec,system_network,unknown,Hồ Chí Minh,26.25,21.89,36.38,57.56,35.67,1,38.67,47.5,58.24
+1110,itviec:https://itviec.com/it-jobs/cv-cvcc-business-analyst-ngan-hang-tnhh-mtv-viet-nam-hien-dai-mbv-1658,itviec,business_analyst,senior,Hồ Chí Minh,37.5,22.05,34.83,66.62,44.57,1,32.1,40.77,78.1
+1111,itviec:https://itviec.com/it-jobs/net-developer-medior-senior-level-idealogic-0330,itviec,backend,middle,Hồ Chí Minh,55.0,28.86,48.41,91.1,62.24,1,26.73,38.0,57.98
+1112,itviec:https://itviec.com/it-jobs/backend-engineer-java-spring-naver-clip-naver-vietnam-4506,itviec,backend,unknown,Hồ Chí Minh,112.5,28.15,42.2,69.92,41.77,0,33.75,41.25,60.0
+1113,itviec:https://itviec.com/it-jobs/senior-automation-tester-ci-cd-linux-git-datalogic-viet-nam-4548,itviec,qa_tester,senior,Hồ Chí Minh,37.5,29.4,40.7,79.24,49.84,1,31.25,32.5,62.25
+1114,itviec:https://itviec.com/it-jobs/associate-product-owner-it-comtor-japanese-n1-mynavi-techtus-vietnam-0225,itviec,pm_po,unknown,Hồ Chí Minh,46.25,27.67,43.46,94.83,67.16,1,27.15,43.75,75.0
+1115,itviec:https://itviec.com/it-jobs/senior-product-owner-one-mount-group-2737,itviec,pm_po,senior,Hà Nội,43.75,24.32,41.9,69.27,44.96,1,32.74,50.31,58.75
+1116,itviec:https://itviec.com/it-jobs/automotive-embedded-software-engineer-asap-hitachi-digital-services-4230,itviec,embedded,unknown,Hồ Chí Minh,47.5,19.86,32.56,50.84,30.98,1,18.78,31.25,37.5
+1117,itviec:https://itviec.com/it-jobs/business-analyst-erp-wireframe-figma-cong-ty-tnhh-agency-noi-bai-3405,itviec,business_analyst,unknown,Hà Nội,23.75,20.71,34.62,61.58,40.87,1,20.72,34.32,45.49
+1118,itviec:https://itviec.com/it-jobs/java-backend-middle-upto-3000-viettel-post-a-member-of-viettel-group-3116,itviec,backend,middle,Hà Nội,50.0,17.79,34.74,64.71,46.93,1,26.5,38.0,55.0
+1120,itviec:https://itviec.com/it-jobs/devops-platform-engineer-f88-5354,itviec,devops_cloud,unknown,Hà Nội,21.25,20.26,29.88,52.52,32.25,1,21.25,35.0,37.5
+1121,itviec:https://itviec.com/it-jobs/ai-engineer-computer-vision-python-llm-ai-di-2812,itviec,data_scientist_ai,unknown,Hồ Chí Minh,15.0,27.73,38.02,77.8,50.07,0,28.75,35.0,112.5
+1122,itviec:https://itviec.com/it-jobs/senior-software-engineer-java-spring-boot-angular-abbank-4025,itviec,fullstack,senior,Hà Nội,33.75,29.08,45.1,88.42,59.34,1,34.98,46.77,95.61
+1123,itviec:https://itviec.com/it-jobs/data-architect-lead-data-engineer-core-banking-hdbank-2653,itviec,data_engineer,unknown,Hồ Chí Minh,42.5,27.25,44.24,76.77,49.52,1,26.98,43.12,58.45
+1124,itviec:https://itviec.com/it-jobs/qa-engineer-claude-code-python-react-manual-tester-brarista-4435,itviec,qa_tester,unknown,Hồ Chí Minh,22.5,20.35,28.61,54.71,34.36,1,23.49,31.25,65.43
+1125,itviec:https://itviec.com/it-jobs/software-engineer-java-c-scala-beyondsoft-technology-vietnam-company-limited-4159,itviec,other,unknown,Hồ Chí Minh,58.75,25.46,37.09,65.81,40.35,1,26.25,42.5,75.0
+1126,itviec:https://itviec.com/it-jobs/devops-engineer-khoi-cong-nghe-thong-tin-mb-bank-2109,itviec,devops_cloud,unknown,Hồ Chí Minh,21.25,17.43,29.97,48.83,31.4,1,21.25,35.0,37.5
+1128,itviec:https://itviec.com/it-jobs/product-engineer-fresher-junior-flexspace-technologies-inc-1334,itviec,other,fresher,Hồ Chí Minh,18.75,24.29,40.63,72.36,48.07,0,26.25,42.5,77.35
+1129,itviec:https://itviec.com/it-jobs/it-business-analyst-fintech-english-mandarin-unit-corp-3134,itviec,business_analyst,unknown,Hồ Chí Minh,25.0,24.86,43.66,70.32,45.46,1,19.36,34.32,44.98
+1131,itviec:https://itviec.com/it-jobs/cvcc-cv-quan-tri-du-lieu-ngan-hang-tnhh-mtv-viet-nam-hien-dai-mbv-5112,itviec,other,senior,Hà Nội,75.0,22.85,32.85,57.19,34.34,0,26.25,40.0,75.0
+1132,itviec:https://itviec.com/it-jobs/da-nang-product-owner-one-tech-stop-vietnam-company-ltd-5008,itviec,pm_po,unknown,Đà Nẵng,66.25,24.99,39.47,69.6,44.61,1,23.75,43.75,75.0
+1133,itviec:https://itviec.com/it-jobs/sr-expert-ai-engineer-data-scientist-python-4b063-tnex-0507,itviec,data_scientist_ai,senior,Hà Nội,35.0,27.56,41.61,92.52,64.96,1,31.25,49.0,112.5
+1134,itviec:https://itviec.com/it-jobs/senior-software-engineer-php-java-golang-python-global-fashion-group-1031,itviec,backend,senior,Hồ Chí Minh,50.0,29.72,47.62,84.99,55.27,1,33.75,42.48,112.5
+1135,itviec:https://itviec.com/it-jobs/middle-software-engineer-hcm-hn-m_service-momo-2255,itviec,other,middle,Hồ Chí Minh,38.0,28.29,42.42,83.85,55.55,1,26.8,37.5,68.75
+1136,itviec:https://itviec.com/it-jobs/senior-fullstack-engineer-onpoint-2754,itviec,fullstack,senior,Hồ Chí Minh,37.5,28.75,41.08,94.95,66.21,1,33.75,42.48,101.18
+1137,itviec:https://itviec.com/it-jobs/junior-android-developer-kotlin-java-motorist-pte-ltd-0733,itviec,mobile,junior,Hồ Chí Minh,58.75,17.79,33.26,55.05,37.26,0,29.83,37.11,64.31
+1139,itviec:https://itviec.com/it-jobs/technical-business-analyst-digital-lending-cong-ty-co-phan-dich-vu-fincon-global-5143,itviec,business_analyst,unknown,Hà Nội,37.5,20.26,31.58,53.49,33.23,1,19.8,31.87,42.59
+1140,itviec:https://itviec.com/it-jobs/digital-credit-risk-model-validation-python-r-sql-tnex-5213,itviec,other,unknown,Hà Nội,26.25,22.33,31.67,55.58,33.25,1,25.99,39.92,75.0
+1141,itviec:https://itviec.com/it-jobs/ai-engineer-beyondsoft-technology-vietnam-company-limited-3859,itviec,data_scientist_ai,unknown,Hồ Chí Minh,31.25,29.09,45.66,87.34,58.25,1,28.49,35.0,112.5
+1142,itviec:https://itviec.com/it-jobs/network-system-administrator-phu-hung-securities-phs-4040,itviec,other,unknown,Hồ Chí Minh,22.5,22.49,33.6,55.96,33.46,1,26.25,39.92,75.0
+1143,itviec:https://itviec.com/it-jobs/cloud-devops-engineer-azure-aws-red-hat-hitachi-digital-services-0535,itviec,devops_cloud,unknown,Hồ Chí Minh,35.0,22.82,36.06,59.86,37.04,1,21.25,35.0,58.75
+1145,itviec:https://itviec.com/it-jobs/business-analyst-data-analyst-seven-system-vietnam-4804,itviec,business_analyst,unknown,Hồ Chí Minh,40.0,18.78,30.53,57.54,38.75,1,20.72,34.32,45.49
+1146,itviec:https://itviec.com/it-jobs/infrastructure-engineer-cloud-ky-su-ha-tang-optimizer-viet-nam-3837,itviec,system_network,unknown,Hồ Chí Minh,37.5,17.61,31.61,55.53,37.92,1,34.01,50.0,75.0
+1148,itviec:https://itviec.com/it-jobs/middle-data-engineer-apache-spark-trino-imip-technology-and-solution-consultancy-5547,itviec,data_engineer,middle,Hà Nội,34.38,22.41,32.48,58.7,36.29,1,26.8,37.5,68.75
+1149,itviec:https://itviec.com/it-jobs/project-leader-japanese-communication-isv-vietnam-4441,itviec,other,unknown,Hồ Chí Minh,18.75,25.84,38.58,69.77,43.92,0,26.25,42.5,75.0
+1150,itviec:https://itviec.com/it-jobs/intern-ai-python-engineering-japanese-at-least-n4-ivc-isb-vietnam-2044,itviec,other,intern,Hồ Chí Minh,8.05,5.88,15.17,40.13,34.25,1,23.75,42.5,98.75
+1151,itviec:https://itviec.com/it-jobs/business-analyst-travel-tech-web-mobile-leap-1848,itviec,business_analyst,unknown,Hồ Chí Minh,32.5,24.85,36.64,58.2,33.34,1,20.72,34.32,45.49
+1152,itviec:https://itviec.com/it-jobs/bridge-system-engineer-japanese-n1-n2-itviec-recruitment-consulting-3458,itviec,system_network,unknown,Hồ Chí Minh,46.25,26.91,45.91,75.78,48.88,1,28.75,50.0,75.0
+1154,itviec:https://itviec.com/it-jobs/senior-fullstack-engineer-net-angular-soxes-ag-0247,itviec,fullstack,senior,Hồ Chí Minh,62.5,28.99,49.35,99.3,70.31,1,33.75,42.48,101.18
+1155,itviec:https://itviec.com/it-jobs/security-operations-engineer-expert-senior-cong-ty-co-phan-chung-khoan-vps-3657,itviec,other,senior,Hà Nội,50.0,29.06,43.15,69.44,40.38,1,26.25,40.0,75.0
+1156,itviec:https://itviec.com/it-jobs/qa-engineer-manual-automation-tester-dxc-vietnam-1007,itviec,qa_tester,unknown,Hồ Chí Minh,62.5,24.86,34.07,58.56,33.7,0,23.49,31.25,65.43
+1157,itviec:https://itviec.com/it-jobs/backend-developer-java-atomi-digital-2332,itviec,backend,unknown,Hồ Chí Minh,112.5,26.43,38.55,68.61,42.18,0,31.25,40.0,60.0
+1158,itviec:https://itviec.com/it-jobs/truong-pho-phong-p-phan-tich-mo-hinh-dn-dinh-che-tc-ngan-hang-tnhh-mtv-viet-nam-hien-dai-mbv-1806,itviec,other,manager,Hồ Chí Minh,68.75,28.57,44.26,74.72,46.15,1,26.35,36.25,60.45
+1159,itviec:https://itviec.com/it-jobs/ai-appllication-engineer-python-intergration-simple-tech-investment-5342,itviec,data_scientist_ai,unknown,Hồ Chí Minh,43.75,28.64,40.01,103.28,74.64,1,28.75,35.0,112.5
+1160,itviec:https://itviec.com/it-jobs/senior-middle-site-reliability-engineer-nab-innovation-centre-vietnam-5922,itviec,devops_cloud,middle,Hồ Chí Minh,37.5,28.73,41.16,70.52,41.79,1,26.37,37.5,68.75
+1161,itviec:https://itviec.com/it-jobs/senior-golang-backend-engineer-cong-ty-tnhh-nexlab-it-solutions-2159,itviec,backend,senior,Hồ Chí Minh,50.0,30.62,47.02,79.44,48.82,1,34.62,50.0,112.5
+1162,itviec:https://itviec.com/it-jobs/sign-on-bonus-senior-fullstack-developer-agentic-ai-live-payments-2230,itviec,fullstack,senior,Hồ Chí Minh,62.5,29.27,42.87,100.83,71.56,1,33.75,42.48,101.18
+1163,itviec:https://itviec.com/it-jobs/truong-phong-ky-thuat-java-omicall-voip-ai-vihat-technology-1450,itviec,other,manager,Hồ Chí Minh,36.25,31.79,54.48,103.8,72.01,1,30.68,42.5,63.7
+1164,itviec:https://itviec.com/it-jobs/applied-ai-engineer-everfit-5542,itviec,data_scientist_ai,unknown,Đà Nẵng,35.0,31.67,46.15,99.23,67.56,1,28.49,39.13,112.5
+1165,itviec:https://itviec.com/it-jobs/senior-c-developer-c-11-algorithms-linux-itviec-recruitment-consulting-1137,itviec,other,senior,Hồ Chí Minh,23.75,29.72,44.36,73.79,44.07,0,26.25,40.0,75.0
+1166,itviec:https://itviec.com/it-jobs/devops-devsecops-engineer-aws-docker-ci-cd-hada-technology-joint-stock-company-2446,itviec,devops_cloud,unknown,Hà Nội,21.25,20.69,31.66,54.6,33.91,1,21.25,35.0,58.75
+1167,itviec:https://itviec.com/it-jobs/manual-tester-qa-qc-good-english-netcompany-2659,itviec,qa_tester,unknown,Hồ Chí Minh,101.25,21.21,33.33,54.32,33.11,0,22.5,36.25,62.5
+1168,itviec:https://itviec.com/it-jobs/senior-project-manager-tpisoftware-co-ltd-3735,itviec,pm_po,senior,Hồ Chí Minh,32.5,30.17,47.57,96.25,66.08,1,32.5,45.0,62.5
+1169,itviec:https://itviec.com/it-jobs/penetration-tester-all-levels-gft-technologies-vietnam-2403,itviec,qa_tester,unknown,Hồ Chí Minh,32.5,26.99,38.18,59.51,32.53,1,25.22,35.0,75.05
+1170,itviec:https://itviec.com/it-jobs/senior-product-owner-wms-cardoctor-3450,itviec,pm_po,senior,Hà Nội,45.0,26.11,42.01,71.48,45.37,1,32.5,43.75,59.48
+1171,itviec:https://itviec.com/it-jobs/qa-team-lead-nakivo-4659,itviec,qa_tester,lead,Hồ Chí Minh,68.75,26.84,39.37,65.44,38.6,0,33.87,61.24,111.18
+1172,itviec:https://itviec.com/it-jobs/senior-data-scientist-voiceai-trusting-social-2100,itviec,data_scientist_ai,senior,Hồ Chí Minh,112.5,29.96,44.03,105.39,75.43,0,31.25,41.41,112.5
+1173,itviec:https://itviec.com/it-jobs/power-bi-business-intelligence-sql-python-ba-ionah-0014,itviec,data_analyst_bi,unknown,Hà Nội,26.25,17.58,26.68,45.26,27.68,1,14.0,20.0,37.5
+1174,itviec:https://itviec.com/it-jobs/english-senior-technical-project-manager-laidon-group-0853,itviec,pm_po,senior,Hồ Chí Minh,58.75,30.81,48.51,86.63,55.82,1,32.5,43.75,59.48
+1175,itviec:https://itviec.com/it-jobs/cobol-developer-english-speaking-capgemini-vietnam-5014,itviec,other,unknown,Hồ Chí Minh,58.75,22.78,37.42,70.6,47.82,1,26.25,39.92,75.0
+1176,itviec:https://itviec.com/it-jobs/senior-ai-data-engineer-python-sql-data-warehouse-epos-vietnam-2942,itviec,data_engineer,senior,Hồ Chí Minh,98.75,29.38,43.69,71.51,42.13,0,27.99,41.23,48.04
+1178,itviec:https://itviec.com/it-jobs/application-security-engineer-redteam-pentest-ssi-securities-corporation-3550,itviec,security,unknown,Hà Nội,37.5,25.26,39.05,66.06,40.8,1,14.58,41.87,70.86
+1179,itviec:https://itviec.com/it-jobs/intermediate-angular-developer-english-topicus-vietnam-0310,itviec,other,unknown,Hồ Chí Minh,58.75,23.34,36.28,57.59,34.25,0,25.47,39.92,75.0
+1180,itviec:https://itviec.com/it-jobs/head-of-engineering-digital-banking-payment-id10994-vpbank-5331,itviec,other,manager,Hồ Chí Minh,42.5,31.94,51.46,104.07,72.12,1,27.4,39.25,62.5
+1181,itviec:https://itviec.com/it-jobs/senior-devops-engineer-fluent-in-english-geocomply-geotech-hub-vietnam-3221,itviec,devops_cloud,senior,Hồ Chí Minh,98.75,31.97,45.71,96.1,64.13,0,35.0,37.5,56.25
+1182,itviec:https://itviec.com/it-jobs/devops-engineer-mid-senior-saigon-technology-3323,itviec,devops_cloud,middle,Hồ Chí Minh,35.0,23.08,35.01,58.96,35.88,1,23.12,37.5,68.75
+1183,itviec:https://itviec.com/it-jobs/lead-test-engineer-manual-automation-hansen-technologies-1223,itviec,other,unknown,Hồ Chí Minh,31.25,25.63,38.98,86.19,60.55,1,25.47,39.92,75.0
+1184,itviec:https://itviec.com/it-jobs/business-analyst-ecotek-1350,itviec,business_analyst,unknown,Hà Nội,20.0,20.19,34.79,64.46,44.27,0,19.8,31.87,42.59
+1185,itviec:https://itviec.com/it-jobs/devops-engineer-spartan-x-technology-0702,itviec,devops_cloud,unknown,Hồ Chí Minh,37.5,27.58,39.29,73.34,45.76,1,21.25,35.0,58.75
+1186,itviec:https://itviec.com/it-jobs/junior-senior-fullstack-developer-mb-bank-5509,itviec,fullstack,junior,Hồ Chí Minh,38.0,22.01,38.95,92.66,70.65,1,29.73,42.5,59.5
+1187,itviec:https://itviec.com/it-jobs/middle-senior-backend-engineer-java-spring-boot-mb-bank-5149,itviec,backend,middle,Hồ Chí Minh,38.0,22.27,38.14,91.91,69.64,1,26.73,38.0,57.98
+1188,itviec:https://itviec.com/it-jobs/senior-devops-engineer-ci-cd-cloud-cong-ty-co-phan-chung-khoan-xuan-thien-5556,itviec,devops_cloud,senior,Hà Nội,56.25,24.3,36.78,60.87,36.57,1,35.0,37.5,62.95
+1189,itviec:https://itviec.com/it-jobs/application-consultant-java-python-sql-avenue-5116,itviec,other,unknown,Hồ Chí Minh,112.5,18.47,32.2,55.29,36.82,0,25.47,39.92,75.0
+1190,itviec:https://itviec.com/it-jobs/android-developer-react-native-cong-ty-co-phan-giai-phap-nen-tang-ip-0802,itviec,mobile,unknown,Hồ Chí Minh,16.25,18.04,30.26,55.4,37.36,0,22.5,37.5,75.0
+1192,itviec:https://itviec.com/it-jobs/senior-systems-administrator-titan-dms-5622,itviec,other,senior,Hồ Chí Minh,42.5,29.25,44.22,77.33,48.07,1,25.22,49.0,96.75
+1193,itviec:https://itviec.com/it-jobs/senior-full-stack-developer-laravel-cong-ty-tnhh-du-lich-wayfinder-holidays-2350,itviec,fullstack,senior,Hà Nội,41.25,23.49,38.25,58.07,34.58,1,32.68,43.75,68.66
+1194,itviec:https://itviec.com/it-jobs/apo-leader-japanese-it-comtor-bridge-engineer-brse-mynavi-techtus-vietnam-5000,itviec,other,unknown,Đà Nẵng,75.0,23.05,38.12,69.83,46.78,0,25.47,39.92,75.0
+1195,itviec:https://itviec.com/it-jobs/odoo-developer-python-javascript-html-css-sql-ai-di-0048,itviec,erp,unknown,Hồ Chí Minh,15.0,20.57,30.74,53.53,32.96,0,18.75,21.0,41.46
+1196,itviec:https://itviec.com/it-jobs/senior-software-engineer-node-js-react-java-kotlin-thoughtworks-vietnam-2402,itviec,backend,senior,Hồ Chí Minh,112.5,31.11,51.43,102.28,71.17,0,33.75,50.0,99.62
+1198,itviec:https://itviec.com/it-jobs/product-owner-monetization-xtech-ai-1023,itviec,pm_po,unknown,Hồ Chí Minh,37.5,22.38,39.11,89.94,67.56,1,23.75,43.75,67.08
+1200,itviec:https://itviec.com/it-jobs/manual-test-chuyen-vien-kiem-thu-cong-ty-co-phan-giai-phap-phan-mem-tai-chinh-fssc-5750,itviec,qa_tester,unknown,Hà Nội,26.25,19.85,30.85,56.68,36.83,1,23.49,31.25,65.43
+1201,itviec:https://itviec.com/it-jobs/qc-tester-sql-jira-erp-ai-ai-di-3612,itviec,qa_tester,unknown,Hồ Chí Minh,18.75,20.58,30.84,56.3,35.72,0,25.47,33.73,99.49
+1202,itviec:https://itviec.com/it-jobs/senior-ai-engineer-computer-vision-nlp-llm-mb-bank-4110,itviec,data_scientist_ai,senior,Hồ Chí Minh,49.0,26.76,41.87,103.87,77.11,1,31.25,33.07,112.5
+1203,itviec:https://itviec.com/it-jobs/devops-engineer-ci-cd-automation-cong-ty-co-phan-chung-khoan-vps-1612,itviec,devops_cloud,unknown,Hà Nội,21.25,22.25,34.03,60.75,38.49,0,21.25,35.0,56.17
+1204,itviec:https://itviec.com/it-jobs/senior-backend-developer-python-english-ivc-isb-vietnam-3314,itviec,backend,senior,Hồ Chí Minh,50.0,28.33,42.98,76.97,48.64,1,34.62,50.0,112.5
+1205,itviec:https://itviec.com/it-jobs/data-quality-management-specialist-data-division-mb-bank-5856,itviec,other,unknown,Hồ Chí Minh,68.75,19.26,34.9,58.46,39.2,0,25.47,39.92,75.0
+1206,itviec:https://itviec.com/it-jobs/senior-devops-data-engineer-panasonic-vietnam-group-panasonic-r-d-center-vietnam-prdcv-0123,itviec,devops_cloud,senior,Hà Nội,43.75,25.52,37.9,68.38,42.86,1,35.0,35.0,56.25
+1207,itviec:https://itviec.com/it-jobs/mid-level-backend-developer-smartbit-technology-3227,itviec,backend,middle,Hồ Chí Minh,26.25,26.43,37.74,86.89,60.46,0,28.75,41.25,58.75
+1208,itviec:https://itviec.com/it-jobs/asso-manager-sre-5-yrs-english-yum-digital-technology-0418,itviec,devops_cloud,unknown,Hồ Chí Minh,58.75,25.48,40.49,75.23,49.75,1,21.25,35.0,37.5
+1209,itviec:https://itviec.com/it-jobs/brse-senior-brse-tieng-nhat-n2-dts-software-vietnam-3535,itviec,other,senior,Hà Nội,40.0,25.99,39.4,63.66,37.67,1,25.73,42.5,92.01
+1210,itviec:https://itviec.com/it-jobs/senior-security-operations-center-soc-specialist-vietbank-1951,itviec,other,senior,Hồ Chí Minh,27.5,26.22,43.63,69.5,43.28,1,28.23,42.5,75.0
+1211,itviec:https://itviec.com/it-jobs/lead-penetration-tester-web-api-ai-applications-galaxy-holdings-4535,itviec,qa_tester,unknown,Hồ Chí Minh,42.5,30.56,47.92,88.54,57.98,1,23.49,31.25,65.43
+1212,itviec:https://itviec.com/it-jobs/penetration-tester-lg-cns-viet-nam-0840,itviec,qa_tester,unknown,Hà Nội,35.0,21.1,33.62,60.04,38.95,1,23.49,31.25,65.43
+1213,itviec:https://itviec.com/it-jobs/sap-public-cloud-developer-btp-integration-suite-datvietvac-5150,itviec,erp,unknown,Hồ Chí Minh,20.0,20.11,33.85,56.04,35.92,0,18.75,21.0,41.46
+1215,itviec:https://itviec.com/it-jobs/technical-program-manager-mca-asia-gotymex-0753,itviec,other,unknown,Hồ Chí Minh,46.25,29.03,45.04,72.74,43.72,1,25.47,39.92,75.0
+1216,itviec:https://itviec.com/it-jobs/expert-ai-engineering-techcombank-0544,itviec,other,unknown,Hà Nội,35.0,30.57,47.88,101.85,71.28,1,25.47,39.92,75.0
+1219,itviec:https://itviec.com/it-jobs/middle-qa-automation-engineer-playwright-selenium-fpt-digital-4422,itviec,qa_tester,middle,Hà Nội,28.75,20.93,30.43,52.8,31.87,1,32.12,36.25,44.84
+1220,itviec:https://itviec.com/it-jobs/cloud-solution-architect-aws-azure-senior-junior-megazone-2909,itviec,devops_cloud,junior,Hà Nội,68.75,27.28,41.4,67.12,39.84,0,31.87,41.87,58.75
+1221,itviec:https://itviec.com/it-jobs/software-engineer-java-zalopay-0332,itviec,other,unknown,Hồ Chí Minh,112.5,26.87,37.97,66.47,39.6,0,24.97,37.5,75.0
+1222,itviec:https://itviec.com/it-jobs/system-devops-engineer-tong-cong-ty-tan-cang-sai-gon-saigon-newport-corporation-2759,itviec,devops_cloud,unknown,Hồ Chí Minh,22.5,20.34,31.76,54.0,33.65,1,21.25,35.0,58.75
+1223,itviec:https://itviec.com/it-jobs/middle-senior-automation-qc-tester-qa-qc-saigon-technology-4350,itviec,qa_tester,middle,Đà Nẵng,47.5,27.66,39.79,70.39,42.74,1,25.59,34.32,47.8
+1224,itviec:https://itviec.com/it-jobs/engineering-manager-devops-sre-nab-innovation-centre-vietnam-3609,itviec,devops_cloud,manager,Hà Nội,112.5,26.86,43.02,74.77,47.91,0,35.0,42.5,75.0
+1225,itviec:https://itviec.com/it-jobs/head-of-ai-ai-product-transformation-sava-meta-5655,itviec,other,manager,Hà Nội,35.0,30.01,53.55,107.57,77.56,1,29.89,42.5,63.7
+1226,itviec:https://itviec.com/it-jobs/devops-engineer-linux-networking-ci-cd-cong-ty-tnhh-dich-vu-gia-tri-gia-tang-goldengate-4904,itviec,devops_cloud,unknown,Hà Nội,21.25,21.47,32.38,53.76,32.29,0,21.25,35.0,58.75
+1229,itviec:https://itviec.com/it-jobs/devops-engineer-accenture-0715,itviec,devops_cloud,unknown,Hồ Chí Minh,35.0,23.95,36.77,60.99,37.04,1,21.25,35.0,56.17
+1230,itviec:https://itviec.com/it-jobs/full-stack-developer-java-go-angular-reactjs-leap-5909,itviec,fullstack,unknown,Hồ Chí Minh,36.25,25.79,40.03,87.37,61.58,1,28.75,38.0,103.74
+1231,itviec:https://itviec.com/it-jobs/remote-fullstack-engineer-ai-experience-fram-3427,itviec,fullstack,unknown,Hồ Chí Minh,28.75,28.34,42.03,98.87,70.53,1,30.22,38.0,88.21
+1233,itviec:https://itviec.com/it-jobs/hcm-bridge-system-engineer-ai-solutions-n1-hybrid-technologies-0152,itviec,system_network,unknown,Hồ Chí Minh,75.0,25.44,35.64,65.73,40.29,0,38.67,47.5,58.24
+1234,itviec:https://itviec.com/it-jobs/senior-it-security-solution-officer-mb-life-3714,itviec,other,senior,Hà Nội,37.5,21.14,37.29,67.87,46.73,1,25.22,49.0,96.75
+1235,itviec:https://itviec.com/it-jobs/senior-tester-qc-lead-sstech-3634,itviec,qa_tester,senior,Hồ Chí Minh,36.25,25.8,40.64,70.06,44.26,1,31.25,32.5,39.49
+1236,itviec:https://itviec.com/it-jobs/technical-scrum-master-gotymex-5616,itviec,pm_po,unknown,Hồ Chí Minh,23.75,27.27,42.37,67.95,40.68,0,27.15,43.75,75.0
+1237,itviec:https://itviec.com/it-jobs/cybersecurity-security-engineer-ivs-5952,itviec,security,unknown,Hồ Chí Minh,42.5,23.24,36.74,60.73,37.49,1,21.01,39.33,81.45
+1238,itviec:https://itviec.com/it-jobs/business-analyst-brd-user-story-jira-azure-sql-bidv-securities-company-bsc-0239,itviec,business_analyst,unknown,Hà Nội,75.0,22.18,34.45,56.0,33.82,0,22.99,32.5,43.75
+1241,itviec:https://itviec.com/it-jobs/senior-php-developer-laravel-wordpress-trustify-technology-5302,itviec,backend,senior,Hồ Chí Minh,41.25,29.12,48.18,84.79,55.67,1,33.75,50.0,99.62
+1242,itviec:https://itviec.com/it-jobs/solution-architecture-manager-cloud-lotte-finance-vietnam-0355,itviec,other,unknown,Hà Nội,68.75,32.58,56.6,108.65,76.07,1,26.25,39.92,75.0
+1243,itviec:https://itviec.com/it-jobs/data-solutions-architect-cloud-arch-warehousing-epam-vietnam-3011,itviec,other,unknown,Hồ Chí Minh,68.75,25.66,42.47,78.69,53.03,1,25.47,39.92,75.0
+1244,itviec:https://itviec.com/it-jobs/senior-site-reliability-engineer-sre-gcp-kubernetes-datvietvac-0334,itviec,devops_cloud,senior,Hồ Chí Minh,35.0,30.12,43.75,74.61,44.49,1,35.0,37.5,56.25
+1245,itviec:https://itviec.com/it-jobs/java-fullstack-developer-react-elasticsearch-aws-hitachi-digital-services-4739,itviec,fullstack,unknown,Hồ Chí Minh,112.5,28.65,43.25,90.92,62.26,0,28.75,38.75,69.73
+1246,itviec:https://itviec.com/it-jobs/da-nang-full-stack-developer-reactjs-nodejs-one-tech-stop-vietnam-company-ltd-5223,itviec,fullstack,unknown,Đà Nẵng,43.75,25.82,39.13,62.86,37.03,1,28.75,38.0,62.5
+1247,itviec:https://itviec.com/it-jobs/software-development-manager-javascript-nodejs-sql-ila-viet-nam-0639,itviec,other,unknown,Hồ Chí Minh,36.25,19.17,36.47,81.62,62.45,1,25.99,39.92,75.0
+1249,itviec:https://itviec.com/it-jobs/chuyen-vien-phan-tich-giai-phap-business-analyst-sacombank-3642,itviec,business_analyst,unknown,Hồ Chí Minh,25.0,18.26,29.62,53.13,34.87,1,20.72,34.32,45.49
+1250,itviec:https://itviec.com/it-jobs/solution-architect-simpson-strong-tie-vietnam-4601,itviec,other,unknown,Hồ Chí Minh,98.75,27.75,44.66,77.16,49.41,0,25.99,39.92,75.0
+1251,itviec:https://itviec.com/it-jobs/senior-expert-data-architect-database-etl-elt-abbank-4632,itviec,data_engineer,senior,Hà Nội,26.25,27.3,43.9,68.33,41.02,0,35.29,42.5,62.95
+1252,itviec:https://itviec.com/it-jobs/senior-security-operations-engineer-dai-ichi-life-viet-nam-5631,itviec,other,senior,Hồ Chí Minh,42.5,23.55,40.0,63.39,39.85,1,25.22,49.0,96.75
+1253,itviec:https://itviec.com/it-jobs/senior-expert-network-infrastructure-engineer-cong-ty-co-phan-thanh-toan-so-mobifone-1051,itviec,system_network,senior,Hà Nội,47.5,26.38,42.56,68.63,42.25,1,28.75,40.62,97.56
+1254,itviec:https://itviec.com/it-jobs/middle-senior-business-analyst-oem-integrations-titan-dms-2355,itviec,business_analyst,middle,Hồ Chí Minh,18.75,30.14,45.12,78.87,48.73,0,26.8,37.5,68.75
+1255,itviec:https://itviec.com/it-jobs/frontend-developer-angular-oivan-2815,itviec,frontend,unknown,Hồ Chí Minh,62.5,25.38,38.79,61.22,35.84,0,22.53,50.0,58.55
+1256,itviec:https://itviec.com/it-jobs/technical-architect-microservices-api-docker-ci-cd-sacombank-4954,itviec,other,unknown,Hồ Chí Minh,37.5,28.16,43.69,67.39,39.22,1,26.25,42.5,75.0
+1257,itviec:https://itviec.com/it-jobs/project-manager-scrum-master-java-database-big-data-cong-ty-tnhh-dich-vu-gia-tri-gia-tang-goldengate-4728,itviec,data_engineer,unknown,Hà Nội,50.0,26.94,38.71,61.88,34.94,1,26.25,35.0,49.23
+1258,itviec:https://itviec.com/it-jobs/quang-ngai-net-fullstack-developer-c-sql-reactjs-cong-ty-cp-cowatech-mien-trung-3148,itviec,backend,unknown,Đà Nẵng,43.75,25.2,34.56,57.27,32.06,1,31.25,40.0,63.36
+1260,itviec:https://itviec.com/it-jobs/senior-middle-machine-learning-engineer-m_service-momo-4501,itviec,data_scientist_ai,middle,Hồ Chí Minh,28.75,27.8,43.84,100.97,73.16,1,26.8,37.5,68.75
+1261,itviec:https://itviec.com/it-jobs/ai-product-owner-pati-os-product-management-linux-pati-group-1759,itviec,pm_po,unknown,Hồ Chí Minh,112.5,24.97,39.92,91.08,66.1,0,23.75,43.75,67.08
+1262,itviec:https://itviec.com/it-jobs/backend-engineer-java-golang-cloud-aws-postgresql-airr-labs-1044,itviec,backend,unknown,Hồ Chí Minh,30.0,25.89,39.49,71.21,45.32,1,33.75,41.25,60.0
+1263,itviec:https://itviec.com/it-jobs/senior-lead-data-engineering-m_service-momo-5443,itviec,data_engineer,senior,Hồ Chí Minh,42.5,25.69,39.82,69.7,44.02,1,35.29,42.5,62.95
+1264,itviec:https://itviec.com/it-jobs/java-developer-middle-senior-savis-vietnam-2055,itviec,backend,middle,Hà Nội,38.0,29.06,42.11,75.87,46.81,1,28.75,41.25,58.75
+1265,itviec:https://itviec.com/it-jobs/senior-business-model-validation-analyst-bi-mb-bank-0019,itviec,data_analyst_bi,senior,Hồ Chí Minh,35.0,21.8,32.35,58.24,36.44,1,29.37,40.62,84.32
+1266,itviec:https://itviec.com/it-jobs/full-stack-engineer-reactjs-laravel-vuejs-php-cong-ty-tnhh-qnap-viet-nam-5942,itviec,fullstack,unknown,Hà Nội,28.75,21.31,34.03,55.33,34.02,1,30.22,38.0,88.21
+1267,itviec:https://itviec.com/it-jobs/senior-android-engineer-grab-vietnam-ltd-1601,itviec,mobile,senior,Hồ Chí Minh,16.25,22.88,43.15,80.76,57.88,0,28.75,42.5,88.56
+1269,itviec:https://itviec.com/it-jobs/senior-software-engineer-python-ataccama-1922,itviec,other,senior,Hà Nội,35.0,30.03,47.6,96.57,66.54,1,25.22,49.0,96.75
+1270,itviec:https://itviec.com/it-jobs/senior-data-security-data-division-mb-bank-5536,itviec,other,senior,Hồ Chí Minh,50.0,28.32,43.05,71.31,42.98,1,28.23,42.5,75.0
+1271,itviec:https://itviec.com/it-jobs/security-architect-itviec-recruitment-consulting-0810,itviec,security,unknown,Hồ Chí Minh,42.5,32.5,57.08,88.27,55.77,1,21.01,39.33,81.45
+1273,itviec:https://itviec.com/it-jobs/senior-golang-engineer-backend-nab-innovation-centre-vietnam-0237,itviec,backend,senior,Hồ Chí Minh,37.5,30.52,52.73,91.48,60.96,1,33.75,50.0,72.43
+1274,itviec:https://itviec.com/it-jobs/ai-engineer-hands-on-western-environmental-pty-ltd-0606,itviec,data_scientist_ai,unknown,Hà Nội,127.5,22.05,35.1,71.96,49.91,0,27.98,35.0,112.5
+1275,itviec:https://itviec.com/it-jobs/senior-devops-engineer-cloud-aws-gotymex-0536,itviec,devops_cloud,senior,Hồ Chí Minh,37.5,26.43,36.76,61.33,34.9,1,35.0,37.5,62.95
+1276,itviec:https://itviec.com/it-jobs/junior-business-analyst-erp-agile-bpmn-ai-di-1620,itviec,business_analyst,junior,Hồ Chí Minh,32.5,20.78,33.6,56.89,36.1,1,31.87,41.87,58.75
+1277,itviec:https://itviec.com/it-jobs/principal-devops-engineer-ncp-nab-innovation-centre-vietnam-3409,itviec,devops_cloud,senior,Hồ Chí Minh,112.5,29.83,42.52,75.67,45.84,0,35.0,35.0,56.25
+1278,itviec:https://itviec.com/it-jobs/middle-senior-developer-nodejs-reactjs-ai-dekon-3548,itviec,backend,middle,Hồ Chí Minh,35.0,27.9,41.95,73.55,45.66,1,26.5,38.0,55.0
+1279,itviec:https://itviec.com/it-jobs/ho-chi-minh-full-stack-developer-reactjs-nodejs-one-tech-stop-vietnam-company-ltd-2723,itviec,fullstack,unknown,Hồ Chí Minh,75.0,26.65,40.03,62.31,35.66,0,28.75,38.0,62.5
+1280,itviec:https://itviec.com/it-jobs/software-engineer-ai-coding-agent-net-java-ol-vietnam-1338,itviec,backend,unknown,Hồ Chí Minh,60.0,29.48,44.8,78.11,48.62,1,33.75,41.25,60.0
+1281,itviec:https://itviec.com/it-jobs/call-center-engineer-neyu-ltd-3526,itviec,other,unknown,Hồ Chí Minh,28.75,19.3,35.74,57.26,37.96,1,24.97,37.5,75.0
+1282,itviec:https://itviec.com/it-jobs/it-operation-monitoring-khoi-cong-nghe-thong-tin-mb-bank-5401,itviec,other,unknown,Hồ Chí Minh,26.25,20.41,31.07,55.29,34.88,1,25.47,39.92,75.0
+1284,itviec:https://itviec.com/it-jobs/senior-lead-business-ownership-product-growth-m_service-momo-1946,itviec,other,senior,Hồ Chí Minh,50.0,23.47,41.16,71.74,48.27,1,25.22,49.0,96.75
+1286,itviec:https://itviec.com/it-jobs/product-manager-fintech-finhay-5648,itviec,pm_po,unknown,Hà Nội,62.5,25.2,39.13,65.77,40.57,1,23.75,43.75,67.91
+1287,itviec:https://itviec.com/it-jobs/product-manager-product-owner-monetization-manager-gameloft-5039,itviec,pm_po,unknown,Hà Nội,50.0,25.98,40.58,71.22,45.23,1,24.21,43.75,66.25
+1288,itviec:https://itviec.com/it-jobs/senior-security-consultant-offensive-cong-ty-tnhh-nexlab-it-solutions-4534,itviec,other,senior,Hồ Chí Minh,42.5,29.19,45.53,73.91,44.72,1,25.22,49.0,96.75
+1289,itviec:https://itviec.com/it-jobs/java-backend-developer-manag-cong-ty-co-phan-chung-khoan-kis-viet-nam-1625,itviec,backend,unknown,Hồ Chí Minh,87.5,30.02,45.24,97.65,67.63,1,31.25,40.0,60.0
+1290,itviec:https://itviec.com/it-jobs/ky-su-lap-trinh-smart-home-iot-embedded-c-c-cong-ty-tnhh-asel-viet-nam-1250,itviec,embedded,unknown,Hà Nội,28.75,21.88,34.65,57.41,35.53,1,21.21,37.5,54.22
+1291,itviec:https://itviec.com/it-jobs/senior-data-engineer-c-python-ai-llm-itviec-recruitment-consulting-5137,itviec,data_engineer,senior,Hồ Chí Minh,50.0,28.09,40.82,76.51,48.42,1,26.82,40.19,43.75
+1292,itviec:https://itviec.com/it-jobs/system-engineer-server-storage-san-shinhan-ds-0543,itviec,system_network,unknown,Hồ Chí Minh,50.0,21.1,35.15,57.24,36.15,1,38.67,47.5,58.24
+1293,itviec:https://itviec.com/it-jobs/backend-engineer-mid-level-good-english-spartan-x-technology-0008,itviec,backend,middle,Đà Nẵng,58.75,27.41,38.29,66.26,38.85,1,26.62,38.0,55.0
+1294,itviec:https://itviec.com/it-jobs/ai-augmented-software-engineer-net-ai-agents-hqsoft-4415,itviec,backend,unknown,Hồ Chí Minh,50.0,24.76,37.15,64.28,39.53,1,31.25,40.0,60.0
+1295,itviec:https://itviec.com/it-jobs/frontend-reactjs-developer-lg-cns-viet-nam-1045,itviec,frontend,unknown,Hà Nội,28.75,19.46,32.58,54.31,34.85,1,47.2,56.25,59.85
+1296,itviec:https://itviec.com/it-jobs/junior-product-owner-onpoint-5841,itviec,pm_po,junior,Hồ Chí Minh,66.25,24.13,41.47,92.35,68.21,1,29.73,42.5,59.5
+1297,itviec:https://itviec.com/it-jobs/fullstack-developer-nexacro-front-end-java-hcm-dn-hitachi-digital-services-3240,itviec,fullstack,unknown,Đà Nẵng,38.0,26.51,39.51,65.08,38.57,1,28.75,38.75,69.73
+1298,itviec:https://itviec.com/it-jobs/senior-full-stack-developer-net-react-azure-cong-ty-tnhh-mtv-tm-thuy-moc-3833,itviec,fullstack,senior,Hồ Chí Minh,55.0,29.39,47.98,75.42,46.02,1,34.98,46.77,95.61
+1299,itviec:https://itviec.com/it-jobs/senior-presales-consultant-ai-solutions-nami-technology-joint-stock-company-1005,itviec,pm_po,senior,Hồ Chí Minh,35.0,29.89,47.36,100.71,70.82,1,32.5,43.75,59.48
+1300,itviec:https://itviec.com/it-jobs/it-comtor-japanese-jlpt-n2-isv-vietnam-1743,itviec,other,unknown,Hồ Chí Minh,18.75,21.02,33.57,62.75,41.73,0,26.25,42.5,75.0
+1301,itviec:https://itviec.com/it-jobs/senior-telematics-software-engineer-linux-android-bosch-global-software-technologies-company-limited-3145,itviec,mobile,senior,Hồ Chí Minh,41.25,20.09,36.73,60.1,40.01,1,28.75,40.62,97.56
+1302,itviec:https://itviec.com/it-jobs/infrastructure-lead-cloud-cardoctor-0044,itviec,system_network,unknown,Hà Nội,56.25,27.46,41.44,69.29,41.83,1,28.75,46.87,68.8
+1303,itviec:https://itviec.com/it-jobs/senior-soc-engineer-ssi-securities-corporation-4650,itviec,other,senior,Hà Nội,75.0,22.43,41.32,67.85,45.41,0,28.23,42.5,75.0
+1305,itviec:https://itviec.com/it-jobs/senior-qa-engineer-ba-kosatec-empowering-global-innovation-3233,itviec,qa_tester,senior,Hồ Chí Minh,32.5,29.24,42.01,70.93,41.69,1,31.25,35.0,62.25
+1306,itviec:https://itviec.com/it-jobs/middle-php-developer-yii2-laravel-cong-ty-tnhh-nexful-1348,itviec,backend,middle,Hồ Chí Minh,41.25,25.57,36.48,64.02,38.45,1,26.73,38.0,57.98
+1308,itviec:https://itviec.com/it-jobs/ai-automation-engineer-senior-lead-playstudios-5658,itviec,data_scientist_ai,senior,Hà Nội,49.0,30.37,45.59,103.85,73.48,1,31.25,33.07,112.5
+1309,itviec:https://itviec.com/it-jobs/middle-senior-backend-developer-aws-api-ci-cd-cong-ty-tnhh-cong-nghe-angle-ai-4422,itviec,backend,middle,Hồ Chí Minh,35.0,28.38,41.19,75.02,46.63,1,28.75,41.25,58.75
+1310,itviec:https://itviec.com/it-jobs/senior-backend-developer-java-springboot-id7982-vpbank-0023,itviec,backend,senior,Hà Nội,33.75,28.86,43.49,73.95,45.09,1,34.62,50.0,112.5
+1311,itviec:https://itviec.com/it-jobs/cg-kien-truc-su-giai-phap-senior-solution-architect-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-1916,itviec,other,senior,Hà Nội,87.5,33.16,53.48,99.04,65.87,1,26.25,40.0,75.0
+1312,itviec:https://itviec.com/it-jobs/viettel-ai_nhan-vien-it-helpdesk-viettel-group-4319,itviec,other,unknown,Hà Nội,56.25,17.02,30.33,60.23,43.2,1,26.25,39.92,75.0
+1313,itviec:https://itviec.com/it-jobs/senior-java-fullstack-developer-capgemini-vietnam-0753,itviec,fullstack,senior,Hồ Chí Minh,112.5,28.07,41.05,65.45,37.38,0,33.75,43.75,73.16
+1314,itviec:https://itviec.com/it-jobs/site-reliability-engineer-ii-2-years-good-english-yum-digital-technology-5542,itviec,devops_cloud,unknown,Hồ Chí Minh,58.75,23.1,35.7,58.18,35.08,0,21.25,35.0,37.5
+1316,itviec:https://itviec.com/it-jobs/java-software-engineer-senior-epos-vietnam-3033,itviec,other,senior,Hồ Chí Minh,112.5,29.32,45.43,105.21,75.89,0,26.25,42.5,75.0
+1317,itviec:https://itviec.com/it-jobs/technical-leader-firegroup-2238,itviec,other,lead,Hồ Chí Minh,75.0,28.61,56.21,102.81,74.19,1,28.81,40.23,112.5
+1318,itviec:https://itviec.com/it-jobs/junior-security-engineer-zalora-group-5536,itviec,security,junior,Hồ Chí Minh,42.5,24.73,36.81,66.87,42.14,1,31.87,48.17,63.05
+1319,itviec:https://itviec.com/it-jobs/it-security-governance-senior-expert-fe-credit-3859,itviec,other,senior,Hồ Chí Minh,37.5,29.06,44.66,73.12,44.06,1,25.73,42.5,92.01
+1320,itviec:https://itviec.com/it-jobs/senior-devops-engineer-system-development-ci-cd-motorola-solutions-5301,itviec,devops_cloud,senior,Hồ Chí Minh,37.5,27.35,38.5,64.3,36.95,1,35.0,35.0,56.25
+1324,itviec:https://itviec.com/it-jobs/qc-manager-qa-qc-python-automation-test-up-to-55m-pyramid-technical-vietnam-2917,itviec,qa_tester,unknown,Đà Nẵng,47.5,24.97,37.66,62.82,37.85,1,25.47,33.73,99.49
+1325,itviec:https://itviec.com/it-jobs/operational-risk-_it-risk-hdbank-3844,itviec,other,unknown,Hồ Chí Minh,42.5,23.37,38.63,68.98,45.62,1,25.47,39.92,75.0
+1326,itviec:https://itviec.com/it-jobs/forward-deployed-engineer-cloud-aws-azure-zeya-labs-ai-0318,itviec,other,unknown,Hồ Chí Minh,37.5,26.96,40.8,75.47,48.51,1,25.99,39.92,75.0
+1328,itviec:https://itviec.com/it-jobs/business-analyst-leader-cong-ty-tnhh-nextedge-3447,itviec,business_analyst,lead,Hồ Chí Minh,98.75,28.97,50.17,101.43,72.46,1,33.87,61.24,111.18
+1329,itviec:https://itviec.com/it-jobs/senior-frontend-engineer-react-typescript-javascript-vision-advisory-analytics-2336,itviec,frontend,senior,Hồ Chí Minh,41.25,28.4,41.25,67.1,38.7,1,28.75,42.5,88.56
+1330,itviec:https://itviec.com/it-jobs/ai-software-engineer-atomi-digital-5627,itviec,data_scientist_ai,unknown,Hồ Chí Minh,112.5,28.45,37.63,70.74,42.3,0,28.75,35.0,112.5
+1331,itviec:https://itviec.com/it-jobs/can-tho-frontend-developer-cong-ty-tnhh-nextedge-1652,itviec,frontend,unknown,Tỉnh khác / nhiều tỉnh,56.25,24.57,35.95,60.81,36.24,1,19.73,50.0,63.1
+1332,itviec:https://itviec.com/it-jobs/project-manager-senior-pmo-cong-ty-co-phan-chung-khoan-vps-3908,itviec,pm_po,senior,Hà Nội,43.75,25.84,41.07,61.54,35.7,1,32.5,50.31,61.35
+1334,itviec:https://itviec.com/it-jobs/netsuite-erp-administrator-spiraledge-4918,itviec,erp,unknown,Hồ Chí Minh,18.75,19.91,35.26,65.77,45.86,0,15.79,20.49,39.55
+1335,itviec:https://itviec.com/it-jobs/senior-product-data-analyst-sql-python-r-amanotes-4304,itviec,data_analyst_bi,senior,Hồ Chí Minh,28.75,22.75,32.24,59.53,36.78,1,18.88,27.47,37.42
+1336,itviec:https://itviec.com/it-jobs/implementation-specialist-nightshift-open-for-manager-ol-vietnam-2834,itviec,other,unknown,Hồ Chí Minh,75.0,21.47,35.25,69.03,47.57,0,25.99,39.92,75.0
+1337,itviec:https://itviec.com/it-jobs/lead-business-analyst-ngan-hang-tnhh-mtv-viet-nam-hien-dai-mbv-0909,itviec,business_analyst,unknown,Hồ Chí Minh,37.5,25.93,40.37,83.19,57.26,1,19.74,32.5,43.75
+1338,itviec:https://itviec.com/it-jobs/infrastructure-cyber-security-engineer-devsecops-cloudteam-3810,itviec,system_network,unknown,Hồ Chí Minh,28.75,23.61,36.87,61.42,37.82,1,38.67,47.5,58.24
+1340,itviec:https://itviec.com/it-jobs/division-principal-games-programmer-unreal-engine-ai-gameloft-1053,itviec,game,senior,Hồ Chí Minh,50.0,31.38,50.48,106.15,74.77,1,28.75,40.62,97.56
+1341,itviec:https://itviec.com/it-jobs/fullstack-developer-nodejs-nestjs-angular-mongodb-ionah-4925,itviec,fullstack,unknown,Hà Nội,33.75,24.85,37.95,60.62,35.78,1,28.75,38.0,103.74
+1343,itviec:https://itviec.com/it-jobs/senior-qa-engineer-automation-selenium-playwright-zeya-labs-ai-5714,itviec,qa_tester,senior,Hồ Chí Minh,31.25,25.2,38.04,69.48,44.28,1,31.25,32.5,39.49
+1344,itviec:https://itviec.com/it-jobs/senior-frontend-engineer-vue-angular-react-english-raksul-vietnam-0601,itviec,frontend,senior,Hồ Chí Minh,71.25,28.84,48.16,76.03,47.19,1,28.75,40.62,97.56
+1345,itviec:https://itviec.com/it-jobs/project-manager-central-retail-1212,itviec,pm_po,unknown,Hồ Chí Minh,32.5,27.86,44.77,74.19,46.33,1,23.75,43.75,67.91
+1346,itviec:https://itviec.com/it-jobs/fresher-junior-unity-developer-c-oop-git-grus-studio-0720,itviec,game,fresher,Hà Nội,28.75,17.05,27.89,48.46,31.41,1,16.97,35.0,68.75
+1347,itviec:https://itviec.com/it-jobs/unity-developer-vpdd-feeldx-pty-ltd-tai-tp-hcm-4746,itviec,game,unknown,Hồ Chí Minh,41.25,20.2,33.78,56.08,35.88,1,23.75,37.5,75.0
+1349,itviec:https://itviec.com/it-jobs/network-engineer-cisco-firewall-system-admin-cong-ty-co-phan-chung-khoan-dau-khi-psi-4234,itviec,system_network,unknown,Hà Nội,47.5,23.12,35.72,59.52,36.4,1,28.75,46.87,68.8
+1350,itviec:https://itviec.com/it-jobs/senior-lead-software-engineer-m_service-momo-2755,itviec,other,senior,Hà Nội,38.0,32.74,50.31,88.22,55.49,1,25.22,49.0,96.75
+1351,itviec:https://itviec.com/it-jobs/senior-fullstack-developer-java-golang-python-rontech-4910,itviec,fullstack,senior,Hồ Chí Minh,50.0,24.83,36.65,61.14,36.31,1,34.98,46.77,95.61
+1353,itviec:https://itviec.com/it-jobs/senior-engineer-technical-support-macrokiosk-4928,itviec,other,senior,Hồ Chí Minh,28.75,24.19,34.74,58.51,34.32,1,25.22,49.0,96.75
+1354,itviec:https://itviec.com/it-jobs/senior-data-engineer-streaming-data-cong-ty-tnhh-nexlab-it-solutions-4352,itviec,data_engineer,senior,Hồ Chí Minh,43.75,31.98,49.27,81.61,49.62,1,35.29,42.5,62.95
+1355,itviec:https://itviec.com/it-jobs/full-stack-engineering-position-junior-middle-level-ksynerx-vietnam-2426,itviec,fullstack,junior,Hồ Chí Minh,58.75,26.7,42.15,82.96,56.26,1,29.83,37.11,64.31
+1356,itviec:https://itviec.com/it-jobs/guidewire-developer-capgemini-vietnam-5434,itviec,other,unknown,Hồ Chí Minh,58.75,23.75,34.07,58.37,34.62,0,26.25,39.92,75.0
+1357,itviec:https://itviec.com/it-jobs/data-engineer-sql-nosql-hadoop-python-java-vietinbank-1250,itviec,data_engineer,unknown,Hà Nội,26.25,23.59,33.91,57.14,33.55,1,26.25,37.5,50.0
+1358,itviec:https://itviec.com/it-jobs/presales-consultant-salesforce-crm-gimasys-0236,itviec,pm_po,unknown,Hồ Chí Minh,43.75,24.69,37.0,61.83,37.14,1,23.75,43.75,67.08
+1361,itviec:https://itviec.com/it-jobs/fullstack-engineer-reactjs-ruby-on-rails-arches-5108,itviec,fullstack,unknown,Hồ Chí Minh,62.5,28.53,43.39,78.84,50.31,1,30.22,38.0,88.21
+1362,itviec:https://itviec.com/it-jobs/senior-expert-incident-responder-platform-24-7-team-cong-ty-co-phan-thanh-toan-so-mobifone-3601,itviec,other,senior,Hà Nội,56.25,23.29,34.21,56.63,33.34,1,25.73,42.5,92.01
+1363,itviec:https://itviec.com/it-jobs/intern-c-c-embedded-systems-engineer-ivc-isb-vietnam-0113,itviec,embedded,intern,Hồ Chí Minh,7.64,6.09,14.43,36.56,30.48,1,21.21,37.5,54.22
+1364,itviec:https://itviec.com/it-jobs/ky-su-du-lieu-data-engineer-mb-bank-0052,itviec,data_engineer,unknown,Hồ Chí Minh,26.25,24.29,37.77,71.34,47.05,1,26.98,43.12,58.45
+1366,itviec:https://itviec.com/it-jobs/project-manager-supply-chain-operations-crossian-4743,itviec,pm_po,unknown,Hà Nội,75.0,26.72,42.51,73.08,46.36,0,24.21,43.75,66.25
+1367,itviec:https://itviec.com/it-jobs/cvcc-quan-tri-du-lieu-data-governance-sql-r-k-cntt-pvcombank-3539,itviec,other,senior,Hà Nội,26.25,25.51,35.6,60.23,34.72,1,25.22,49.0,96.75
+1368,itviec:https://itviec.com/it-jobs/machine-learning-engineer-everfit-3621,itviec,data_scientist_ai,unknown,Đà Nẵng,75.0,31.76,50.84,102.34,70.57,1,28.49,39.13,112.5
+1369,itviec:https://itviec.com/it-jobs/deputy-head-of-machine-learning-engineering-mb-bank-0210,itviec,data_scientist_ai,manager,Hồ Chí Minh,35.0,32.63,53.49,106.18,73.54,1,35.37,59.29,92.53
+1370,itviec:https://itviec.com/it-jobs/devops-senior-system-engineer-kubernetes-annam-software-company-3809,itviec,devops_cloud,senior,Hồ Chí Minh,45.0,25.79,38.8,66.1,40.31,1,35.0,35.0,56.25
+1371,itviec:https://itviec.com/it-jobs/product-manager-owner-level-pos-restaurant-tech-blogic-systems-0408,itviec,pm_po,unknown,Hồ Chí Minh,28.75,27.28,46.61,92.15,64.87,1,27.15,43.75,75.0
+1372,itviec:https://itviec.com/it-jobs/hardware-engineer-hardware-design-arm-embedded-iritech-vietnam-2142,itviec,embedded,unknown,Hồ Chí Minh,75.0,22.04,34.94,57.8,35.75,0,18.78,31.25,37.5
+1373,itviec:https://itviec.com/it-jobs/devsecops-engineer-devops-python-bash-abbank-2810,itviec,devops_cloud,unknown,Hà Nội,35.0,20.19,29.99,50.49,30.3,1,21.25,35.0,58.75
+1374,itviec:https://itviec.com/it-jobs/head-of-ai-data-hd-securities-corporation-3339,itviec,other,manager,Hồ Chí Minh,50.0,28.59,43.41,85.13,56.54,1,26.35,36.25,60.45
+1375,itviec:https://itviec.com/it-jobs/remote-data-engineer-ai-data-platform-japan-python-salesnow-co-ltd-5911,itviec,data_engineer,unknown,Hà Nội,43.75,20.93,31.79,54.21,33.28,1,26.25,39.92,58.45
+1376,itviec:https://itviec.com/it-jobs/mid-senior-devops-engineer-kubernetes-linux-skylab-2132,itviec,devops_cloud,middle,Hồ Chí Minh,35.0,26.9,37.62,61.41,34.51,1,26.8,37.5,68.75
+1377,itviec:https://itviec.com/it-jobs/senior-fullstack-dev-nami-technology-joint-stock-company-1822,itviec,fullstack,senior,Hồ Chí Minh,36.25,31.38,47.8,87.12,55.75,1,32.68,43.75,68.66
+1378,itviec:https://itviec.com/it-jobs/ai-lead-genai-rag-ai-agents-fpt-digital-4652,itviec,other,unknown,Hà Nội,58.75,26.68,42.41,91.09,64.41,1,25.99,39.92,75.0
+1380,itviec:https://itviec.com/it-jobs/it-project-manager-erp-e-commerce-crm-hrm-cong-ty-tnhh-agency-noi-bai-3059,itviec,pm_po,unknown,Hà Nội,23.75,25.73,41.32,65.16,39.43,0,24.21,43.75,66.25
+1381,itviec:https://itviec.com/it-jobs/senior-software-engineer-ai-nab-innovation-centre-vietnam-3731,itviec,other,senior,Hà Nội,49.0,28.02,40.78,86.29,58.28,1,26.25,40.0,75.0
+1382,itviec:https://itviec.com/it-jobs/senior-fullstack-engineer-grab-vietnam-ltd-3935,itviec,fullstack,senior,Hồ Chí Minh,37.5,31.87,52.75,98.36,66.49,1,34.98,46.77,95.61
+1383,itviec:https://itviec.com/it-jobs/it-technical-director-vortech-service-company-limited-0104,itviec,other,director,Hồ Chí Minh,98.75,34.33,57.21,97.15,62.82,0,26.25,42.5,82.27
+1384,itviec:https://itviec.com/it-jobs/japanese-speaking-project-manager-hcm-hanoi-danang-hitachi-digital-services-2930,itviec,pm_po,unknown,Hồ Chí Minh,46.25,29.99,46.33,75.81,45.82,1,23.75,43.75,67.08
+1386,itviec:https://itviec.com/it-jobs/ai-engineer-one-mount-group-0131,itviec,data_scientist_ai,unknown,Hà Nội,26.25,27.83,38.98,74.33,46.5,0,28.75,35.0,112.5
+1387,itviec:https://itviec.com/it-jobs/fullstack-engineer-beyondsoft-technology-vietnam-company-limited-3637,itviec,fullstack,unknown,Hồ Chí Minh,50.0,28.84,44.83,85.76,56.91,1,28.75,38.0,103.74
+1388,itviec:https://itviec.com/it-jobs/net-fullstack-developer-c-asp-net-sql-nam-thanh-binh-0223,itviec,backend,unknown,Hồ Chí Minh,55.0,22.64,36.75,58.41,35.78,1,31.98,41.83,66.0
+1389,itviec:https://itviec.com/it-jobs/3-c-net-sr-developers-up-to-3000-rangstrup-it-vietnam-3528,itviec,backend,senior,Hồ Chí Minh,55.0,28.84,48.4,75.28,46.43,1,33.75,50.0,112.5
+1390,itviec:https://itviec.com/it-jobs/product-owner-mti-technology-3910,itviec,pm_po,unknown,Hồ Chí Minh,43.75,27.51,47.25,85.17,57.66,1,23.75,43.75,75.0
+1391,itviec:https://itviec.com/it-jobs/senior-software-engineer-python-vinsmart-future-5230,itviec,other,senior,Hồ Chí Minh,35.0,29.42,44.11,95.68,66.26,1,26.25,42.5,75.0
+1393,itviec:https://itviec.com/it-jobs/hybrid-backend-engineer-llm-python-fastapi-django-cong-ty-tnhh-renda-3053,itviec,backend,unknown,Hồ Chí Minh,31.25,26.04,37.01,74.65,48.61,1,33.75,41.25,60.0
+1394,itviec:https://itviec.com/it-jobs/senior-qc-engineer-api-testing-cong-ty-tnhh-nexlab-it-solutions-1526,itviec,qa_tester,senior,Hồ Chí Minh,31.25,28.87,40.4,78.43,49.56,1,31.25,35.0,62.25
+1396,itviec:https://itviec.com/it-jobs/ai-engineer-bosch-global-software-technologies-company-limited-4106,itviec,data_scientist_ai,unknown,Hồ Chí Minh,112.5,25.9,39.3,71.91,46.01,0,28.49,35.0,112.5
+1397,itviec:https://itviec.com/it-jobs/head-of-enterprise-data-ai-cong-ty-co-phan-chung-khoan-vpbank-5328,itviec,data_engineer,manager,Hà Nội,75.0,28.99,51.69,85.4,56.41,1,35.0,52.5,95.35
+1398,itviec:https://itviec.com/it-jobs/senior-software-developer-java-golang-angular-onepay-2002,itviec,backend,senior,Hà Nội,33.75,34.5,59.31,105.04,70.54,0,34.62,50.0,112.5
+1399,itviec:https://itviec.com/it-jobs/can-tho-nodejs-developer-eng-cong-ty-tnhh-nextedge-5524,itviec,backend,unknown,Tỉnh khác / nhiều tỉnh,38.75,24.87,35.96,60.56,35.69,1,31.25,40.0,60.0
+1401,itviec:https://itviec.com/it-jobs/mobile-web-tester-qa-qc-intowell-0033,itviec,qa_tester,unknown,Hà Nội,36.25,18.31,29.1,52.05,33.74,1,23.49,31.25,65.43
+1402,itviec:https://itviec.com/it-jobs/mid-sr-java-developer-english-required-up-to-3200-rakuten-fintech-vietnam-co-ltd-4354,itviec,backend,middle,Hồ Chí Minh,58.75,29.57,44.78,74.43,44.86,1,26.5,38.0,55.0
+1403,itviec:https://itviec.com/it-jobs/senior-ai-native-engineer-python-sql-llm-aws-zeya-labs-ai-0402,itviec,data_scientist_ai,senior,Hồ Chí Minh,31.25,33.48,53.2,112.68,79.2,0,31.25,49.0,112.5
+1404,itviec:https://itviec.com/it-jobs/database-developer-sql-oracle-unit-corp-2901,itviec,data_engineer,unknown,Hồ Chí Minh,28.75,27.44,40.76,64.44,37.0,1,26.25,39.92,58.45
+1405,itviec:https://itviec.com/it-jobs/database-administrator-postgresql-oracle-sql-ssi-securities-corporation-2815,itviec,data_engineer,unknown,Hà Nội,35.0,23.65,35.96,58.63,34.98,1,26.98,43.12,58.45
+1406,itviec:https://itviec.com/it-jobs/chuyen-gia-phan-tich-mo-hinh-dn-dinh-che-tai-chinh-ngan-hang-tnhh-mtv-viet-nam-hien-dai-mbv-2821,itviec,other,unknown,Hồ Chí Minh,50.0,25.82,39.25,68.81,43.0,1,25.99,39.92,75.0
+1407,itviec:https://itviec.com/it-jobs/cloud-network-engineer-ci-cd-automation-sindri-company-limited-3845,itviec,other,unknown,Hồ Chí Minh,42.5,23.0,36.93,58.06,35.06,1,25.47,39.92,75.0
+1408,itviec:https://itviec.com/it-jobs/mobile-game-producer-game-operations-product-owner-athena-studio-2411,itviec,pm_po,unknown,Hồ Chí Minh,112.5,27.14,42.91,70.88,43.74,0,24.21,43.75,66.25
+1409,itviec:https://itviec.com/it-jobs/project-leader-brse-japanese-n2-nec-vietnam-1659,itviec,other,unknown,Hà Nội,46.25,26.49,44.11,87.48,60.98,1,25.99,39.92,75.0
+1410,itviec:https://itviec.com/it-jobs/qa-test-engineer-automation-motorola-solutions-1929,itviec,qa_tester,unknown,Hồ Chí Minh,31.25,20.43,32.21,55.08,34.66,1,22.87,33.73,62.5
+1411,itviec:https://itviec.com/it-jobs/senior-full-stack-developer-c-net-core-react-smartdev-llc-4209,itviec,fullstack,senior,Hà Nội,43.75,30.16,45.61,98.9,68.74,1,33.75,42.48,101.18
+1413,itviec:https://itviec.com/it-jobs/remote-business-analyst-up-to-1500-fizen-3729,itviec,business_analyst,unknown,Hà Nội,31.25,25.49,37.65,68.81,43.32,1,20.72,34.32,45.49
+1414,itviec:https://itviec.com/it-jobs/chuyen-vien-van-hanh-ung-dung-application-support-l1-ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex-4126,itviec,other,unknown,Hà Nội,26.25,19.95,31.44,55.6,35.65,1,24.97,37.5,75.0
+1415,itviec:https://itviec.com/it-jobs/senior-backend-developer-up-to-50m-gapo-4505,itviec,backend,senior,Hồ Chí Minh,52.5,28.93,43.23,80.78,51.85,1,33.75,50.0,112.5
+1416,itviec:https://itviec.com/it-jobs/senior-platform-security-engineer-aws-saas-product-flodesk-4359,itviec,security,senior,Đà Nẵng,81.25,28.34,40.34,66.78,38.44,0,28.75,40.62,97.56
+1417,itviec:https://itviec.com/it-jobs/technical-customer-support-associate-nami-technology-joint-stock-company-1850,itviec,other,unknown,Hà Nội,26.25,21.58,31.31,61.04,39.46,1,26.25,42.5,75.0
+1418,itviec:https://itviec.com/it-jobs/system-engineer-cong-ty-co-phan-bat-dong-san-sai-gon-vi-na-3018,itviec,system_network,unknown,Hồ Chí Minh,58.75,17.67,29.06,54.09,36.42,0,28.75,46.87,68.8
+1419,itviec:https://itviec.com/it-jobs/technical-engineering-manager-manufacturing-itviec-recruitment-consulting-4603,itviec,other,manager,Hồ Chí Minh,35.0,29.91,53.25,94.14,64.23,1,26.35,36.25,60.45
+1420,itviec:https://itviec.com/it-jobs/solutions-architect-presale-nsc-software-0840,itviec,pm_po,unknown,Hà Nội,60.0,31.03,53.04,98.36,67.33,1,23.75,43.75,67.08
+1421,itviec:https://itviec.com/it-jobs/da-nang-qa-engineer-one-tech-stop-vietnam-company-ltd-5045,itviec,qa_tester,unknown,Đà Nẵng,47.5,26.28,36.44,61.08,34.8,1,23.49,31.25,65.43
+1422,itviec:https://itviec.com/it-jobs/remote-ai-agent-engineer-fram-0218,itviec,other,unknown,Hồ Chí Minh,28.75,24.25,35.86,93.54,69.29,1,25.47,39.92,75.0
+1423,itviec:https://itviec.com/it-jobs/backend-developer-shinhan-ds-4838,itviec,backend,unknown,Hồ Chí Minh,41.25,29.44,46.11,68.93,39.49,1,31.98,41.83,66.0
+1424,itviec:https://itviec.com/it-jobs/medior-enterprise-security-architect-de-heus-asia-3455,itviec,security,middle,Hồ Chí Minh,42.5,30.61,49.08,89.39,58.78,1,24.12,36.25,58.75
+1425,itviec:https://itviec.com/it-jobs/business-analyst-poems-digital-trading-agile-jira-cyberquote-pte-ltd-4039,itviec,business_analyst,unknown,Hà Nội,31.25,26.03,39.45,72.43,46.4,1,22.99,32.5,43.75
+1426,itviec:https://itviec.com/it-jobs/senior-fullstack-developer-java-vue-lg-cns-viet-nam-3811,itviec,fullstack,senior,Hà Nội,38.0,28.7,43.3,76.52,47.82,1,34.98,46.77,95.61
+1427,itviec:https://itviec.com/it-jobs/cvcc-chuyen-gia-phan-tich-du-lieu-data-analyst-sql-abbank-3801,itviec,data_analyst_bi,senior,Hà Nội,26.25,22.83,34.88,60.98,38.15,1,28.75,42.5,88.56
+1429,itviec:https://itviec.com/it-jobs/full-stack-developer-net-simpson-strong-tie-vietnam-4937,itviec,fullstack,unknown,Hồ Chí Minh,55.0,25.64,40.85,69.54,43.89,1,28.75,36.87,99.62
+1430,itviec:https://itviec.com/it-jobs/lead-fullstack-developer-net-angular-savills-vietnam-0144,itviec,fullstack,unknown,Hồ Chí Minh,62.5,27.67,44.91,72.95,45.28,1,28.75,36.87,99.62
+1431,itviec:https://itviec.com/it-jobs/backend-developer-rust-c-c-cong-ty-tnhh-nexlab-it-solutions-3643,itviec,backend,unknown,Hồ Chí Minh,43.75,28.01,39.61,77.88,49.87,1,31.98,41.83,66.0
+1432,itviec:https://itviec.com/it-jobs/lead-qa-automation-engineer-safetrust-1148,itviec,qa_tester,unknown,Hồ Chí Minh,31.25,29.05,44.58,86.8,57.76,1,25.47,33.73,99.49
+1433,itviec:https://itviec.com/it-jobs/senior-back-end-developer-python-ai-ml-integration-simpson-strong-tie-vietnam-4617,itviec,backend,senior,Hồ Chí Minh,112.5,33.3,55.47,101.96,68.66,0,33.75,50.0,72.43
+1434,itviec:https://itviec.com/it-jobs/ai-consultant-ai-hpc-fpt-is-5406,itviec,other,unknown,Hà Nội,28.75,22.83,36.7,64.32,41.49,1,25.99,39.92,75.0
+1436,itviec:https://itviec.com/it-jobs/software-engineer-c-c-java-linux-android-iritech-vietnam-4753,itviec,mobile,unknown,Hồ Chí Minh,28.75,18.68,35.52,61.68,43.0,1,25.0,37.5,75.0
+1437,itviec:https://itviec.com/it-jobs/modern-erp-software-engineer-koidra-tech-0520,itviec,erp,unknown,Hồ Chí Minh,81.25,20.79,35.02,65.96,45.17,0,17.54,20.0,27.66
+1438,itviec:https://itviec.com/it-jobs/enterprise-architect-infrastructure-cloud-ngan-hang-tmcp-tien-phong-tpbank-4738,itviec,system_network,unknown,Hà Nội,50.0,27.65,44.03,71.17,43.52,1,28.75,47.5,75.0
+1439,itviec:https://itviec.com/it-jobs/senior-software-engineer-java-j2ee-sql-tpisoftware-co-ltd-1131,itviec,other,senior,Hồ Chí Minh,112.5,30.99,47.93,99.21,68.22,0,28.23,42.5,75.0
+1440,itviec:https://itviec.com/it-jobs/database-expert-oracle-mongodb-sql-elca-1708,itviec,data_engineer,unknown,Hồ Chí Minh,46.25,26.26,39.78,70.29,44.03,1,26.25,37.5,50.0
+1441,itviec:https://itviec.com/it-jobs/staff-backend-engineer-java-spring-sql-what3words-1857,itviec,backend,senior,Hồ Chí Minh,112.5,35.8,59.66,114.32,78.53,1,34.62,50.0,112.5
+1442,itviec:https://itviec.com/it-jobs/senior-backend-engineer-go-golang-nodejs-typescript-vision-advisory-analytics-5519,itviec,backend,senior,Hồ Chí Minh,50.0,29.89,46.25,76.56,46.67,1,34.62,50.0,112.5
+1443,itviec:https://itviec.com/it-jobs/senior-principal-software-engineer-ruby-on-rails-ai-money-forward-vietnam-co-ltd-3111,itviec,other,senior,Hồ Chí Minh,49.0,31.69,48.11,89.59,57.9,1,25.73,42.5,92.01
+1444,itviec:https://itviec.com/it-jobs/test-automation-engineer-simpson-strong-tie-vietnam-4435,itviec,qa_tester,unknown,Hồ Chí Minh,31.25,23.43,34.17,59.49,36.06,1,22.87,33.73,62.5
+1445,itviec:https://itviec.com/it-jobs/delivery-team-lead-digitalization-technology-enable-bosch-global-software-technologies-company-limited-0613,itviec,other,lead,Hồ Chí Minh,112.5,30.34,51.99,93.84,63.5,0,27.66,37.5,79.24
+1446,itviec:https://itviec.com/it-jobs/software-engineer-html5-javascript-typescript-net-scandinavian-software-park-3545,itviec,backend,unknown,Hà Nội,40.0,28.74,45.33,76.51,47.77,1,33.75,41.25,60.0
+1447,itviec:https://itviec.com/it-jobs/senior-software-engineer-remote-backend-fullstack-employment-hero-2251,itviec,backend,senior,Hồ Chí Minh,62.5,29.61,46.01,100.9,71.29,1,33.75,42.48,112.5
+1449,itviec:https://itviec.com/it-jobs/senior-ai-ml-engineer-ocr-english-topicus-vietnam-5544,itviec,data_scientist_ai,senior,Hồ Chí Minh,112.5,30.01,47.0,107.12,77.11,0,31.25,33.07,112.5
+1450,itviec:https://itviec.com/it-jobs/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117,itviec,business_analyst,senior,Hà Nội,53.75,24.42,39.38,67.08,42.66,1,32.1,40.77,78.1
+1451,itviec:https://itviec.com/it-jobs/it-project-manager-agile-scrum-hybrid-kanban-galaxy-holdings-4454,itviec,pm_po,unknown,Hà Nội,43.75,27.44,42.39,70.76,43.31,1,23.75,43.75,75.0
+1452,itviec:https://itviec.com/it-jobs/lead-senior-fullstack-developer-reactjs-nodejs-gradion-4415,itviec,fullstack,senior,Hồ Chí Minh,43.75,29.38,47.1,86.57,57.19,1,34.98,46.77,95.61
+1453,itviec:https://itviec.com/it-jobs/principal-java-engineer-nab-innovation-centre-vietnam-3005,itviec,other,senior,Hồ Chí Minh,112.5,32.34,53.21,102.54,70.19,0,26.25,40.0,75.0
+1454,itviec:https://itviec.com/it-jobs/middle-python-developer-kalapa-1053,itviec,backend,middle,Hà Nội,27.5,25.55,37.18,65.58,40.03,1,26.73,38.0,57.98
+1455,itviec:https://itviec.com/it-jobs/technical-business-analyst-hitachi-digital-services-1543,itviec,business_analyst,unknown,Hồ Chí Minh,43.75,23.43,36.51,62.13,38.7,1,19.8,31.87,42.59
+1456,itviec:https://itviec.com/it-jobs/senior-golang-developer-backend-aws-mysql-andpad-vietnam-co-ltd-4446,itviec,backend,senior,Hồ Chí Minh,68.75,27.61,43.38,87.56,59.95,1,33.75,42.48,112.5
+1457,itviec:https://itviec.com/it-jobs/full-stack-ai-engineer-trusting-social-0134,itviec,fullstack,unknown,Hồ Chí Minh,28.75,28.59,47.32,88.5,59.91,1,28.75,38.75,69.73
+1458,itviec:https://itviec.com/it-jobs/devops-engineer-kubernetes-aws-ci-cd-ol-vietnam-4344,itviec,devops_cloud,unknown,Hồ Chí Minh,35.0,24.56,38.21,68.88,44.32,1,21.25,35.0,56.17
+1459,itviec:https://itviec.com/it-jobs/senior-qa-engineer-manual-automation-english-s4bt-solutions-for-business-travel-2814,itviec,qa_tester,senior,Hồ Chí Minh,62.5,29.46,41.49,78.29,48.83,1,31.25,32.5,39.49
+1462,itviec:https://itviec.com/it-jobs/backend-developer-java-golang-nodejs-digital-innovation-2837,itviec,backend,unknown,Hà Nội,38.0,26.11,38.43,60.5,34.39,1,33.75,41.25,60.0
+1463,itviec:https://itviec.com/it-jobs/cloud-presales-engineer-sunteco-2320,itviec,pm_po,unknown,Hà Nội,56.25,26.46,43.19,67.72,41.26,1,23.75,43.75,75.0
+1464,itviec:https://itviec.com/it-jobs/senior-backend-engineer-python-django-aws-lhv-software-4327,itviec,backend,senior,Hồ Chí Minh,31.25,30.17,48.84,93.75,63.57,1,33.75,50.0,99.62
+1465,itviec:https://itviec.com/it-jobs/it-quality-control-officer-manual-tester-ideal-life-jsc-izion24-2828,itviec,qa_tester,unknown,Hồ Chí Minh,31.25,21.13,30.79,54.03,32.9,1,25.47,33.73,99.49
+1466,itviec:https://itviec.com/it-jobs/technical-lead-c-net-azure-mitek-vietnam-3511,itviec,backend,lead,Hồ Chí Minh,55.0,34.58,62.12,109.15,74.57,1,33.87,61.24,111.18
+1467,itviec:https://itviec.com/it-jobs/software-developer-java-net-javascript-isv-vietnam-5456,itviec,backend,unknown,Hồ Chí Minh,36.25,22.91,36.98,59.56,36.65,1,31.25,40.0,63.36
+1468,itviec:https://itviec.com/it-jobs/system-architect-joining-bonus-bosch-global-software-technologies-company-limited-1613,itviec,other,unknown,Hồ Chí Minh,58.75,29.2,47.09,85.81,56.61,1,26.25,42.5,75.0
+1470,itviec:https://itviec.com/it-jobs/manual-automation-tester-selenium-qa-qc-mitek-vietnam-0430,itviec,qa_tester,unknown,Hồ Chí Minh,62.5,24.1,35.11,61.17,37.07,0,25.47,33.73,99.49
+1471,itviec:https://itviec.com/it-jobs/it-support-cong-ty-co-phan-giao-duc-kdi-3712,itviec,other,unknown,Hồ Chí Minh,15.0,17.25,26.68,46.86,29.62,0,26.25,42.5,75.0
+1472,itviec:https://itviec.com/it-jobs/senior-business-analyst-eu-oracle-legacy-8seneca-0659,itviec,business_analyst,senior,Hà Nội,38.0,27.7,40.94,69.04,41.34,1,31.71,37.5,81.34
+1473,itviec:https://itviec.com/it-jobs/ha-tinh-2-nhan-vien-ky-thuat-khong-yc-kinh-nghiem-fujifilm-business-innovation-viet-nam-1700,itviec,other,unknown,Tỉnh khác / nhiều tỉnh,42.5,19.83,31.26,58.53,38.7,1,26.25,42.5,75.0
+1474,itviec:https://itviec.com/it-jobs/penetration-tester-ai-safety-security-bosch-global-software-technologies-company-limited-5215,itviec,qa_tester,unknown,Hồ Chí Minh,31.25,29.42,43.87,103.36,73.94,1,22.5,36.25,62.5
+1475,itviec:https://itviec.com/it-jobs/system-integration-engineer-linux-security-savyint-group-4105,itviec,system_network,unknown,Hà Nội,50.0,24.7,34.51,55.45,30.76,1,28.75,47.5,75.0
+1476,itviec:https://itviec.com/it-jobs/senior-fullstack-engineer-itviec-recruitment-consulting-1233,itviec,fullstack,senior,Hồ Chí Minh,36.25,32.65,52.56,91.88,59.23,1,33.75,43.75,93.96
+1477,itviec:https://itviec.com/it-jobs/software-engineer-fullstack-ai-native-skylab-5458,itviec,fullstack,unknown,Hồ Chí Minh,112.5,27.63,38.76,69.99,42.36,0,28.75,38.0,62.5
+1478,itviec:https://itviec.com/it-jobs/technical-project-management-be-group-5525,itviec,pm_po,unknown,Hồ Chí Minh,46.25,27.67,44.93,77.89,50.22,1,27.15,43.75,75.0
+1480,itviec:https://itviec.com/it-jobs/java-developer-spring-boot-microservices-oracle-goline-corporation-4348,itviec,backend,unknown,Hà Nội,38.0,31.27,46.8,86.45,55.18,1,31.25,40.0,63.36
+1481,itviec:https://itviec.com/it-jobs/senior-net-developer-ban-vien-corporation-3741,itviec,backend,senior,Hồ Chí Minh,20.0,29.49,46.72,86.77,57.29,0,33.75,50.0,72.43
+1482,itviec:https://itviec.com/it-jobs/middle-devops-engineer-vulcan-labs-2453,itviec,devops_cloud,middle,Hồ Chí Minh,37.5,23.24,34.76,64.01,40.77,1,24.64,37.5,70.57
+1484,itviec:https://itviec.com/it-jobs/ai-operations-manager-from-5yoe-excellent-english-yum-digital-technology-5552,itviec,other,unknown,Hồ Chí Minh,98.75,31.11,50.31,105.34,74.23,1,25.47,39.92,75.0
+1485,itviec:https://itviec.com/it-jobs/ai-engineer-remote-alpha-bravo-development-4157,itviec,data_scientist_ai,unknown,Đà Nẵng,28.75,24.32,38.84,86.17,61.86,1,27.98,35.0,112.5
+1486,itviec:https://itviec.com/it-jobs/da-nang-technical-architect-one-tech-stop-vietnam-company-ltd-5034,itviec,other,unknown,Đà Nẵng,75.0,31.58,49.79,80.94,49.37,1,24.97,37.5,75.0
+1488,itviec:https://itviec.com/it-jobs/principal-ai-native-full-stack-software-engineer-koidra-tech-4010,itviec,fullstack,senior,Hồ Chí Minh,100.0,24.11,44.11,97.4,73.3,0,34.98,46.77,95.61
+1489,itviec:https://itviec.com/it-jobs/full-stack-engineer-golang-reactjs-buymed-0430,itviec,fullstack,unknown,Hồ Chí Minh,37.5,31.04,48.55,101.23,70.19,1,28.75,36.87,99.62
+1490,itviec:https://itviec.com/it-jobs/presales-engineer-cloud-aws-megazone-1216,itviec,pm_po,unknown,Hà Nội,37.5,26.55,40.22,66.71,40.16,1,23.75,43.75,67.08
+1492,itviec:https://itviec.com/it-jobs/senior-devops-engineer-elsa-3058,itviec,devops_cloud,senior,Hồ Chí Minh,35.0,29.63,39.93,71.57,41.95,1,35.0,37.5,59.51
+1493,itviec:https://itviec.com/it-jobs/backend-engineer-insurance-or-banking-domain-lg-cns-viet-nam-4107,itviec,backend,unknown,Hà Nội,38.0,24.97,41.53,72.55,47.57,1,31.98,41.83,66.0
+1494,itviec:https://itviec.com/it-jobs/lead-ai-safety-security-engineer-with-joining-bonus-bosch-global-software-technologies-company-limited-4408,itviec,security,unknown,Hồ Chí Minh,98.75,31.16,48.45,107.97,76.8,1,13.79,37.5,44.98
+1495,itviec:https://itviec.com/it-jobs/mobile-architect-itviec-recruitment-consulting-0943,itviec,other,unknown,Hồ Chí Minh,16.25,21.95,45.39,84.26,62.31,0,25.99,39.92,75.0
+1496,itviec:https://itviec.com/it-jobs/middle-devops-engineer-aws-terraform-docker-sora-technologies-4316,itviec,devops_cloud,middle,Hà Nội,21.25,22.45,34.45,61.3,38.85,0,24.64,37.5,70.57
+1497,itviec:https://itviec.com/it-jobs/business-analyst-digital-investment-mb-bank-3605,itviec,business_analyst,unknown,Hồ Chí Minh,37.5,20.2,34.2,54.63,34.43,1,22.99,32.5,43.75
+1498,itviec:https://itviec.com/it-jobs/c-c-unity-cong-tac-vien-lam-viec-fulltime-tai-vp-dts-software-vietnam-4148,itviec,game,unknown,Hà Nội,28.75,21.46,34.52,61.92,40.46,1,23.75,37.5,75.0
+1499,itviec:https://itviec.com/it-jobs/product-owner-onpoint-4113,itviec,pm_po,unknown,Hồ Chí Minh,66.25,24.97,42.8,71.76,46.8,1,27.15,43.75,75.0
+1500,itviec:https://itviec.com/it-jobs/staff-mobile-engineer-android-ios-fluent-in-english-geocomply-geotech-hub-vietnam-3835,itviec,mobile,senior,Hồ Chí Minh,58.75,18.56,38.37,75.77,57.21,1,28.75,41.25,75.0
+1501,itviec:https://itviec.com/it-jobs/viettel-ai_ky-su-phat-trien-phan-mem-viettel-group-4128,itviec,other,unknown,Hà Nội,21.25,23.41,35.29,57.08,33.66,0,26.25,39.92,75.0
+1502,itviec:https://itviec.com/it-jobs/senior-fullstack-engineer-java-react-vnggames-1631,itviec,fullstack,senior,Hồ Chí Minh,112.5,30.67,50.18,101.09,70.42,0,32.68,43.75,68.66
+1503,itviec:https://itviec.com/it-jobs/senior-devops-engineer-hd-securities-corporation-3005,itviec,devops_cloud,senior,Hồ Chí Minh,30.0,23.2,36.46,58.49,35.28,1,35.0,35.0,56.25
+1504,itviec:https://itviec.com/it-jobs/expert-of-application-architecture-abbank-0002,itviec,other,unknown,Hà Nội,68.75,28.36,45.95,77.18,48.82,1,24.97,37.5,75.0
+1506,itviec:https://itviec.com/it-jobs/senior-data-analyst-crm-loyalty-golden-gate-4026,itviec,data_analyst_bi,senior,Hà Nội,43.75,23.0,33.43,62.14,39.14,1,28.75,42.5,88.56
+1507,itviec:https://itviec.com/it-jobs/manual-tester-savyint-group-5810,itviec,qa_tester,unknown,Hà Nội,36.25,19.02,28.77,49.04,30.02,1,25.47,33.73,99.49
+1508,itviec:https://itviec.com/it-jobs/head-of-project-management-it-software-ambition-vietnam-0330,itviec,pm_po,manager,Hồ Chí Minh,62.5,30.52,51.99,81.82,51.3,1,35.0,54.34,92.53
+1509,itviec:https://itviec.com/it-jobs/senior-solution-engineer-pre-sales-consultant-english-topicus-vietnam-2620,itviec,pm_po,senior,Hồ Chí Minh,56.25,32.55,50.31,97.21,64.66,1,32.5,45.0,62.5
+1510,itviec:https://itviec.com/it-jobs/senior-technical-project-manager-techcombank-5915,itviec,pm_po,senior,Hà Nội,40.0,30.51,48.86,78.79,48.28,1,32.5,45.0,62.5
+1511,itviec:https://itviec.com/it-jobs/core-trading-system-specialist-oracle-sql-power-bi-shs-chung-khoan-sai-gon-ha-noi-5920,itviec,data_analyst_bi,unknown,Hà Nội,38.0,24.24,41.62,66.4,42.16,1,14.0,20.0,26.25
+1512,itviec:https://itviec.com/it-jobs/technical-principal-solution-architect-one-mount-group-2932,itviec,other,senior,Hà Nội,62.5,31.34,48.2,106.61,75.27,1,26.25,42.5,75.0
+1513,itviec:https://itviec.com/it-jobs/sr-qa-engineer-from-6yoe-automation-english-yum-digital-technology-5203,itviec,qa_tester,senior,Hồ Chí Minh,61.25,28.17,37.72,70.12,41.94,1,31.25,32.5,52.28
+1514,itviec:https://itviec.com/it-jobs/senior-data-engineer-python-etl-vortech-service-company-limited-0334,itviec,data_engineer,senior,Hồ Chí Minh,43.75,28.81,42.37,71.26,42.45,1,27.4,42.5,54.94
+1515,itviec:https://itviec.com/it-jobs/business-analyst-officer-motorist-pte-ltd-4823,itviec,business_analyst,unknown,Hồ Chí Minh,32.5,21.08,33.02,58.23,37.15,1,20.72,34.32,45.49
+1516,itviec:https://itviec.com/it-jobs/full-stack-developer-simpson-strong-tie-vietnam-2026,itviec,fullstack,unknown,Hồ Chí Minh,62.5,29.36,50.21,97.62,68.26,1,28.75,36.87,99.62
+1517,itviec:https://itviec.com/it-jobs/senior-cloud-engineer-google-cloud-platform-cloud-ace-0658,itviec,devops_cloud,senior,Hà Nội,56.25,30.56,45.9,74.53,43.97,1,35.0,35.0,56.25
+1518,itviec:https://itviec.com/it-jobs/embedded-c-engineer-1-year-contract-bosch-global-software-technologies-company-limited-5848,itviec,embedded,unknown,Hồ Chí Minh,23.75,22.99,34.91,55.87,32.88,1,18.59,32.48,49.74
+1519,itviec:https://itviec.com/it-jobs/wordpress-developer-php-html-css-javascript-cong-ty-co-phan-thiet-ke-guru-5717,itviec,backend,unknown,Hà Nội,33.75,22.94,32.44,55.54,32.6,1,31.25,40.0,60.0
+1522,itviec:https://itviec.com/it-jobs/english-mid-senior-business-analyst-laidon-group-3955,itviec,business_analyst,middle,Hồ Chí Minh,98.75,22.01,37.16,62.95,40.94,0,24.12,36.25,58.75
+1523,itviec:https://itviec.com/it-jobs/manual-tester-qa-qc-cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig-3723,itviec,qa_tester,unknown,Hà Nội,21.25,19.29,30.96,49.66,30.37,1,25.22,35.0,75.05
+1525,itviec:https://itviec.com/it-jobs/unity-game-developer-c-nexon-dev-vina-1219,itviec,game,unknown,Hồ Chí Minh,40.0,24.91,37.36,68.07,43.16,1,22.5,37.5,75.0
+1526,itviec:https://itviec.com/it-jobs/mid-sr-fullstack-dev-golang-nextjs-reactjs-youpass-cong-ty-co-phan-youpass-4614,itviec,fullstack,middle,Hồ Chí Minh,37.5,26.77,38.02,67.95,41.17,1,24.12,36.25,58.75
+1527,itviec:https://itviec.com/it-jobs/head-of-information-security-security-manager-hd-securities-corporation-3752,itviec,other,manager,Hồ Chí Minh,56.25,30.8,47.0,77.12,46.32,1,26.35,36.25,60.45
+1528,itviec:https://itviec.com/it-jobs/middle-ux-designer-ui-ux-android-ios-mobile-apps-motorist-pte-ltd-4740,itviec,mobile,middle,Hồ Chí Minh,16.25,16.31,32.42,56.81,40.5,0,24.12,36.25,58.75
+1529,itviec:https://itviec.com/it-jobs/backend-developer-web-api-bidv-securities-company-bsc-5807,itviec,backend,unknown,Hà Nội,60.0,24.66,38.1,58.88,34.22,0,31.25,38.75,63.36
+1530,itviec:https://itviec.com/it-jobs/senior-cloud-engineer-private-cloud-openstack-cong-ty-co-phan-thanh-toan-so-mobifone-4202,itviec,devops_cloud,senior,Hà Nội,56.25,23.81,36.08,58.59,34.78,1,35.0,37.5,59.51
+1531,itviec:https://itviec.com/it-jobs/chuyen-gia-tich-hop-du-lieu-data-engineer-expert-pvcombank-4016,itviec,data_engineer,unknown,Hà Nội,50.0,28.33,48.38,87.07,58.74,1,26.25,39.92,58.45
+1532,itviec:https://itviec.com/it-jobs/senior-infrastructure-engineer-aws-cloud-hd-securities-corporation-2725,itviec,system_network,senior,Hồ Chí Minh,30.0,26.16,40.43,67.24,41.08,1,28.75,41.25,75.0
+1534,itviec:https://itviec.com/it-jobs/business-analyst-brd-srs-user-story-agile-scrum-hada-technology-joint-stock-company-2921,itviec,business_analyst,unknown,Hà Nội,43.75,21.39,30.52,53.24,31.84,1,19.8,31.87,42.59
+1535,itviec:https://itviec.com/it-jobs/lead-python-backend-engineer-ai-augmented-development-nsc-software-3507,itviec,backend,unknown,Hà Nội,68.75,29.63,43.35,96.78,67.15,1,31.25,40.0,60.0
+1536,itviec:https://itviec.com/it-jobs/cloud-security-engineer-expert-fe-credit-4029,itviec,security,unknown,Hồ Chí Minh,42.5,28.11,40.9,65.32,37.21,1,13.79,37.5,44.98
+1537,itviec:https://itviec.com/it-jobs/product-manager-simpson-strong-tie-vietnam-4714,itviec,pm_po,unknown,Hồ Chí Minh,32.5,30.42,53.6,101.2,70.78,1,23.75,43.75,67.91
+1538,itviec:https://itviec.com/it-jobs/senior-ruby-developer-ror-reactjs-trustify-technology-2807,itviec,other,senior,Hồ Chí Minh,50.0,31.22,46.83,77.79,46.57,1,26.25,42.5,75.0
+1539,itviec:https://itviec.com/it-jobs/software-engineer-deliveree-on-demand-logistics-1604,itviec,other,unknown,Hồ Chí Minh,35.0,24.92,37.26,69.63,44.71,1,26.25,42.5,75.0
+1540,itviec:https://itviec.com/it-jobs/reactjs-developer-voyager-inc-2055,itviec,other,unknown,Hồ Chí Minh,50.0,20.47,35.41,58.02,37.55,1,24.97,37.5,75.0
+1541,itviec:https://itviec.com/it-jobs/quan-ly-du-an-project-manager-tinh-van-consulting-4757,itviec,pm_po,unknown,Hà Nội,21.88,24.17,38.41,60.05,35.88,0,27.15,43.75,75.0
+1542,itviec:https://itviec.com/it-jobs/junior-business-analyst-fluent-english-wilmar-clv-cambodia-laos-vietnam-0333,itviec,business_analyst,junior,Hồ Chí Minh,56.25,23.08,35.45,62.79,39.71,1,29.83,37.11,64.31
+1543,itviec:https://itviec.com/it-jobs/principal-java-kotlin-engineer-banking-project-money-forward-vietnam-co-ltd-4136,itviec,other,senior,Hồ Chí Minh,58.75,33.41,54.4,105.84,72.43,1,25.73,42.5,92.01
+1544,itviec:https://itviec.com/it-jobs/phan-tich-nghiep-vu-business-analyst-scrum-erp-ecotek-4020,itviec,business_analyst,unknown,Hà Nội,23.75,21.65,33.45,58.19,36.53,1,19.8,31.87,42.59
+1545,itviec:https://itviec.com/it-jobs/senior-cloud-devops-hybrid-infrastructure-engineer-vision-advisory-analytics-4451,itviec,devops_cloud,senior,Hồ Chí Minh,37.5,27.25,38.15,63.38,36.13,1,35.0,37.5,56.25
+1546,itviec:https://itviec.com/it-jobs/business-analyst-junior-middle-saigon-technology-4235,itviec,business_analyst,junior,Hồ Chí Minh,32.5,22.62,34.64,56.52,33.9,1,29.73,42.5,59.5
+1547,itviec:https://itviec.com/it-jobs/senior-full-stack-developer-crm-voice-u-tmf-life-llc-0616,itviec,fullstack,senior,Hồ Chí Minh,50.0,29.45,46.6,89.92,60.47,1,32.68,43.75,68.66
+1548,itviec:https://itviec.com/it-jobs/data-govermance-middle-senior-quan-tri-du-lieu-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-3923,itviec,other,middle,Hà Nội,37.5,24.4,34.83,56.4,32.0,1,26.37,37.5,68.75
+1549,itviec:https://itviec.com/it-jobs/devops-engineer-vnggames-0837,itviec,devops_cloud,unknown,Hồ Chí Minh,35.0,22.69,32.59,61.68,38.99,1,21.25,35.0,58.75
+1550,itviec:https://itviec.com/it-jobs/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-money-forward-vietnam-co-ltd-4636,itviec,fullstack,unknown,Hà Nội,36.25,25.36,43.66,85.9,60.54,1,28.75,38.0,103.74
+1551,itviec:https://itviec.com/it-jobs/senior-qc-engineer-manual-automation-epos-vietnam-1950,itviec,qa_tester,senior,Hồ Chí Minh,40.0,26.81,36.62,63.9,37.09,1,31.25,32.5,62.25
+1552,itviec:https://itviec.com/it-jobs/staff-ai-engineer-report-to-cto-perform-ai-3739,itviec,data_scientist_ai,director,Hồ Chí Minh,31.25,31.24,53.91,107.86,76.62,1,28.75,35.0,112.5
+1553,itviec:https://itviec.com/it-jobs/junior-senior-software-developers-php-laravel-java-rivercrane-vietnam-2300,itviec,backend,junior,Hồ Chí Minh,58.75,21.92,35.57,59.59,37.67,1,29.73,42.5,59.5
+1554,itviec:https://itviec.com/it-jobs/cv-cvcc-dich-vu-va-chinh-sach-cntt-ngan-hang-tnhh-mtv-viet-nam-hien-dai-mbv-3914,itviec,other,senior,Hà Nội,21.25,26.13,38.51,70.1,43.97,0,26.25,40.0,75.0
+1555,itviec:https://itviec.com/it-jobs/senior-database-administrator-postgresql-aws-aurora-katalon-0119,itviec,data_engineer,senior,Hồ Chí Minh,35.0,29.08,42.05,68.14,39.06,1,35.29,42.5,62.95
+1556,itviec:https://itviec.com/it-jobs/java-developer-spring-oop-up-to-2000-techcom-securities-1036,itviec,backend,unknown,Hà Nội,37.5,24.8,34.02,58.02,33.23,1,31.25,40.0,60.0
+1558,itviec:https://itviec.com/it-jobs/python-engineer-code-leap-2958,itviec,other,unknown,Hồ Chí Minh,31.25,26.09,38.12,67.63,41.54,1,24.97,37.5,75.0
+1559,itviec:https://itviec.com/it-jobs/senior-principal-ruby-on-rails-developer-aws-backend-andpad-vietnam-co-ltd-4129,itviec,backend,senior,Hồ Chí Minh,68.75,29.23,44.61,82.46,53.23,1,33.75,42.48,112.5
+1560,itviec:https://itviec.com/it-jobs/senior-backend-developer-nodejs-typescript-aws-eventista-1455,itviec,backend,senior,Hồ Chí Minh,50.0,32.47,51.75,89.94,57.47,1,34.62,50.0,112.5
+1561,itviec:https://itviec.com/it-jobs/principal-security-software-engineer-digital-banking-money-forward-vietnam-co-ltd-1922,itviec,other,senior,Hồ Chí Minh,58.75,31.27,48.87,95.78,64.51,1,25.73,42.5,92.01
+1562,itviec:https://itviec.com/it-jobs/senior-technical-engineer-devops-sre-ai-hsc-5951,itviec,devops_cloud,senior,Hồ Chí Minh,35.0,27.83,40.62,79.42,51.59,1,35.0,37.5,62.95
+1563,itviec:https://itviec.com/it-jobs/ky-su-tu-dong-hoa-embedded-c-c-smart-home-cong-ty-tnhh-asel-viet-nam-0438,itviec,embedded,unknown,Hà Nội,28.75,20.14,31.93,56.08,35.94,1,21.21,37.5,54.22
+1564,itviec:https://itviec.com/it-jobs/data-engineer-sql-spark-etl-f88-1950,itviec,data_engineer,unknown,Hà Nội,26.25,23.13,33.16,61.26,38.13,1,26.98,43.12,58.45
+1565,itviec:https://itviec.com/it-jobs/frontend-engineer-reactjs-hubble-pte-ltd-0532,itviec,frontend,unknown,Hồ Chí Minh,50.0,28.79,49.04,76.29,47.51,1,23.57,53.03,63.1
+1566,itviec:https://itviec.com/it-jobs/thuc-tap-sinh-ai-mbamc-3114,itviec,other,intern,Hà Nội,3.75,15.39,24.77,56.36,40.97,0,26.25,42.5,82.27
+1567,itviec:https://itviec.com/it-jobs/ho-chi-minh-qa-engineer-one-tech-stop-vietnam-company-ltd-0717,itviec,qa_tester,unknown,Hồ Chí Minh,32.5,25.82,35.5,59.85,34.04,1,23.49,31.25,65.43
+1570,itviec:https://itviec.com/it-jobs/principal-golang-engineer-in-hcm-hanoi-money-forward-vietnam-co-ltd-2356,itviec,backend,senior,Hà Nội,35.0,27.93,44.04,94.59,66.66,1,33.75,50.0,112.5
+1571,itviec:https://itviec.com/it-jobs/qa-automation-engineer-the-rep-office-of-styl-solutions-pte-ltd-in-hcmc-1424,itviec,qa_tester,unknown,Hồ Chí Minh,58.75,31.71,47.17,109.32,77.61,1,25.22,35.0,75.05
+1572,itviec:https://itviec.com/it-jobs/business-analyst-ai-agile-scrum-figma-viet-capital-asset-management-2236,itviec,business_analyst,unknown,Hồ Chí Minh,36.25,23.39,36.89,66.94,43.55,1,19.8,31.87,42.59
+1574,itviec:https://itviec.com/it-jobs/senior-fullstack-engineer-typescript-api-reactjs-reclub-vietnam-1332,itviec,fullstack,senior,Hồ Chí Minh,50.0,27.33,41.77,72.04,44.71,1,34.98,46.77,95.61
+1576,itviec:https://itviec.com/it-jobs/mid-senior-fullstack-developer-reactjs-nodejs-alphasphere-0137,itviec,fullstack,middle,Hồ Chí Minh,75.0,30.36,49.1,90.14,59.78,1,26.8,37.5,68.75
+1577,itviec:https://itviec.com/it-jobs/mid-sr-business-analyst-english-2v074-tap-doan-rox-rox-group-3354,itviec,business_analyst,middle,Hà Nội,75.0,23.64,38.74,66.17,42.53,0,24.12,36.25,58.75
+1579,itviec:https://itviec.com/it-jobs/data-business-intelligence-professional-senior-prof-cong-ty-co-phan-chung-khoan-kafi-1832,itviec,data_analyst_bi,senior,Hồ Chí Minh,28.75,24.45,36.72,66.54,42.08,1,29.37,40.62,84.32
+1581,itviec:https://itviec.com/it-jobs/thuc-tap-sinh-khoa-hoc-du-lieu-da-de-mbamc-2605,itviec,other,intern,Hà Nội,3.75,13.43,21.73,46.22,32.8,0,26.25,42.5,82.27
+1582,itviec:https://itviec.com/it-jobs/fullstack-developer-net-reactjs-tma-solutions-0219,itviec,fullstack,unknown,Hồ Chí Minh,55.0,26.57,45.16,70.05,43.48,1,28.75,38.0,103.74
+1583,itviec:https://itviec.com/it-jobs/senior-technical-product-manager-english-reclub-vietnam-2039,itviec,pm_po,senior,Hồ Chí Minh,58.75,28.29,46.94,79.6,51.31,1,32.5,44.37,61.35
+1584,itviec:https://itviec.com/it-jobs/middle-senior-automation-tester-global-market-rikkeisoft-3508,itviec,qa_tester,middle,Hà Nội,36.25,25.96,40.7,64.03,38.07,1,30.99,34.32,48.52
+1585,itviec:https://itviec.com/it-jobs/expert-software-engineer-tech-lead-techcombank-2232,itviec,other,lead,Hà Nội,33.75,31.15,50.33,89.28,58.13,1,27.66,46.25,112.5
+1586,itviec:https://itviec.com/it-jobs/network-engineer-tech-lounge-av-hanoi-nab-innovation-centre-vietnam-3239,itviec,other,unknown,Hà Nội,47.5,18.17,29.5,58.05,39.88,1,25.99,39.92,75.0
+1587,itviec:https://itviec.com/it-jobs/backend-engineer-parcel-perform-3627,itviec,backend,unknown,Hồ Chí Minh,50.0,29.39,43.64,91.43,62.05,1,31.25,40.0,63.36
+1588,itviec:https://itviec.com/it-jobs/cvcc-cv-kien-truc-cong-nghe-ngan-hang-tnhh-mtv-viet-nam-hien-dai-mbv-4508,itviec,other,senior,Hà Nội,68.75,21.06,34.68,59.06,38.01,0,26.25,40.0,75.0
+1592,itviec:https://itviec.com/it-jobs/mid-senior-automation-qa-engineer-saafehouse-4947,itviec,qa_tester,middle,Đà Nẵng,36.25,27.28,37.2,67.98,40.7,1,30.73,32.5,49.56
+1593,itviec:https://itviec.com/it-jobs/senior-data-engineer-arobid-com-1639,itviec,data_engineer,senior,Hồ Chí Minh,40.0,28.17,39.67,75.38,47.21,1,26.82,40.19,43.75
+1596,itviec:https://itviec.com/it-jobs/qa-automation-engineer-mlops-ai-motorola-solutions-3144,itviec,qa_tester,unknown,Hồ Chí Minh,98.75,26.54,38.87,71.67,45.13,0,22.87,33.73,62.5
+1597,itviec:https://itviec.com/it-jobs/senior-solution-architect-engineering-golang-java-vinsmart-future-4418,itviec,backend,senior,Hà Nội,46.25,27.55,40.4,70.14,42.58,1,33.75,50.0,99.62
+1599,itviec:https://itviec.com/it-jobs/senior-security-operations-van-hanh-an-ninh-cong-ty-co-phan-thanh-toan-so-mobifone-0934,itviec,security,senior,Hà Nội,50.0,27.64,41.11,67.43,39.79,1,28.75,40.62,97.56
+1600,itviec:https://itviec.com/it-jobs/cloud-operations-engineer-cong-ty-tnhh-nextedge-5535,itviec,other,unknown,Hồ Chí Minh,42.5,28.28,40.25,66.32,38.04,1,26.25,39.92,75.0
+1601,itviec:https://itviec.com/it-jobs/machine-learning-engineer-data-banking-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-0452,itviec,data_scientist_ai,unknown,Hà Nội,75.0,25.58,38.41,71.55,45.97,0,27.98,35.0,112.5
+1603,itviec:https://itviec.com/it-jobs/product-manager-data-driven-annam-software-company-0823,itviec,pm_po,unknown,Hồ Chí Minh,75.0,26.17,40.55,74.26,48.09,0,23.75,43.75,67.91
+1604,itviec:https://itviec.com/it-jobs/fullstack-team-lead-net-playstudios-1636,itviec,fullstack,lead,Hà Nội,75.0,31.39,52.86,101.49,70.1,1,35.99,61.49,111.18
+1606,itviec:https://itviec.com/it-jobs/senior-devops-engineer-cloud-azure-mitek-vietnam-3403,itviec,devops_cloud,senior,Hồ Chí Minh,37.5,29.34,41.39,66.08,36.73,1,35.0,37.5,56.25
+1607,itviec:https://itviec.com/it-jobs/backend-developer-java-spring-boot-sql-kafka-t2-soft-company-limited-0016,itviec,backend,unknown,Hà Nội,38.0,25.83,37.86,60.03,34.19,1,31.25,38.75,63.36
+1608,itviec:https://itviec.com/it-jobs/business-analyst-bpmn-agile-sql-database-bc-card-viet-nam-5206,itviec,data_engineer,unknown,Hồ Chí Minh,32.5,24.67,34.94,59.75,35.08,1,26.25,35.0,49.23
+1609,itviec:https://itviec.com/it-jobs/adas-embedded-software-architect-bosch-global-software-technologies-company-limited-2454,itviec,embedded,unknown,Hồ Chí Minh,37.5,28.73,47.14,79.17,50.45,1,18.59,32.48,49.74
+1610,itviec:https://itviec.com/it-jobs/software-development-engineer-in-test-sdet-andpad-vietnam-co-ltd-4540,itviec,other,unknown,Hồ Chí Minh,31.25,22.62,37.54,63.86,41.24,1,25.47,39.92,75.0
+1611,itviec:https://itviec.com/it-jobs/fullstack-team-leader-nodejs-reactjs-javascript-amb-software-services-limited-1833,itviec,fullstack,lead,Hồ Chí Minh,50.0,30.62,48.71,104.32,73.7,1,35.99,61.49,111.18
+1612,itviec:https://itviec.com/it-jobs/senior-software-engineer-fullstack-golang-javascript-flodesk-1201,itviec,fullstack,senior,Đà Nẵng,81.25,27.2,43.49,72.73,45.54,0,32.68,43.75,68.66
+1613,itviec:https://itviec.com/it-jobs/devops-engineer-k8s-ci-cd-docker-joining-bonus-bosch-global-software-technologies-company-limited-0851,itviec,devops_cloud,unknown,Hà Nội,21.25,22.77,35.71,62.73,39.97,0,21.25,35.0,58.75
+1615,itviec:https://itviec.com/it-jobs/agentic-engineer-python-go-c-c-backend-ai-agents-mb-bank-4137,itviec,backend,unknown,Hồ Chí Minh,35.0,21.42,36.64,98.96,77.55,1,31.25,38.75,63.36
+1616,itviec:https://itviec.com/it-jobs/lead-qa-qc-engineer-test-design-iot-product-safetrust-4626,itviec,qa_tester,unknown,Hồ Chí Minh,31.25,25.44,37.46,67.8,42.37,1,25.47,33.73,99.49
+1617,itviec:https://itviec.com/it-jobs/ai-software-engineer-python-go-c-c-ai-agents-mb-bank-5051,itviec,data_scientist_ai,unknown,Hồ Chí Minh,35.0,21.54,37.25,99.68,78.14,1,28.75,35.0,112.5
+1618,itviec:https://itviec.com/it-jobs/senior-fullstack-engineer-nodejs-reactjs-docker-amb-software-services-limited-2235,itviec,fullstack,senior,Hồ Chí Minh,50.0,26.33,38.54,74.92,48.59,1,33.75,42.48,101.18
+1619,itviec:https://itviec.com/it-jobs/network-engineer-firewall-system-admin-it-support-saigon-new-port-0340,itviec,system_network,unknown,Hồ Chí Minh,56.25,21.22,33.78,57.34,36.12,1,34.01,50.0,75.0
+1620,itviec:https://itviec.com/it-jobs/junior-senior-frontend-developer-reacjs-vuejs-angular-shs-chung-khoan-sai-gon-ha-noi-4907,itviec,frontend,junior,Hà Nội,28.75,21.92,35.37,56.06,34.14,1,31.87,48.17,63.05
+1621,itviec:https://itviec.com/it-jobs/solution-architect-security-product-vinsoc-0638,itviec,other,unknown,Hà Nội,187.5,31.51,48.88,92.97,61.46,0,25.99,39.92,75.0
+1622,itviec:https://itviec.com/it-jobs/expert-it-risk-techcom-insurance-techcombank-0558,itviec,other,unknown,Hà Nội,75.0,22.77,37.33,65.17,42.4,0,25.47,39.92,75.0
+1623,itviec:https://itviec.com/it-jobs/ai-cloud-fullstack-developer-java-node-aws-angular-hitachi-digital-services-4844,itviec,fullstack,unknown,Hồ Chí Minh,37.5,28.44,43.02,96.65,68.22,1,28.75,38.75,69.73
+1624,itviec:https://itviec.com/it-jobs/head-of-testing-platform-automation-performance-test-mb-bank-5312,itviec,qa_tester,manager,Hồ Chí Minh,52.5,28.34,43.71,74.06,45.73,1,35.37,59.29,92.53
+1626,itviec:https://itviec.com/it-jobs/qa-lead-automation-test-java-python-sql-jmeter-unity-sport-jsc-0025,itviec,qa_tester,unknown,Hồ Chí Minh,112.5,25.49,34.79,62.04,36.55,0,23.49,31.25,65.43
+1627,itviec:https://itviec.com/it-jobs/python-ai-developer-middle-above-infrastructure-prime-labo-technology-3650,itviec,data_scientist_ai,middle,Hồ Chí Minh,112.5,26.48,36.49,85.46,58.98,0,26.8,37.5,68.75
+1628,itviec:https://itviec.com/it-jobs/middle-qa-automation-test-8seneca-2813,itviec,qa_tester,middle,Hà Nội,36.25,25.97,36.39,59.77,33.8,1,25.59,34.32,47.8
+1629,itviec:https://itviec.com/it-jobs/senior-c-developer-dts-software-vietnam-1533,itviec,other,senior,Hà Nội,28.75,23.77,39.72,61.62,37.85,1,25.73,42.5,92.01
+1630,itviec:https://itviec.com/it-jobs/solution-architecture-deputy-manager-data-modeling-ai-pvcombank-3336,itviec,other,unknown,Hà Nội,68.75,26.73,48.84,71.67,44.94,1,24.97,37.5,75.0
+1631,itviec:https://itviec.com/it-jobs/junior-backend-developer-php-nodejs-ruby-on-rails-motorist-pte-ltd-0828,itviec,backend,junior,Hồ Chí Minh,41.25,27.03,40.57,61.98,34.95,1,29.83,37.11,64.31
+1632,itviec:https://itviec.com/it-jobs/senior-business-analyst-securities-banking-domain-hsc-0934,itviec,business_analyst,senior,Hồ Chí Minh,32.5,23.75,36.09,66.51,42.76,1,31.71,37.5,81.34
+1633,itviec:https://itviec.com/it-jobs/net-developer-cong-ty-tnhh-nextedge-3128,itviec,backend,unknown,Hồ Chí Minh,55.0,24.88,36.67,58.25,33.36,1,31.25,40.0,60.0
+1634,itviec:https://itviec.com/it-jobs/senior-backend-engineer-java-spring-gsaas-naver-vietnam-2617,itviec,backend,senior,Hồ Chí Minh,112.5,29.3,43.34,74.18,44.88,0,33.75,50.0,72.43
+1636,itviec:https://itviec.com/it-jobs/backend-engineer-nodejs-everfit-4026,itviec,backend,unknown,Đà Nẵng,38.75,31.12,48.29,92.83,61.71,1,31.98,41.83,66.0
+1637,itviec:https://itviec.com/it-jobs/junior-middle-software-qa-tester-qa-qc-cong-ty-tnhh-dich-vu-gia-tri-gia-tang-goldengate-4907,itviec,qa_tester,junior,Hà Nội,21.25,20.31,28.4,51.35,31.04,1,31.87,41.87,58.75
+1639,itviec:https://itviec.com/it-jobs/process-quality-assurance-pqa-qa-qc-cong-ty-tnhh-ecarx-4345,itviec,qa_tester,unknown,Hà Nội,21.25,21.73,34.28,57.82,36.09,0,25.47,33.73,99.49
+1640,itviec:https://itviec.com/it-jobs/mid-senior-node-js-fullstack-engineer-saafehouse-3924,itviec,backend,middle,Đà Nẵng,43.75,28.76,42.94,75.85,47.09,1,28.75,41.25,58.75
+1641,itviec:https://itviec.com/it-jobs/react-native-developer-javascript-mobile-apps-cong-ty-tnhh-du-muc-3122,itviec,mobile,unknown,Hồ Chí Minh,16.25,15.71,25.86,51.91,36.2,1,25.0,37.5,75.0
+1643,itviec:https://itviec.com/it-jobs/devops-engineer-ci-tools-jenkins-artifactory-renesas-design-vietnam-0059,itviec,devops_cloud,unknown,Hồ Chí Minh,35.0,24.98,37.59,66.51,41.54,1,21.25,35.0,58.75
+1644,itviec:https://itviec.com/it-jobs/english-middle-senior-project-manager-laidon-group-3328,itviec,pm_po,middle,Hồ Chí Minh,58.75,29.14,44.41,70.44,41.3,1,24.12,36.25,58.75
+1646,itviec:https://itviec.com/it-jobs/senior-backend-platform-engineer-fintech-net-protections-vietnam-co-ltd-0935,itviec,backend,senior,Hồ Chí Minh,56.25,29.76,42.69,77.59,47.83,1,34.62,50.0,112.5
+1648,itviec:https://itviec.com/it-jobs/principal-ios-native-engineer-swift-andpad-vietnam-co-ltd-4527,itviec,mobile,senior,Hồ Chí Minh,15.0,30.01,46.09,73.36,43.35,0,29.37,40.62,84.32
+1649,itviec:https://itviec.com/it-jobs/mobile-developer-flutter-reactjs-angular-c-java-bidv-securities-company-bsc-5714,itviec,mobile,unknown,Hà Nội,33.75,20.44,35.32,56.5,36.06,1,23.75,37.5,75.0
+1650,itviec:https://itviec.com/it-jobs/performance-qa-engineer-nakivo-2426,itviec,qa_tester,unknown,Hồ Chí Minh,40.0,26.33,35.82,62.83,36.51,1,25.47,33.73,99.49
+1651,itviec:https://itviec.com/it-jobs/mid-fullstack-dev-python-java-nodejs-react-vue-sora-technologies-2723,itviec,fullstack,middle,Hà Nội,33.75,26.32,39.59,89.8,63.48,1,24.64,37.5,70.57
+1653,itviec:https://itviec.com/it-jobs/it-business-analyst-agentic-ai-live-payments-1134,itviec,business_analyst,unknown,Hồ Chí Minh,43.75,24.82,38.4,88.83,64.01,1,22.99,32.5,43.75
+1654,itviec:https://itviec.com/it-jobs/sr-backend-engineer-blockchain-crypto-exchange-ton-corporation-1232,itviec,backend,senior,Hồ Chí Minh,50.0,29.58,43.92,73.65,44.07,1,33.75,42.48,112.5
+1655,itviec:https://itviec.com/it-jobs/manager-cybersecurity-engineer-one-mount-group-3842,itviec,security,unknown,Hà Nội,75.0,29.75,44.57,73.93,44.18,0,18.78,42.5,50.31
+1656,itviec:https://itviec.com/it-jobs/middle-senior-backend-developer-golang-postgresql-cong-ty-tnhh-dte-ventures-4841,itviec,backend,middle,Hồ Chí Minh,28.75,28.72,46.43,75.87,47.15,1,26.5,38.0,55.0
+1657,itviec:https://itviec.com/it-jobs/data-analyst-bi-power-bi-sql-data-warehouse-etl-cong-ty-co-phan-duoc-thiet-bi-y-te-da-nang-dapharco-3523,itviec,data_analyst_bi,unknown,Hồ Chí Minh,26.25,15.11,24.8,48.49,33.38,1,13.84,20.0,37.55
+1658,itviec:https://itviec.com/it-jobs/senior-net-core-developer-microservices-c-asp-net-vihat-technology-0928,itviec,backend,senior,Hồ Chí Minh,55.0,28.63,43.15,75.51,46.88,1,33.75,50.0,112.5
+1659,itviec:https://itviec.com/it-jobs/mid-sr-java-engineer-springboot-microservices-bonus-epam-vietnam-4221,itviec,other,middle,Hồ Chí Minh,112.5,26.92,37.99,94.55,67.63,0,23.12,37.5,68.75
+1660,itviec:https://itviec.com/it-jobs/devsecops-engineer-khoi-cong-nghe-thong-tin-mb-bank-2347,itviec,devops_cloud,unknown,Hồ Chí Minh,68.75,18.53,31.74,52.73,34.2,0,21.25,35.0,37.5
+1661,itviec:https://itviec.com/it-jobs/qa-specialist-acceleratorapp-3456,itviec,qa_tester,unknown,Hồ Chí Minh,27.5,23.68,34.02,62.13,38.45,1,25.47,33.73,99.49
+1662,itviec:https://itviec.com/it-jobs/data-product-semantic-layer-engineer-fpt-software-0228,itviec,other,unknown,Hà Nội,26.25,26.68,40.64,74.67,47.99,0,25.99,39.92,75.0
+1663,itviec:https://itviec.com/it-jobs/senior-agentics-ai-engineer-vinsmart-future-4148,itviec,data_scientist_ai,senior,Hà Nội,35.0,28.84,41.36,99.21,70.37,1,31.25,41.41,112.5
+1664,itviec:https://itviec.com/it-jobs/security-consultant-offensive-cong-ty-tnhh-nexlab-it-solutions-4821,itviec,other,unknown,Hồ Chí Minh,42.5,21.11,33.3,61.07,39.96,1,24.97,37.5,75.0
+1665,itviec:https://itviec.com/it-jobs/2d-concept-artist-all-level-cong-ty-co-phan-sabogame-3212,itviec,other,unknown,Hà Nội,13.75,15.35,28.84,54.25,38.9,0,25.47,39.92,75.0
+1666,itviec:https://itviec.com/it-jobs/tech-lead-principal-backend-engineer-java-spg-specific-group-vietnam-4156,itviec,backend,lead,Hồ Chí Minh,28.75,35.69,61.71,110.92,75.23,0,37.01,68.75,109.88
+1667,itviec:https://itviec.com/it-jobs/engineering-team-lead-ai-native-java-english-hrs-group-5842,itviec,other,lead,Hồ Chí Minh,98.75,33.99,53.96,110.14,76.15,1,27.66,46.25,112.5
+1668,itviec:https://itviec.com/it-jobs/ky-su-giai-phap-cloud-viettel-group-3452,itviec,other,unknown,Hà Nội,37.5,22.07,33.5,58.38,36.32,1,26.25,39.92,75.0
+1669,itviec:https://itviec.com/it-jobs/tech-lead-ai-automation-e-commerce-platform-airr-labs-5713,itviec,data_scientist_ai,lead,Hồ Chí Minh,100.0,30.19,47.62,99.83,69.64,0,34.24,55.0,106.78
+1671,itviec:https://itviec.com/it-jobs/technical-support-engineer-travel-domain-required-s4bt-solutions-for-business-travel-4837,itviec,other,unknown,Hồ Chí Minh,56.25,21.46,34.66,62.4,40.95,1,25.99,39.92,75.0
+1672,itviec:https://itviec.com/it-jobs/odoo-developer-python-sql-mysql-postgresql-sonha-corp-5645,itviec,erp,unknown,Hà Nội,26.25,15.12,27.41,44.82,29.7,1,16.73,20.0,36.24
+1673,itviec:https://itviec.com/it-jobs/bridge-system-engineer-japanesse-speaking-itviec-recruitment-consulting-0003,itviec,system_network,unknown,Hà Nội,43.75,27.31,44.65,77.24,49.93,1,28.75,50.0,75.0
+1674,itviec:https://itviec.com/it-jobs/junior-middle-software-engineer-net-pixelz-0347,itviec,backend,junior,Hà Nội,60.0,30.29,48.02,75.55,45.25,1,31.87,41.87,58.75
+1675,itviec:https://itviec.com/it-jobs/senior-product-owner-personal-finance-platform-trusting-social-0100,itviec,pm_po,senior,Hồ Chí Minh,62.5,27.64,42.67,70.93,43.29,1,32.74,50.31,58.75
+1676,itviec:https://itviec.com/it-jobs/senior-php-software-engineer-fullstack-saas-product-rakus-vietnam-company-4243,itviec,backend,senior,Hồ Chí Minh,36.25,27.23,40.81,63.98,36.75,1,34.62,50.0,112.5
+1677,itviec:https://itviec.com/it-jobs/junior-data-ai-platform-engineer-sql-python-cong-ty-co-phan-thinklabs-4544,itviec,other,junior,Hà Nội,35.0,21.91,34.99,65.02,43.11,1,30.73,42.5,61.2
+1678,itviec:https://itviec.com/it-jobs/ai-engineer-ngan-hang-tmcp-phuong-dong-ocb-5723,itviec,data_scientist_ai,unknown,Hồ Chí Minh,28.75,30.43,44.38,110.93,80.5,0,28.75,35.0,112.5
+1679,itviec:https://itviec.com/it-jobs/mid-senior-test-automation-engineer-bonus-epam-vietnam-0903,itviec,qa_tester,middle,Hồ Chí Minh,31.25,23.93,36.61,59.4,35.48,1,25.59,34.32,47.8
+1680,itviec:https://itviec.com/it-jobs/techinical-lead-net-vinsmart-future-2229,itviec,backend,unknown,Hồ Chí Minh,60.0,30.27,50.99,97.02,66.75,1,31.25,40.0,60.0
+1681,itviec:https://itviec.com/it-jobs/senior-machine-learning-engineer-mb-bank-1221,itviec,data_scientist_ai,senior,Hồ Chí Minh,75.0,27.89,39.43,89.9,62.01,1,31.25,33.07,112.5
+1682,itviec:https://itviec.com/it-jobs/ai-automation-engineer-bosch-global-software-technologies-company-limited-1524,itviec,data_scientist_ai,unknown,Hồ Chí Minh,31.25,26.54,37.23,72.34,45.8,1,28.49,35.0,112.5
+1683,itviec:https://itviec.com/it-jobs/principal-software-engineer-llm-agents-gradion-0106,itviec,data_scientist_ai,senior,Hồ Chí Minh,31.25,33.69,54.33,108.99,75.29,0,31.25,49.0,112.5
+1684,itviec:https://itviec.com/it-jobs/principal-frontend-engineer-reactjs-vuejs-andpad-vietnam-co-ltd-4651,itviec,frontend,senior,Hồ Chí Minh,28.75,31.09,51.9,101.54,70.45,0,29.37,40.62,84.32
+1685,itviec:https://itviec.com/it-jobs/ho-chi-minh-technical-architect-one-tech-stop-vietnam-company-ltd-0701,itviec,other,unknown,Hồ Chí Minh,75.0,31.19,48.82,79.26,48.07,1,24.97,37.5,75.0
+1686,itviec:https://itviec.com/it-jobs/good-english-urgent-hiring-business-analyst-banking-innotech-vietnam-corporation-2231,itviec,business_analyst,unknown,Hồ Chí Minh,56.25,25.54,38.84,68.55,43.01,1,19.74,32.5,43.75
+1687,itviec:https://itviec.com/it-jobs/business-analyst_chuyen-vien-phan-tich-nghiep-vu-ba-vien-phat-trien-chuyen-doi-xanh-chuyen-doi-so-viet-nam-0948,itviec,business_analyst,unknown,Hà Nội,37.5,23.74,37.91,57.92,34.18,1,19.36,34.32,44.98
+1688,itviec:https://itviec.com/it-jobs/2d-concept-artist-senior-cong-ty-co-phan-sabogame-4427,itviec,other,senior,Hà Nội,16.88,23.39,37.04,64.27,40.88,0,28.23,42.5,75.0
+1689,itviec:https://itviec.com/it-jobs/ho-chi-minh-product-owner-one-tech-stop-vietnam-company-ltd-0737,itviec,pm_po,unknown,Hồ Chí Minh,66.25,26.56,43.18,78.01,51.44,1,23.75,43.75,75.0
+1690,itviec:https://itviec.com/it-jobs/chuyen-gia-van-hanh-core-banking-t24-ngan-hang-tmcp-phuong-dong-ocb-3040,itviec,other,unknown,Hồ Chí Minh,42.5,22.75,37.31,65.1,42.35,1,25.47,39.92,75.0
+1691,itviec:https://itviec.com/it-jobs/full-stack-web-engineer-intern-fresher-php-ruby-zigexn-ventura-5822,itviec,fullstack,intern,Đà Nẵng,3.5,15.9,25.74,49.34,33.44,0,28.75,43.75,77.19
+1692,itviec:https://itviec.com/it-jobs/project-manager-techcombank-1153,itviec,pm_po,unknown,Hà Nội,43.75,26.39,41.77,72.53,46.14,1,27.15,43.75,75.0
+1693,itviec:https://itviec.com/it-jobs/backend-lead-vulcan-labs-5134,itviec,backend,unknown,Hồ Chí Minh,22.5,24.82,43.93,72.94,48.12,0,31.25,40.0,60.0
+1694,itviec:https://itviec.com/it-jobs/business-analyst-banking-finance-shinhan-ds-5152,itviec,business_analyst,unknown,Hồ Chí Minh,25.0,25.48,39.04,65.25,39.77,0,19.36,34.32,44.98
+1695,itviec:https://itviec.com/it-jobs/agentic-ai-engineer-cong-ty-tnhh-nexlab-it-solutions-3914,itviec,data_scientist_ai,unknown,Hồ Chí Minh,31.25,27.82,38.64,97.16,69.35,1,28.49,39.13,112.5
+1696,itviec:https://itviec.com/it-jobs/system-admin-networking-digital-transformation-cong-ty-cp-halcom-viet-nam-0906,itviec,system_network,unknown,Hà Nội,47.5,17.82,30.74,56.15,38.33,1,28.75,50.0,75.0
+1698,itviec:https://itviec.com/it-jobs/ai-tech-lead-context-harness-money-forward-vietnam-co-ltd-4508,itviec,other,lead,Hồ Chí Minh,35.0,30.28,51.93,108.1,77.82,1,27.66,37.5,79.24
+1699,itviec:https://itviec.com/it-jobs/senior-business-analyst-onboard-asap-english-topicus-vietnam-3555,itviec,business_analyst,senior,Hồ Chí Minh,58.75,25.11,38.61,66.33,41.22,1,31.71,37.5,81.34
+1701,itviec:https://itviec.com/it-jobs/java-backend-developer-middle-senior-softroad-viet-nam-3309,itviec,backend,middle,Hà Nội,33.75,27.3,45.75,82.01,54.71,1,26.62,38.0,55.0
+1703,itviec:https://itviec.com/it-jobs/ai-native-fullstack-developer-vibe-coding-developer-mediax-5035,itviec,fullstack,unknown,Hà Nội,13.74,21.87,32.43,58.67,36.8,0,28.75,38.0,62.5
+1704,itviec:https://itviec.com/it-jobs/da-nang-tech-lead-ai-agent-products-doraverse-jsc-tech-ai-3653,itviec,backend,lead,Đà Nẵng,47.5,33.7,51.02,100.18,66.47,1,34.83,61.49,98.75
+1707,itviec:https://itviec.com/it-jobs/middle-senior-java-dev-spring-mysql-mongodb-cong-ty-tnhh-dich-vu-gia-tri-gia-tang-goldengate-4339,itviec,other,middle,Hà Nội,38.0,25.02,34.1,57.67,32.65,1,24.64,37.5,70.57
+1708,itviec:https://itviec.com/it-jobs/devops-engineer-python-aws-linux-techcom-securities-1643,itviec,devops_cloud,unknown,Hà Nội,21.25,21.93,33.07,55.74,33.81,0,21.25,35.0,58.75
+1710,itviec:https://itviec.com/it-jobs/senior-devops-engineer-tpisoftware-co-ltd-3309,itviec,devops_cloud,senior,Hồ Chí Minh,37.5,29.73,43.62,81.7,51.97,1,35.0,37.5,62.95
+1711,itviec:https://itviec.com/it-jobs/data-leader-mymind-5956,itviec,other,unknown,Hồ Chí Minh,43.75,27.02,42.07,88.67,61.65,1,25.99,39.92,75.0
+1713,itviec:https://itviec.com/it-jobs/devops-engineer-soxes-ag-0155,itviec,devops_cloud,unknown,Hồ Chí Minh,35.0,25.88,39.64,72.38,46.5,1,21.25,35.0,37.5
+1714,itviec:https://itviec.com/it-jobs/senior-techlead-net-developer-c-oop-sql-rikkeisoft-4153,itviec,backend,senior,Hà Nội,43.75,27.67,40.53,69.91,42.24,1,33.75,50.0,112.5
+1715,itviec:https://itviec.com/it-jobs/it-database-administrator-specialist-dba-ngan-hang-a-chau-acb-4433,itviec,data_engineer,unknown,Hồ Chí Minh,28.75,27.09,41.55,68.8,41.71,1,26.25,37.5,50.0
+1716,itviec:https://itviec.com/it-jobs/net-developers-english-mortgage-systems-topicus-vietnam-4929,itviec,backend,unknown,Hồ Chí Minh,55.0,29.75,44.45,69.66,39.9,1,31.25,38.75,63.36
+1717,itviec:https://itviec.com/it-jobs/senior-business-analyst-ba-agile-scrum-sql-shs-chung-khoan-sai-gon-ha-noi-2303,itviec,business_analyst,senior,Hà Nội,43.75,23.6,36.66,66.97,43.38,1,32.5,37.75,73.19
+1718,itviec:https://itviec.com/it-jobs/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755,itviec,frontend,unknown,Hồ Chí Minh,56.25,24.52,40.75,66.53,42.01,1,23.57,53.03,63.1
+1719,itviec:https://itviec.com/it-jobs/senior-data-engineer-freelancer-6-months-contract-onpoint-2415,itviec,data_engineer,senior,Hồ Chí Minh,42.5,26.6,42.25,75.64,49.05,1,32.74,41.23,55.59
+1721,itviec:https://itviec.com/it-jobs/senior-leader-fullstack-engineer-net-angular-blogic-systems-0208,itviec,fullstack,senior,Hồ Chí Minh,28.75,31.18,50.16,92.13,60.95,0,33.75,42.48,101.18
+1722,itviec:https://itviec.com/it-jobs/hcm-urgent-middle-senior-ai-engineer-mti-technology-1158,itviec,data_scientist_ai,middle,Hồ Chí Minh,58.75,23.77,44.5,101.44,77.67,1,26.8,37.5,68.75
+1724,itviec:https://itviec.com/it-jobs/business-analyst-3yoe-digital-innovation-5042,itviec,business_analyst,unknown,Hà Nội,22.5,21.74,33.62,55.05,33.31,1,19.74,32.5,43.75
+1725,itviec:https://itviec.com/it-jobs/solution-architect-ai-domain-cloud-kubernetes-cong-ty-co-phan-cmc-openai-4502,itviec,other,unknown,Hà Nội,68.75,30.91,50.52,91.48,60.57,1,26.25,42.5,75.0
+1726,itviec:https://itviec.com/it-jobs/remote-qa-engineer-games-xoai-5944,itviec,qa_tester,unknown,Hà Nội,23.75,21.21,32.67,52.51,31.3,1,22.5,36.25,62.5
+1727,itviec:https://itviec.com/it-jobs/cloud-devops-engineer-open-for-junior-and-middle-lg-cns-viet-nam-2019,itviec,devops_cloud,junior,Hà Nội,56.25,22.61,38.37,69.68,47.07,1,31.87,48.17,63.05
+1728,itviec:https://itviec.com/it-jobs/qa-engineer-intern-english-speaking-hcm-spartan-x-technology-1019,itviec,qa_tester,intern,Hồ Chí Minh,8.75,14.59,23.07,42.14,27.55,0,25.45,36.25,62.5
+1729,itviec:https://itviec.com/it-jobs/lead-product-owner-m_service-momo-3755,itviec,pm_po,unknown,Hồ Chí Minh,28.75,27.17,46.13,73.02,45.86,1,23.75,43.75,75.0
+1730,itviec:https://itviec.com/it-jobs/fullstack-java-developer-good-at-english-lg-cns-viet-nam-2117,itviec,fullstack,unknown,Hà Nội,38.0,31.96,53.31,97.56,65.6,1,28.75,38.0,62.5
+1731,itviec:https://itviec.com/it-jobs/devops-engineer-lg-cns-viet-nam-2447,itviec,devops_cloud,unknown,Hà Nội,21.25,21.47,34.13,57.29,35.82,0,21.25,35.0,58.75
+1732,itviec:https://itviec.com/it-jobs/devops-engineer-aws-cloud-cubicstack-solutions-3443,itviec,devops_cloud,unknown,Hồ Chí Minh,37.5,19.41,32.54,54.93,35.52,1,21.25,35.0,37.5
+1733,itviec:https://itviec.com/it-jobs/epm-sil-embedded-engineer-c-joining-bonus-bosch-global-software-technologies-company-limited-5716,itviec,embedded,unknown,Hồ Chí Minh,37.5,25.44,36.52,61.93,36.49,1,18.59,32.48,49.74
+1734,itviec:https://itviec.com/it-jobs/senior-qc-engineer-api-automation-testing-datvietvac-2458,itviec,qa_tester,senior,Hồ Chí Minh,31.25,25.97,35.75,61.42,35.45,1,31.25,32.5,62.25
+1735,itviec:https://itviec.com/it-jobs/senior-core-banking-operations-specialist-vietbank-1627,itviec,other,senior,Hồ Chí Minh,28.75,26.7,41.36,63.43,36.72,1,28.23,42.5,75.0
+1736,itviec:https://itviec.com/it-jobs/software-engineer-embedded-c-mcu-rtos-lg-electronics-development-vietnam-lgedv-5803,itviec,embedded,unknown,Hà Nội,37.5,25.23,38.05,63.0,37.77,1,21.21,37.5,54.22
+1737,itviec:https://itviec.com/it-jobs/senior-automation-test-ai-qa-qc-api-floware-5414,itviec,qa_tester,senior,Hồ Chí Minh,112.5,28.9,39.15,74.3,45.4,0,31.25,32.5,39.49
+1738,itviec:https://itviec.com/it-jobs/chuyen-vien-van-hanh-giam-sat-he-thong-va-truc-cob-ngan-hang-tnhh-mtv-viet-nam-hien-dai-mbv-5143,itviec,other,unknown,Hà Nội,33.75,22.1,32.17,54.85,32.75,1,25.99,39.92,75.0
+1739,itviec:https://itviec.com/it-jobs/senior-qa-automation-engineer-core-service-inspectorio-1559,itviec,qa_tester,senior,Hồ Chí Minh,16.25,30.32,48.47,91.96,61.64,0,31.25,35.0,62.25
+1740,itviec:https://itviec.com/it-jobs/front-end-developer-php-javascript-html-css-incepit-4351,itviec,frontend,unknown,Hồ Chí Minh,41.25,27.1,43.29,67.65,40.55,1,42.35,56.25,59.85
+1741,itviec:https://itviec.com/it-jobs/senior-software-engineer-python-inspectorio-0914,itviec,other,senior,Hồ Chí Minh,31.25,33.01,58.85,106.56,73.55,0,25.22,49.0,96.75
+1742,itviec:https://itviec.com/it-jobs/data-governance-expert-mb-life-0542,itviec,other,unknown,Hà Nội,75.0,21.32,37.51,72.04,50.72,0,24.97,37.5,75.0
+1743,itviec:https://itviec.com/it-jobs/chief-information-offlicer-cio-tap-doan-y-khoa-sai-gon-1800,itviec,other,director,Hồ Chí Minh,46.25,33.91,57.43,102.28,68.37,1,25.99,38.0,75.0
+1744,itviec:https://itviec.com/it-jobs/technical-project-manager-agile-scrum-apis-cloud-cubicstack-solutions-4757,itviec,pm_po,unknown,Hồ Chí Minh,42.5,29.89,50.12,102.56,72.68,1,27.15,43.75,75.0
+1745,itviec:https://itviec.com/it-jobs/it-system-engineer-infrastructure-engineer-tap-doan-donacoop-4155,itviec,system_network,unknown,Tỉnh khác / nhiều tỉnh,75.0,20.69,35.14,56.45,35.76,0,38.67,47.5,58.24
+1746,itviec:https://itviec.com/it-jobs/principal-java-kotlin-engineer-spring-security-auth-money-forward-vietnam-co-ltd-1048,itviec,other,senior,Hồ Chí Minh,58.75,31.17,48.68,95.53,64.36,1,25.73,42.5,92.01
+1747,itviec:https://itviec.com/it-jobs/senior-it-service-operations-specialist-vietbank-5005,itviec,other,senior,Hồ Chí Minh,28.75,25.85,37.45,60.07,34.22,1,28.23,42.5,75.0
+1748,itviec:https://itviec.com/it-jobs/backend-engineer-core-team-savyint-group-1604,itviec,backend,unknown,Hà Nội,35.0,24.26,34.79,58.02,33.76,1,31.25,40.0,60.0
+1749,itviec:https://itviec.com/it-jobs/ai-engineer-fpt-software-1353,itviec,data_scientist_ai,unknown,Tỉnh khác / nhiều tỉnh,28.75,26.9,43.38,93.88,66.98,1,27.98,35.0,112.5
+1750,itviec:https://itviec.com/it-jobs/team-leader-technical-leader-tma-solutions-3926,itviec,other,lead,Hồ Chí Minh,112.5,33.45,58.62,110.76,77.31,0,27.66,37.5,79.24
+1752,itviec:https://itviec.com/it-jobs/expert-backend-engineer-golang-microservices-datvietvac-4654,itviec,backend,unknown,Hồ Chí Minh,37.5,30.1,46.83,92.74,62.64,1,31.25,40.0,60.0
+1754,itviec:https://itviec.com/it-jobs/ai-engineer-bosch-global-software-technologies-company-limited-4016,itviec,data_scientist_ai,unknown,Hồ Chí Minh,112.5,29.07,41.26,94.92,65.84,0,28.49,35.0,112.5
+1755,itviec:https://itviec.com/it-jobs/it-infrastructure-engineer-mid-senior-k-media-0524,itviec,system_network,middle,Hà Nội,68.75,24.42,36.18,57.67,33.25,0,24.64,37.5,70.57
+1756,itviec:https://itviec.com/it-jobs/senior-qa-manager-qa-qc-tester-english-nakivo-0339,itviec,qa_tester,manager,Hồ Chí Minh,101.25,28.59,43.32,74.64,46.05,0,35.0,51.23,75.0
+1757,itviec:https://itviec.com/it-jobs/senior-ai-native-engineer-react-next-js-flutter-datvietvac-5500,itviec,mobile,senior,Hồ Chí Minh,112.5,17.19,33.93,65.64,48.45,0,28.75,41.25,75.0
+1758,itviec:https://itviec.com/it-jobs/senior-software-engineer-javascipt-inspectorio-1206,itviec,other,senior,Hồ Chí Minh,56.25,29.98,49.33,96.48,66.5,1,25.22,49.0,96.75
+1759,itviec:https://itviec.com/it-jobs/chuyen-vien-cao-cap-chuyen-gia-van-hanh-ung-dung-opn-ngan-hang-tnhh-mtv-viet-nam-hien-dai-mbv-4517,itviec,other,senior,Hà Nội,75.0,26.21,39.88,69.86,43.65,0,26.25,40.0,75.0
+1760,itviec:https://itviec.com/it-jobs/automation-qa-qc-test-lead-manager-sdet-ai-money-forward-vietnam-co-ltd-2346,itviec,qa_tester,unknown,Hồ Chí Minh,112.5,31.9,50.01,92.68,60.78,0,22.5,36.25,62.5
+1761,itviec:https://itviec.com/it-jobs/senior-database-officer-sql-oracle-postgresql-etl-mcredit-cong-ty-tai-chinh-tnhh-mb-shinsei-5154,itviec,data_engineer,senior,Hà Nội,26.25,25.32,37.25,63.74,38.42,1,32.74,41.23,55.59
+1762,itviec:https://itviec.com/it-jobs/team-leader-japanese-n2-cube-system-viet-nam-1603,itviec,other,lead,Hồ Chí Minh,46.25,23.65,37.21,58.73,35.07,1,32.58,53.03,112.5
+1763,itviec:https://itviec.com/it-jobs/business-analyst-erp-logistics-wms-cellphones-2214,itviec,business_analyst,unknown,Hồ Chí Minh,18.75,20.25,33.4,56.18,35.93,0,22.99,32.5,43.75
+1765,itviec:https://itviec.com/it-jobs/devops-engineer-con-cung-4206,itviec,devops_cloud,unknown,Hồ Chí Minh,35.0,24.79,39.39,67.23,42.44,1,21.25,35.0,56.17
+1766,itviec:https://itviec.com/it-jobs/senior-sap-pp-consultant-itviec-recruitment-consulting-2237,itviec,erp,senior,Hồ Chí Minh,20.0,24.59,42.99,77.34,52.75,0,28.75,41.25,75.0
+1767,itviec:https://itviec.com/it-jobs/middle-senior-ios-developer-swift-ngan-hang-tmcp-phuong-dong-ocb-4406,itviec,mobile,middle,Hồ Chí Minh,15.0,20.49,36.56,67.79,47.3,0,23.12,37.5,68.75
+1768,itviec:https://itviec.com/it-jobs/hcm-urgent-middle-senior-data-scientist-mti-technology-2354,itviec,data_scientist_ai,middle,Hồ Chí Minh,50.0,32.06,46.16,108.21,76.14,1,26.8,37.5,68.75
+1769,itviec:https://itviec.com/it-jobs/senior-backend-developers-golang-nodejs-vus-2015,itviec,backend,senior,Hồ Chí Minh,75.0,29.72,41.67,78.59,48.87,1,33.75,42.48,112.5
+1771,itviec:https://itviec.com/it-jobs/intermediate-it-business-analyst-specialist-wilmar-clv-cambodia-laos-vietnam-3814,itviec,business_analyst,unknown,Hồ Chí Minh,16.25,19.77,32.38,58.67,38.89,0,20.72,34.32,45.49
+1772,itviec:https://itviec.com/it-jobs/senior-platform-engineering-devops-sre-linux-globaltech-1507,itviec,devops_cloud,senior,Hồ Chí Minh,37.5,26.29,37.55,65.36,39.07,1,35.0,35.0,56.25
+1774,itviec:https://itviec.com/it-jobs/principal-engineer-backbase-platform-ngan-hang-tmcp-phuong-dong-ocb-3240,itviec,other,senior,Hồ Chí Minh,112.5,30.45,50.05,109.23,78.78,0,28.23,42.5,75.0
+1775,itviec:https://itviec.com/it-jobs/analytics-engineer-data-engineer-data-analyst-amanotes-4528,itviec,data_engineer,unknown,Hồ Chí Minh,42.5,25.81,38.87,68.29,42.48,1,26.25,35.0,49.23
+1776,itviec:https://itviec.com/it-jobs/senior-devops-engineer-vinsmart-future-3151,itviec,devops_cloud,senior,Hà Nội,35.0,28.84,43.49,90.97,62.13,1,35.0,37.5,56.25
+1779,itviec:https://itviec.com/it-jobs/senior-it-business-analyst-mcredit-cong-ty-tai-chinh-tnhh-mb-shinsei-1920,itviec,business_analyst,senior,Hà Nội,49.0,26.47,40.69,71.33,44.86,1,31.71,37.5,81.34
+1780,itviec:https://itviec.com/it-jobs/middle-senior-backend-engineer-golang-k8s-makinarocks-4923,itviec,backend,middle,Hồ Chí Minh,50.0,26.92,38.17,85.72,58.8,1,26.62,38.0,55.0
+1781,itviec:https://itviec.com/it-jobs/application-support-master-data-management-specialist-solar-service-and-solution-2205,itviec,other,unknown,Hồ Chí Minh,37.5,21.97,35.38,63.66,41.7,1,26.25,42.5,75.0
+1783,itviec:https://itviec.com/it-jobs/devsecops-expert-kubernetes-aws-terraform-vinsoc-4015,itviec,devops_cloud,unknown,Hà Nội,68.75,24.36,38.86,66.45,42.09,0,21.25,35.0,56.17
+1784,itviec:https://itviec.com/it-jobs/c-software-engineer-toshiba-software-development-viet-nam-co-ltd-2504,itviec,other,unknown,Hà Nội,35.0,25.25,40.37,66.55,41.3,1,26.25,42.5,75.0
+1785,itviec:https://itviec.com/it-jobs/2-senior-qa-qc-800-1800-rangstrup-it-vietnam-0056,itviec,qa_tester,senior,Hồ Chí Minh,32.5,26.07,39.57,67.34,41.26,1,31.25,35.0,62.12
+1786,itviec:https://itviec.com/it-jobs/senior-pentester-red-team-python-powershell-ai-abbank-5426,itviec,qa_tester,senior,Hà Nội,35.0,27.1,37.9,68.01,40.91,1,31.25,35.0,62.25
+1787,itviec:https://itviec.com/it-jobs/senior-business-analyst-erp-ai-solutions-tin-hoc-dai-duong-3115,itviec,business_analyst,senior,Hồ Chí Minh,112.5,19.88,31.87,57.31,37.43,0,32.5,37.75,58.23
+1788,itviec:https://itviec.com/it-jobs/senior-backend-developer-nodejs-offspring-digital-viet-nam-3811,itviec,backend,senior,Hà Nội,38.75,22.19,33.26,56.88,34.69,1,33.75,50.0,99.62
+1792,itviec:https://itviec.com/it-jobs/senior-business-analyst-bank-fintech-itviec-recruitment-consulting-4238,itviec,business_analyst,senior,Hồ Chí Minh,32.5,30.14,49.42,77.31,47.17,1,32.1,40.77,78.1
+1793,itviec:https://itviec.com/it-jobs/lap-trinh-vien-net-developer-asp-net-c-sql-cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig-2546,itviec,backend,unknown,Hà Nội,43.75,25.2,39.22,60.75,35.55,1,31.25,38.75,63.36
+1794,itviec:https://itviec.com/it-jobs/ai-engineer-middle-senior-saigon-technology-2800,itviec,data_scientist_ai,middle,Đà Nẵng,28.75,25.43,37.65,88.91,63.47,1,23.12,37.5,68.75
+1795,itviec:https://itviec.com/it-jobs/milient-qa-automation-engineer-python-js-bash-scandinavian-software-park-1732,itviec,qa_tester,unknown,Hà Nội,52.5,24.92,37.28,65.16,40.24,1,22.87,33.73,62.5
+1796,itviec:https://itviec.com/it-jobs/bridge-system-engineer-japanese-n2-itviec-recruitment-consulting-4252,itviec,system_network,unknown,Hồ Chí Minh,46.25,26.16,42.18,72.06,45.9,1,28.75,50.0,75.0
+1798,itviec:https://itviec.com/it-jobs/ky-su-phan-tich-nghiep-vu-business-analyst-vic-viettel-group-5045,itviec,business_analyst,unknown,Hà Nội,37.5,20.9,31.58,54.9,34.0,1,19.8,31.87,42.59
+1799,itviec:https://itviec.com/it-jobs/deputy-sap-manager-seasonal-8-months-wilmar-clv-cambodia-laos-vietnam-2053,itviec,erp,unknown,Hồ Chí Minh,20.0,21.66,40.56,78.16,56.49,0,15.79,20.49,39.55
+1800,itviec:https://itviec.com/it-jobs/it-specialist-chinese-speaking-cosco-shipping-lines-viet-nam-3211,itviec,other,unknown,Hồ Chí Minh,32.5,19.35,31.86,57.99,38.63,1,24.97,37.5,75.0
+1801,itviec:https://itviec.com/it-jobs/software-engineer-python-c-c-greystone-data-systems-vietnam-0920,itviec,other,unknown,Hồ Chí Minh,50.0,20.0,32.14,55.11,35.11,1,26.25,42.5,75.0
+1802,itviec:https://itviec.com/it-jobs/middle-to-senior-backend-engineer-net-azure-code-leap-1048,itviec,backend,middle,Hồ Chí Minh,55.0,29.08,47.74,68.87,39.79,1,28.75,41.25,58.75
+1803,itviec:https://itviec.com/it-jobs/frontend-developer-sqreem-technologies-vn-pte-ltd-2959,itviec,frontend,unknown,Hồ Chí Minh,50.0,26.76,40.77,95.19,68.43,1,22.53,50.0,58.55
+1804,itviec:https://itviec.com/it-jobs/tmo-devops-engineer-senior-manager-devsecops-aws-ngan-hang-a-chau-acb-0103,itviec,devops_cloud,senior,Hồ Chí Minh,35.0,27.4,40.47,69.43,42.04,1,35.0,35.0,56.25
+1806,itviec:https://itviec.com/it-jobs/business-analyst-smartbit-technology-0832,itviec,business_analyst,unknown,Hồ Chí Minh,32.5,22.24,33.73,59.05,36.81,1,19.36,34.32,44.98
+1807,itviec:https://itviec.com/it-jobs/devops-engineer-linux-kubernetes-docker-jenkins-cong-ty-tnhh-thuong-mai-dich-vu-gpet-1517,itviec,devops_cloud,unknown,Hồ Chí Minh,35.0,22.12,33.46,54.66,32.54,1,21.25,35.0,37.5
+1808,itviec:https://itviec.com/it-jobs/caspeco-senior-fullstack-developer-net-java-js-scandinavian-software-park-0123,itviec,fullstack,senior,Hà Nội,60.0,29.93,45.35,93.25,63.32,1,33.75,43.75,93.96
+1809,itviec:https://itviec.com/it-jobs/automotive-software-integration-engineer-c-python-bosch-global-software-technologies-company-limited-2918,itviec,other,unknown,Hà Nội,35.0,22.02,36.22,56.49,34.47,1,26.25,42.5,75.0
+1810,itviec:https://itviec.com/it-jobs/product-owner-khoi-ngan-hang-so-mb-bank-2138,itviec,pm_po,unknown,Tỉnh khác / nhiều tỉnh,43.75,24.25,41.08,70.0,45.74,1,27.15,43.75,75.0
+1812,itviec:https://itviec.com/it-jobs/senior-backend-developer-java-id12288-vpbank-3900,itviec,backend,senior,Hà Nội,38.0,28.88,41.75,76.92,48.04,1,34.62,50.0,112.5
+1813,itviec:https://itviec.com/it-jobs/cloud-native-devops-engineer-endava-viet-nam-5841,itviec,devops_cloud,unknown,Hồ Chí Minh,35.0,21.95,36.42,64.0,42.04,1,21.25,35.0,56.17
+1814,itviec:https://itviec.com/it-jobs/backend-developer-odoo-php-vic-viettel-group-1435,itviec,backend,unknown,Hà Nội,33.75,26.45,38.66,60.83,34.38,1,31.25,40.0,60.0
+1815,itviec:https://itviec.com/it-jobs/fullstack-developer-java-angular-vic-viettel-group-1844,itviec,fullstack,unknown,Hà Nội,33.75,26.15,37.57,62.6,36.45,1,28.75,38.75,69.73
+1816,itviec:https://itviec.com/it-jobs/middle-to-senior-data-analyst-saas-us-product-flodesk-1445,itviec,data_analyst_bi,middle,Đà Nẵng,68.75,23.64,37.88,72.05,48.41,1,24.12,36.25,58.75
+1817,itviec:https://itviec.com/it-jobs/enterprise-security-architect-itviec-recruitment-consulting-0818,itviec,security,unknown,Hồ Chí Minh,42.5,30.89,48.76,79.13,48.25,1,21.01,39.33,81.45
+1818,itviec:https://itviec.com/it-jobs/solution-architect-hitachi-digital-services-5605,itviec,other,unknown,Hồ Chí Minh,112.5,32.26,55.67,108.79,76.53,0,26.25,39.92,75.0
+1819,itviec:https://itviec.com/it-jobs/mobile-security-researcher-up-to-100m-g-group-5100,itviec,other,unknown,Hà Nội,35.0,19.95,31.06,51.34,31.38,1,25.99,39.92,75.0
+1820,itviec:https://itviec.com/it-jobs/data-business-analyst-id12287-vpbank-1219,itviec,business_analyst,unknown,Hà Nội,26.25,22.87,36.95,59.48,36.61,1,19.36,34.32,44.98
+1821,itviec:https://itviec.com/it-jobs/head-of-information-security-cong-ty-co-phan-chung-khoan-vpbank-2929,itviec,security,manager,Hà Nội,75.0,33.02,52.7,86.08,53.06,1,35.0,52.5,95.35
+1823,itviec:https://itviec.com/it-jobs/data-governance-sql-data-quality-data-privacy-vietinbank-5311,itviec,other,unknown,Hà Nội,26.25,21.78,35.63,66.18,44.39,1,25.99,39.92,75.0
+1824,itviec:https://itviec.com/it-jobs/expert-platform-devops-engineer-id12290-vpbank-1513,itviec,devops_cloud,unknown,Hà Nội,21.25,27.94,43.47,86.74,58.79,0,21.25,35.0,58.75
+1825,itviec:https://itviec.com/it-jobs/senior-it-business-analyst-smart-pay-0233,itviec,business_analyst,senior,Hồ Chí Minh,28.75,23.64,40.15,68.43,44.8,1,32.5,43.75,66.9
+1826,itviec:https://itviec.com/it-jobs/iot-security-researcher-up-to-100m-g-group-5238,itviec,embedded,unknown,Hà Nội,50.0,21.1,31.83,51.54,30.44,1,27.15,37.5,54.48
+1828,itviec:https://itviec.com/it-jobs/ho-chi-minh-agile-delivery-manager-one-tech-stop-vietnam-company-ltd-0146,itviec,other,manager,Hồ Chí Minh,32.5,31.81,54.27,102.83,71.02,1,27.4,39.25,62.5
+1830,itviec:https://itviec.com/it-jobs/full-stack-developer-node-js-vue-js-angular-ionic-intowell-5924,itviec,fullstack,unknown,Hà Nội,33.75,25.28,38.42,61.64,36.36,1,28.75,38.0,62.5
+1831,itviec:https://itviec.com/it-jobs/junior-senior-full-stack-tester-auto-manual-kms-technology-2011,itviec,fullstack,junior,Hồ Chí Minh,36.25,20.99,36.75,92.49,71.5,1,29.73,42.5,59.5
+1832,itviec:https://itviec.com/it-jobs/cloud-engineer-focus-security-patching-remediation-fwd-vtc-0705,itviec,devops_cloud,unknown,Hồ Chí Minh,37.5,21.98,33.3,56.28,34.31,1,21.25,35.0,56.17
+1833,itviec:https://itviec.com/it-jobs/devops-lead-coder-trove-3542,itviec,devops_cloud,unknown,Hồ Chí Minh,35.0,22.21,36.34,61.04,38.83,1,21.25,35.0,37.5
+1834,itviec:https://itviec.com/it-jobs/data-steward-sql-bi-data-quality-data-analysis-vietinbank-4317,itviec,data_analyst_bi,unknown,Hà Nội,26.25,18.82,30.57,57.0,38.18,1,13.84,20.0,37.55
+1835,itviec:https://itviec.com/it-jobs/good-english-middle-qa-qc-engineer-innotech-vietnam-corporation-3138,itviec,qa_tester,middle,Hồ Chí Minh,58.75,25.23,35.58,58.78,33.55,1,32.12,36.25,44.84
+1837,itviec:https://itviec.com/it-jobs/chuyen-vien-cao-cap-quan-ly-du-lieu-master-data-mcredit-cong-ty-tai-chinh-tnhh-mb-shinsei-1044,itviec,other,senior,Hà Nội,26.25,23.21,35.13,67.74,44.53,1,28.23,42.5,75.0
+1840,itviec:https://itviec.com/it-jobs/english-junior-mid-business-analyst-laidon-group-5149,itviec,business_analyst,junior,Hồ Chí Minh,58.75,20.28,33.98,60.69,40.41,1,29.83,37.11,64.31
+1841,itviec:https://itviec.com/it-jobs/senior-qc-engineer-vinsmart-future-2929,itviec,qa_tester,senior,Hà Nội,35.0,23.42,34.41,57.0,33.59,1,31.25,32.5,62.25
+1842,itviec:https://itviec.com/it-jobs/cvcc-van-hanh-co-so-du-lieu-dba-databse-oracle-linux-cong-ty-co-phan-chung-khoan-vpbank-3150,itviec,data_engineer,senior,Hà Nội,38.0,20.35,30.85,53.99,33.64,1,35.29,42.5,62.95
+1844,itviec:https://itviec.com/it-jobs/solution-architect-java-net-oracle-api-cong-ty-co-phan-chung-khoan-vpbank-3950,itviec,backend,unknown,Hà Nội,60.0,29.87,45.01,78.45,48.58,1,31.98,41.83,66.0
+1846,itviec:https://itviec.com/it-jobs/software-developer-net-power-bi-microsoft-dynamics-mdc-precision-vietnam-1530,itviec,backend,unknown,Hồ Chí Minh,60.0,26.72,43.23,71.01,44.28,1,33.75,41.25,60.0
+1847,itviec:https://itviec.com/it-jobs/junior-fullstack-native-ai-engineer-sunteco-3743,itviec,fullstack,junior,Hà Nội,35.0,19.16,32.96,65.67,46.51,1,31.87,48.17,63.05
+1848,itviec:https://itviec.com/it-jobs/fullstack-engineer-typescript-java-python-golang-papaya-insurtech-3211,itviec,fullstack,senior,Hồ Chí Minh,28.75,29.09,44.0,89.92,60.83,0,34.98,46.77,95.61
+1849,itviec:https://itviec.com/it-jobs/infrastructure-security-manager-windows-linux-thoi-trang-lining_cong-ty-tnhh-quoc-te-hai-long-2642,itviec,system_network,unknown,Tỉnh khác / nhiều tỉnh,75.0,24.7,40.4,66.15,41.46,0,28.75,46.87,68.8
+1850,itviec:https://itviec.com/it-jobs/senior-odoo-software-engineer-python-cong-ty-tnhh-wir-group-0900,itviec,erp,senior,Hà Nội,35.0,21.36,33.82,59.16,37.8,1,28.75,41.25,75.0
+1851,itviec:https://itviec.com/it-jobs/ai-application-prompt-engineering-rag-agentic-ai-cong-ty-co-phan-truyen-thong-tap-trung-mat-troi-vang-2829,itviec,data_scientist_ai,unknown,Hồ Chí Minh,112.5,23.62,37.71,76.75,53.13,0,28.49,35.0,112.5
+1853,itviec:https://itviec.com/it-jobs/backend-developer-java-mysql-postgresql-dosoftpro-4517,itviec,backend,unknown,Hồ Chí Minh,32.5,26.16,37.76,68.07,41.91,1,31.98,41.83,66.0
+1855,itviec:https://itviec.com/it-jobs/game-developer-unity-c-oop-funtom-games-5123,itviec,game,unknown,Hà Nội,28.75,21.93,34.59,59.91,37.98,1,23.75,37.5,75.0
+1856,itviec:https://itviec.com/it-jobs/tech-lead-senior-fullstack-developer-nodejs-reactjs-cong-ty-tnhh-xe-dien-bluera-viet-nhat-2116,itviec,fullstack,lead,Hồ Chí Minh,50.0,26.06,40.25,67.92,41.86,1,37.01,68.75,109.88
+1857,itviec:https://itviec.com/it-jobs/vai-chuyen-vien-kiem-thu-phan-mem-viettel-group-3915,itviec,qa_tester,unknown,Hà Nội,36.25,24.64,34.33,60.6,35.96,1,25.47,33.73,99.49
+1858,itviec:https://itviec.com/it-jobs/chief-enterprise-architect-cea-itviec-recruitment-consulting-3114,itviec,other,director,Hà Nội,56.25,35.34,65.52,107.64,72.3,1,25.99,38.0,75.0
+1859,itviec:https://itviec.com/it-jobs/senior-data-engineer-kingfoodmart-4145,itviec,data_engineer,senior,Hồ Chí Minh,42.5,27.42,41.85,72.41,44.99,1,32.74,41.23,55.59
+1860,itviec:https://itviec.com/it-jobs/software-architect-cloud-ci-cd-devops-ol-vietnam-1137,itviec,devops_cloud,unknown,Hồ Chí Minh,35.0,27.36,42.71,78.99,51.63,1,21.25,35.0,56.17
+1861,itviec:https://itviec.com/it-jobs/data-engineer-lg-cns-viet-nam-5553,itviec,data_engineer,unknown,Hà Nội,26.25,22.43,34.95,63.36,40.93,1,26.25,39.92,58.45
+1862,itviec:https://itviec.com/it-jobs/expert-it-business-analysis-banking-techcombank-5257,itviec,business_analyst,unknown,Hà Nội,18.75,22.21,35.42,66.17,43.97,0,22.99,32.5,43.75
+1863,itviec:https://itviec.com/it-jobs/program-manager-fintech-payments-and-digital-banking-vietpay-corporation-5940,itviec,other,unknown,Hà Nội,75.0,26.81,46.78,94.6,67.8,1,24.97,37.5,75.0
+1865,itviec:https://itviec.com/it-jobs/blockchain-software-engineer-senior-expert-techcom-securities-4127,itviec,other,senior,Hà Nội,37.5,25.75,35.65,58.53,32.78,1,26.25,42.5,75.0
+1866,itviec:https://itviec.com/it-jobs/software-developer-net-c-c-hansen-technologies-0421,itviec,backend,unknown,Hồ Chí Minh,55.0,29.83,45.24,72.72,42.89,1,31.25,38.75,63.36
+1867,itviec:https://itviec.com/it-jobs/data-solutions-architect-lead-data-engineer-airr-labs-1434,itviec,data_engineer,unknown,Hồ Chí Minh,62.5,27.67,44.3,83.15,55.49,1,26.25,37.5,50.0
+1868,itviec:https://itviec.com/it-jobs/senior-java-developer-upto-45m-gross-softroad-viet-nam-2520,itviec,backend,senior,Hà Nội,33.75,27.79,41.22,64.38,36.59,1,33.75,50.0,112.5
+1870,itviec:https://itviec.com/it-jobs/senior-ai-engineer-python-llm-nlp-deep-learning-vihat-technology-1017,itviec,data_scientist_ai,senior,Hồ Chí Minh,31.25,26.49,39.51,71.49,45.0,1,31.25,49.0,112.5
+1871,itviec:https://itviec.com/it-jobs/senior-devops-engineer-timo-5004,itviec,devops_cloud,senior,Hồ Chí Minh,35.0,29.09,42.64,76.83,47.74,1,35.0,37.5,59.51
+1872,itviec:https://itviec.com/it-jobs/sdet-sr-automation-engineer-timo-0102,itviec,other,senior,Hồ Chí Minh,40.0,26.5,39.02,65.68,39.18,1,25.73,42.5,92.01
+1873,itviec:https://itviec.com/it-jobs/senior-network-engineer-timo-2553,itviec,other,senior,Hồ Chí Minh,42.5,26.83,40.71,63.39,36.56,1,25.73,42.5,92.01
+1874,itviec:https://itviec.com/it-jobs/fintech-frontend-dev-javascript-react-new-wealth-2706,itviec,frontend,unknown,Hồ Chí Minh,56.25,24.84,39.94,70.32,45.48,1,19.73,50.0,63.1
+1875,itviec:https://itviec.com/it-jobs/back-end-engineer-python-or-ruby-infrastructure-the-umdenken-0924,itviec,backend,unknown,Hồ Chí Minh,31.25,27.9,43.4,66.07,38.17,1,31.98,41.83,66.0
+1876,itviec:https://itviec.com/it-jobs/ux-ui-design-game-cong-ty-co-phan-sabogame-0114,itviec,other,unknown,Hà Nội,35.0,17.01,28.03,49.43,32.43,1,25.47,39.92,75.0
+1878,itviec:https://itviec.com/it-jobs/finops-and-entitlements-manager-aws-azure-hansen-technologies-3220,itviec,other,unknown,Hồ Chí Minh,35.0,21.76,37.71,72.56,50.8,1,25.47,39.92,75.0
+1879,itviec:https://itviec.com/it-jobs/ai-native-full-stack-developer-intern-icon-consulting-group-1155,itviec,fullstack,intern,Hồ Chí Minh,5.62,16.58,25.8,64.9,48.31,0,28.75,43.75,77.19
+1880,itviec:https://itviec.com/it-jobs/lead-principal-backend-engineer-java-vinamilk-2438,itviec,backend,senior,Hồ Chí Minh,58.75,33.35,53.42,110.07,76.73,1,33.75,42.48,112.5
+1882,itviec:https://itviec.com/it-jobs/data-scientist-ml-aws-azure-cloud-vietinbank-1153,itviec,data_scientist_ai,unknown,Hà Nội,68.75,25.53,37.72,67.62,42.09,0,27.98,35.0,112.5
+1885,itviec:https://itviec.com/it-jobs/remote-fullstack-developer-typescript-node-js-nestjs-orgscale-recruitment-4352,itviec,fullstack,unknown,Hồ Chí Minh,50.0,29.43,45.03,74.84,45.41,1,28.75,36.87,99.62
+1886,itviec:https://itviec.com/it-jobs/quality-control-engineer-manual-automation-tester-restaff-house-of-norway-4945,itviec,qa_tester,unknown,Hồ Chí Minh,31.25,26.78,41.34,73.02,46.24,1,22.5,36.25,62.5
+1887,itviec:https://itviec.com/it-jobs/bshield-senior-devops-engineer-linux-kubernetes-aws-verichains-5627,itviec,devops_cloud,senior,Tỉnh khác / nhiều tỉnh,35.0,24.86,38.15,66.64,41.77,1,35.0,35.0,56.25
+1888,itviec:https://itviec.com/it-jobs/senior-technical-analyst-english-agile-scrum-master-topicus-vietnam-1622,itviec,pm_po,senior,Hồ Chí Minh,58.75,27.94,43.82,74.16,46.22,1,32.5,45.0,62.5
+1889,itviec:https://itviec.com/it-jobs/middle-senior-software-engineer-ai-augmented-flinters-vietnam-0958,itviec,other,middle,Hà Nội,35.0,26.66,38.89,86.44,59.78,1,23.12,37.5,68.75
+1893,itviec:https://itviec.com/it-jobs/business-project-associate-china-market-preferred-athena-studio-1354,itviec,other,unknown,Hồ Chí Minh,32.5,24.24,38.86,68.0,43.77,1,26.25,42.5,75.0
+1894,itviec:https://itviec.com/it-jobs/senior-network-engineer-datacenter-security-operation-iij-global-solutions-viet-nam-4440,itviec,other,senior,Hồ Chí Minh,42.5,26.85,38.95,62.44,35.59,1,26.25,40.0,75.0
+1895,itviec:https://itviec.com/it-jobs/ai-engineer-llm-python-docker-api-rag-vietinbank-0426,itviec,data_scientist_ai,unknown,Hà Nội,35.0,26.46,39.83,72.96,46.51,1,27.98,35.0,112.5
+1896,itviec:https://itviec.com/it-jobs/core-systems-center-director-fe-credit-3713,itviec,other,director,Hồ Chí Minh,32.5,34.77,57.09,86.12,51.35,0,26.25,42.5,82.27
+1897,itviec:https://itviec.com/it-jobs/senior-expert-database-administrator-oracle-cong-ty-co-phan-thanh-toan-so-mobifone-1453,itviec,data_engineer,senior,Hà Nội,38.0,25.16,34.46,66.22,41.06,1,27.4,42.5,54.94
+1898,itviec:https://itviec.com/it-jobs/expert-software-engineering-java-techcombank-3822,itviec,other,unknown,Hà Nội,60.0,28.99,52.5,99.86,70.87,1,25.47,39.92,75.0
+1900,itviec:https://itviec.com/it-jobs/english-required-senior-project-manager-uk-timezone-laidon-group-4431,itviec,pm_po,senior,Hồ Chí Minh,58.75,30.73,48.7,79.56,48.84,1,32.5,43.75,59.48
+1901,itviec:https://itviec.com/it-jobs/technical-architect-kotlin-java-spring-boot-ai-tma-solutions-4634,itviec,other,unknown,Hồ Chí Minh,36.25,33.18,55.26,100.63,67.45,1,26.25,42.5,75.0
+1902,itviec:https://itviec.com/it-jobs/senior-it-product-business-analyst-po-assistant-bosch-global-software-technologies-company-limited-0301,itviec,business_analyst,senior,Hồ Chí Minh,75.0,29.82,47.34,92.4,62.58,1,32.5,43.75,66.9
+1903,itviec:https://itviec.com/it-jobs/game-server-developer-c-mysql-cong-ty-tnhh-cong-nghe-tamron-viet-nam-4832,itviec,other,unknown,Hồ Chí Minh,23.75,22.4,31.58,53.43,31.03,1,26.25,39.92,75.0
+1904,itviec:https://itviec.com/it-jobs/sap-sd-consultant-wilmar-clv-cambodia-laos-vietnam-3954,itviec,erp,unknown,Hồ Chí Minh,20.0,19.55,31.18,54.9,35.35,1,15.79,20.49,39.55
+1906,itviec:https://itviec.com/it-jobs/senior-lead-test-automation-python-playwright-bosch-global-software-technologies-company-limited-5635,itviec,qa_tester,senior,Hồ Chí Minh,31.25,28.7,43.55,83.61,54.91,1,31.25,35.0,62.12
+1908,itviec:https://itviec.com/it-jobs/business-analyst-agile-sql-dosoftpro-5832,itviec,business_analyst,unknown,Hồ Chí Minh,32.5,20.1,32.62,57.64,37.54,1,19.36,34.32,44.98
+1910,itviec:https://itviec.com/it-jobs/avvc-events-engineer-tech-lounge-av-hanoi-nab-innovation-centre-vietnam-0637,itviec,other,unknown,Hà Nội,56.25,18.15,29.76,58.86,40.71,1,25.99,39.92,75.0
+1911,itviec:https://itviec.com/it-jobs/senior-fullstack-php-developer-trung-tam-cong-nghe-thong-tin-mobifone-0132,itviec,fullstack,senior,Hà Nội,33.75,26.2,38.78,66.49,40.29,1,32.68,43.75,68.66
+1912,itviec:https://itviec.com/it-jobs/senior-backend-developer-golang-dnse-1612,itviec,backend,senior,Hà Nội,35.0,27.52,37.81,65.79,38.28,1,33.75,50.0,72.43
+1913,itviec:https://itviec.com/it-jobs/it-operations-support-lead-bosch-global-software-technologies-company-limited-3100,itviec,other,unknown,Hồ Chí Minh,32.5,27.44,43.76,74.69,47.25,1,26.25,42.5,75.0
+1914,itviec:https://itviec.com/it-jobs/ai-engineer-id12167-vpbank-1705,itviec,data_scientist_ai,unknown,Hà Nội,35.0,29.98,42.35,90.33,60.35,1,28.49,39.13,112.5
+1916,itviec:https://itviec.com/it-jobs/senior-it-product-marketing-specialist-product-owner-bosch-global-software-technologies-company-limited-2555,itviec,pm_po,senior,Hồ Chí Minh,66.25,31.67,52.31,96.19,64.52,1,32.5,43.75,59.48
+1917,itviec:https://itviec.com/it-jobs/chuyen-vien-quan-ly-du-an-phan-mem-trung-tam-cong-nghe-thong-tin-mobifone-5846,itviec,pm_po,unknown,Hà Nội,43.75,26.52,41.89,67.47,40.95,1,24.21,43.75,66.25
+1918,itviec:https://itviec.com/it-jobs/hanoi-principal-lead-fullstack-qa-engineer-auto-ai-money-forward-vietnam-co-ltd-4311,itviec,fullstack,senior,Hà Nội,36.25,25.94,45.3,87.57,61.63,1,32.68,43.75,68.66
+1919,itviec:https://itviec.com/it-jobs/senior-data-engineer-data-platform-engineer-airr-labs-2037,itviec,data_engineer,senior,Hồ Chí Minh,56.25,26.92,38.95,71.76,44.84,1,26.82,40.19,43.75
+1921,itviec:https://itviec.com/it-jobs/ai-solution-architect-itviec-recruitment-consulting-0525,itviec,other,unknown,Hồ Chí Minh,112.5,30.9,48.22,97.92,67.01,0,25.99,39.92,75.0
+1924,itviec:https://itviec.com/it-jobs/ai-engineer-python-ai-apis-llms-forix-4550,itviec,data_scientist_ai,unknown,Hồ Chí Minh,31.25,26.2,35.09,70.52,44.33,1,28.49,39.13,112.5
+1925,itviec:https://itviec.com/it-jobs/senior-it-consultant-business-analyst-worklow-bosch-global-software-technologies-company-limited-2019,itviec,business_analyst,senior,Hồ Chí Minh,32.5,24.38,37.81,64.82,40.44,1,32.5,43.75,66.9
+1927,itviec:https://itviec.com/it-jobs/6-business-analyst-trung-tam-cong-nghe-thong-tin-mobifone-5459,itviec,business_analyst,unknown,Hà Nội,37.5,20.08,32.85,55.37,35.29,1,20.72,34.32,45.49
+1928,itviec:https://itviec.com/it-jobs/full-stack-developer-ai-first-drupal-php-node-js-javac-technology-software-company-ltd-4624,itviec,fullstack,unknown,Hồ Chí Minh,112.5,23.66,33.52,62.91,39.25,0,28.75,38.0,62.5
+1929,itviec:https://itviec.com/it-jobs/senior-data-scientist-daiichi-life-viet-nam-2241,itviec,data_scientist_ai,senior,Hồ Chí Minh,31.25,30.94,46.73,102.42,71.49,1,31.25,49.0,112.5
+1930,itviec:https://itviec.com/it-jobs/back-end-developer-java-mysql-spring-lg-cns-viet-nam-0628,itviec,backend,unknown,Hà Nội,38.0,26.84,38.08,69.88,43.04,1,31.98,41.83,66.0
+1931,itviec:https://itviec.com/it-jobs/software-developer-java-c-net-japanese-n3-usol-vietnam-3414,itviec,backend,unknown,Hà Nội,60.0,23.32,32.8,52.0,28.68,0,31.25,40.0,60.0
+1933,itviec:https://itviec.com/it-jobs/ai-engineer-leader-itviec-recruitment-consulting-0052,itviec,data_scientist_ai,unknown,Hồ Chí Minh,112.5,32.27,47.98,109.18,76.91,0,27.98,35.0,112.5
+1934,itviec:https://itviec.com/it-jobs/frontend-engineer-react-native-4-yrs-good-english-yum-digital-technology-3700,itviec,frontend,unknown,Hồ Chí Minh,58.75,23.95,37.34,64.6,40.65,1,22.53,50.0,58.55
+1935,itviec:https://itviec.com/it-jobs/it-manager-cloud-cybersecurity-networking-uoa-vietnam-2744,itviec,security,manager,Hồ Chí Minh,37.5,32.25,54.85,86.61,54.36,1,35.0,54.34,92.53
+1936,itviec:https://itviec.com/it-jobs/3-chuyen-vien-kiem-thu-phan-mem-tester-agile-scrum-trung-tam-cong-nghe-thong-tin-mobifone-5225,itviec,qa_tester,unknown,Hà Nội,43.75,22.22,33.52,54.8,32.58,1,22.5,36.25,62.5
+1937,itviec:https://itviec.com/it-jobs/junior-data-analyst-tiki-0709,itviec,data_analyst_bi,junior,Hồ Chí Minh,31.25,19.57,33.63,63.3,43.72,1,29.83,37.11,64.31
+1939,itviec:https://itviec.com/it-jobs/remote-senior-site-reliability-engineer-sre-fram-1101,itviec,devops_cloud,senior,Hồ Chí Minh,35.0,28.34,42.89,70.7,42.36,1,35.0,37.5,62.95
+1940,itviec:https://itviec.com/it-jobs/backend-net-developer-microservices-api-nam-viet-jsc-3740,itviec,backend,unknown,Hà Nội,60.0,23.68,37.53,62.37,38.69,1,31.25,40.0,63.36
+1941,itviec:https://itviec.com/it-jobs/senior-backend-developer-java-fintech-unit-corp-2726,itviec,backend,senior,Hồ Chí Minh,28.75,32.69,50.54,101.65,68.96,0,34.62,50.0,112.5
+1944,itviec:https://itviec.com/it-jobs/senior-lead-business-analyst-vihat-technology-4100,itviec,business_analyst,senior,Hồ Chí Minh,32.5,28.61,44.05,70.44,41.84,1,32.5,43.75,66.9
+1945,itviec:https://itviec.com/it-jobs/python-developer-accenture-2706,itviec,backend,unknown,Hồ Chí Minh,31.25,26.83,37.68,68.41,41.59,1,33.75,41.25,60.0
+1946,itviec:https://itviec.com/it-jobs/quality-engineering-senior-manager-senior-expert-techcombank-1151,itviec,other,senior,Hà Nội,21.25,28.21,41.72,71.09,42.89,0,28.23,42.5,75.0
+1949,itviec:https://itviec.com/it-jobs/intermediate-senior-devsecops-engineer-devops-aws-crossian-0546,itviec,devops_cloud,senior,Hồ Chí Minh,35.0,28.16,38.45,67.3,39.14,1,35.0,37.5,59.51
+1951,itviec:https://itviec.com/it-jobs/senior-product-owner-erp-crm-crossian-0944,itviec,pm_po,senior,Hà Nội,18.75,26.54,43.66,74.19,47.66,0,32.5,43.75,59.48
+1952,itviec:https://itviec.com/it-jobs/senior-test-qa-qc-tester-english-vihat-technology-0019,itviec,qa_tester,senior,Hồ Chí Minh,32.5,29.01,40.16,64.54,35.53,1,31.25,35.0,62.12
+1953,itviec:https://itviec.com/it-jobs/intermediate-senior-data-analyst-sql-python-crossian-5859,itviec,data_analyst_bi,senior,Hồ Chí Minh,26.25,23.44,35.71,62.17,38.73,1,28.75,40.62,97.56
+1955,itviec:https://itviec.com/it-jobs/senior-vmware-engineer-linux-windows-server-os-iij-global-solutions-viet-nam-4455,itviec,system_network,senior,Hồ Chí Minh,23.75,24.34,37.57,60.55,36.21,0,28.75,41.25,75.0
+1958,itviec:https://itviec.com/it-jobs/quality-engineer-qa-qc-tester-deliveree-on-demand-logistics-0954,itviec,qa_tester,unknown,Hồ Chí Minh,31.25,22.29,31.33,52.69,30.4,1,22.5,36.25,62.5
+1959,itviec:https://itviec.com/it-jobs/senior-application-security-engineer-owasp-ci-cd-crossian-0341,itviec,security,senior,Hà Nội,68.75,28.5,41.37,66.71,38.21,0,28.75,40.62,97.56
+1960,itviec:https://itviec.com/it-jobs/api-integration-engineer-oauth2-ws02-aws-gotymex-2014,itviec,other,unknown,Hồ Chí Minh,35.0,22.49,35.07,58.06,35.57,1,25.47,39.92,75.0
+1962,itviec:https://itviec.com/it-jobs/devops-engineer-middle-to-senior-vng-corporation-1817,itviec,devops_cloud,middle,Hồ Chí Minh,35.0,25.88,37.92,69.27,43.4,1,26.8,37.5,68.75
+1966,itviec:https://itviec.com/it-jobs/senior-devops-infrastructure-engineer-reclub-vietnam-1352,itviec,devops_cloud,senior,Hồ Chí Minh,35.0,28.61,39.81,68.41,39.8,1,35.0,37.5,56.25
+1967,itviec:https://itviec.com/it-jobs/automation-test-engineer-vihat-technology-5214,itviec,qa_tester,unknown,Hồ Chí Minh,31.25,22.3,31.37,56.12,33.82,1,22.5,36.25,62.5
+1970,itviec:https://itviec.com/it-jobs/fullstack-engineer-nodejs-reactjs-javascript-toshiba-software-development-viet-nam-co-ltd-3647,itviec,fullstack,unknown,Hà Nội,38.75,26.91,39.83,65.17,38.26,1,28.75,38.0,103.74
+1973,itviec:https://itviec.com/it-jobs/software-engineer-cong-ty-tnhh-giai-phap-brain-tech-2427,itviec,other,unknown,Hồ Chí Minh,46.25,27.35,39.55,70.04,42.69,1,26.25,39.92,75.0
+1975,itviec:https://itviec.com/it-jobs/nhan-vien-kiem-thu-phan-mem-tester-thai-son-soft-5308,itviec,qa_tester,unknown,Hà Nội,36.25,18.56,28.33,52.0,33.44,1,25.47,33.73,99.49
+1976,itviec:https://itviec.com/it-jobs/devops-engineer-aws-kubernetes-ci-cd-papaya-insurtech-4034,itviec,devops_cloud,unknown,Hồ Chí Minh,35.0,30.56,48.66,90.59,60.03,1,21.25,35.0,58.75
+1978,itviec:https://itviec.com/it-jobs/senior-php-engineer-fastboy-marketing-5603,itviec,backend,senior,Hồ Chí Minh,41.25,29.23,43.76,71.85,42.62,1,33.75,50.0,99.62
+1979,itviec:https://itviec.com/it-jobs/security-compliance-officer-cong-ty-co-phan-chung-khoan-kafi-2615,itviec,other,unknown,Hồ Chí Minh,42.5,23.58,38.92,68.16,44.59,1,25.47,39.92,75.0
+1980,itviec:https://itviec.com/it-jobs/quality-control-qc-testing-api-or-web-or-mobile-app-gon-tech-5801,itviec,qa_tester,unknown,Hồ Chí Minh,37.5,25.48,36.55,68.57,43.09,1,22.87,33.73,62.5
+1984,itviec:https://itviec.com/it-jobs/customer-success-growth-specialist-saas-it-robust-tech-house-5309,itviec,other,unknown,Hồ Chí Minh,32.5,22.5,38.04,69.6,47.1,1,25.99,39.92,75.0
+1985,itviec:https://itviec.com/it-jobs/backend-developer-caro-3647,itviec,backend,unknown,Tỉnh khác / nhiều tỉnh,35.0,29.1,42.25,85.89,56.78,1,31.25,40.0,63.36
+1986,itviec:https://itviec.com/it-jobs/chuyen-vien-san-pham-phan-tich-nghiep-vu-thiet-ke-kingfoodmart-3752,itviec,business_analyst,unknown,Hồ Chí Minh,30.0,21.07,33.44,58.75,37.68,1,22.99,32.5,43.75
+1988,itviec:https://itviec.com/it-jobs/application-consultant-java-python-sql-avenue-3829,itviec,other,unknown,Hà Nội,26.25,18.96,31.6,53.1,34.14,1,25.47,39.92,75.0
+1989,itviec:https://itviec.com/it-jobs/principal-software-engineer-node-js-typescript-money-forward-vietnam-co-ltd-4158,itviec,backend,senior,Hồ Chí Minh,50.0,33.24,53.33,96.7,63.47,1,33.75,50.0,112.5
+1992,itviec:https://itviec.com/it-jobs/business-analyst-cong-ty-tnhh-giai-phap-brain-tech-4845,itviec,business_analyst,unknown,Hồ Chí Minh,46.25,21.28,33.76,54.18,32.9,1,19.8,31.87,42.59
+1994,itviec:https://itviec.com/it-jobs/dynamics-365-functional-consultant-business-analyst-naviworld-3307,itviec,erp,unknown,Hà Nội,18.75,16.21,31.42,56.63,40.42,1,16.73,20.0,36.24
+1995,itviec:https://itviec.com/it-jobs/senior-system-infrastructure-engineer-vmware-linux-iij-global-solutions-viet-nam-1330,itviec,system_network,senior,Hồ Chí Minh,41.25,25.9,39.7,66.4,40.5,1,28.75,41.25,75.0
+1996,itviec:https://itviec.com/it-jobs/data-engineer-cong-ty-tnhh-giai-phap-brain-tech-4954,itviec,data_engineer,unknown,Hồ Chí Minh,37.5,24.88,34.77,58.8,33.92,1,26.25,35.0,49.23
+2001,itviec:https://itviec.com/it-jobs/it-manager-governance-architecture-cybersecurity-cong-ty-co-phan-dau-tu-infinity-group-1006,itviec,system_network,manager,Hà Nội,75.0,26.54,44.22,73.75,47.21,0,35.0,42.5,75.0
+2002,itviec:https://itviec.com/it-jobs/qc-tester-web-mobile-app-cong-ty-co-phan-cong-nghe-swantech-1419,itviec,qa_tester,unknown,Hà Nội,36.25,17.89,27.69,52.15,34.26,1,23.49,31.25,65.43
+2003,itviec:https://itviec.com/it-jobs/odoo-developer-python-postgresql-git-cong-ty-co-phan-phat-trien-viet-uc-2932,itviec,erp,unknown,Hồ Chí Minh,31.25,18.18,30.81,54.05,35.87,1,15.79,20.49,39.55
+2004,itviec:https://itviec.com/it-jobs/it-project-manager-jira-trello-cong-ty-co-phan-hermon-game-viet-nam-0021,itviec,pm_po,unknown,Hà Nội,43.75,24.93,37.87,64.31,39.38,1,23.75,43.75,67.91
+2020,topdev:2138340,topdev,pm_po,unknown,Hà Nội,30.0,16.99,28.11,49.1,32.11,1,19.89,38.73,66.25
+2038,topdev:2133063,topdev,data_scientist_ai,unknown,Hà Nội,35.0,16.59,25.12,43.95,27.37,1,21.37,35.0,108.03
+2040,topdev:2136099,topdev,business_analyst,unknown,Hà Nội,18.5,11.89,20.47,37.46,25.58,1,16.35,27.5,40.0
+2041,topdev:2136353,topdev,qa_tester,unknown,Hà Nội,16.0,15.7,25.13,40.79,25.09,1,18.62,31.25,53.09
+2048,topdev:2138374,topdev,data_engineer,senior,Hà Nội,37.5,22.18,33.04,48.38,26.2,1,27.99,41.23,54.3
+2066,topdev:2134501,topdev,data_scientist_ai,unknown,Hà Nội,35.0,14.87,25.45,51.07,36.2,1,20.47,35.0,112.5
+2076,topdev:2136241,topdev,data_engineer,unknown,Hồ Chí Minh,18.5,18.33,29.67,52.79,34.46,1,24.24,32.5,57.16
+2083,topdev:2133631,topdev,backend,unknown,Hà Nội,20.0,19.59,28.07,51.51,31.91,1,25.2,37.5,60.0
+2084,topdev:2133632,topdev,data_engineer,unknown,Hà Nội,20.0,15.36,21.93,37.42,22.07,1,23.05,33.73,53.46
+2085,topdev:2133634,topdev,business_analyst,unknown,Hà Nội,15.0,16.64,22.81,36.56,19.92,0,17.5,27.5,43.75
+2095,topdev:2134508,topdev,data_scientist_ai,unknown,Hà Nội,35.0,15.59,27.91,57.97,42.38,1,20.47,35.0,112.5
+2097,topdev:2134503,topdev,backend,senior,Hà Nội,38.0,17.61,29.77,48.63,31.02,1,32.23,41.25,112.5
+2098,topdev:2134504,topdev,backend,unknown,Hà Nội,35.0,15.22,25.39,43.97,28.74,1,22.29,37.75,60.0
+2102,topdev:2134510,topdev,data_scientist_ai,senior,Hà Nội,49.0,19.72,31.71,64.05,44.34,1,31.25,35.0,112.5
+2105,topdev:2138238,topdev,business_analyst,unknown,Hà Nội,15.5,14.08,22.22,37.39,23.32,1,16.47,26.87,37.74
+2132,topdev:2137253,topdev,business_analyst,unknown,Hà Nội,30.0,15.23,24.77,45.26,30.02,1,16.35,27.5,40.0
+2138,topdev:2138248,topdev,other,unknown,Hà Nội,35.0,11.93,21.06,43.11,31.18,1,11.99,26.25,59.58
+2146,topdev:2139756,topdev,other,unknown,Hà Nội,11.5,14.73,22.77,37.6,22.87,0,12.5,26.25,68.75
+2153,topdev:2140873,topdev,other,unknown,Hồ Chí Minh,11.5,16.98,28.96,52.74,35.77,0,12.5,26.25,68.75
+2165,careerviet:35C8A4CB,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,17.5,10.15,14.25,23.91,13.76,1,10.25,16.0,23.24
+2168,careerviet:35C8A4B5,careerviet,business_analyst,unknown,Hồ Chí Minh,17.5,14.88,21.63,32.99,18.11,1,17.5,24.0,27.24
+2169,careerviet:35C8A493,careerviet,erp,unknown,Tỉnh khác / nhiều tỉnh,21.0,13.6,26.04,44.75,31.15,1,16.73,20.0,36.24
+2170,careerviet:35C8A492,careerviet,security,unknown,Hồ Chí Minh,12.0,12.38,19.19,34.28,21.9,0,21.01,39.33,81.45
+2173,careerviet:35C8A3C3,careerviet,other,unknown,Hồ Chí Minh,25.0,11.57,17.46,31.49,19.92,1,10.25,16.0,23.24
+2174,careerviet:35C8A3B6,careerviet,qa_tester,unknown,Hà Nội,13.0,13.34,18.57,29.57,16.24,0,16.71,19.49,25.0
+2175,careerviet:35C8A3B2,careerviet,backend,unknown,Hà Nội,22.5,16.64,24.18,35.68,19.04,1,22.29,37.75,60.0
+2176,careerviet:35C8A23E,careerviet,frontend,unknown,Hà Nội,20.0,16.16,24.2,35.82,19.65,1,22.53,50.0,58.55
+2178,careerviet:35C8A337,careerviet,business_analyst,unknown,Hà Nội,18.5,13.79,18.47,28.83,15.04,1,15.19,17.5,26.98
+2185,careerviet:35C8A1C0,careerviet,backend,middle,Hồ Chí Minh,31.5,17.36,28.37,41.77,24.42,1,22.91,38.0,55.0
+2186,careerviet:35C8A1BE,careerviet,other,unknown,Hà Nội,22.5,12.71,17.74,28.53,15.82,1,10.0,15.25,25.0
+2188,careerviet:35C8A19A,careerviet,system_network,unknown,Hà Nội,16.0,13.85,20.11,32.63,18.77,1,14.79,20.0,30.5
+2193,careerviet:35C8A108,careerviet,data_analyst_bi,unknown,Hà Nội,17.5,12.59,18.83,30.04,17.45,1,13.84,20.0,37.55
+2194,careerviet:35C8A106,careerviet,fullstack,unknown,Hà Nội,25.0,18.05,25.6,39.57,21.52,1,28.75,36.25,91.86
+2195,careerviet:35C8A104,careerviet,other,junior,Hà Nội,18.5,14.95,21.74,37.21,22.25,1,10.0,17.0,30.0
+2197,careerviet:35C8A0C6,careerviet,backend,middle,Hà Nội,20.0,17.97,25.46,43.15,25.18,1,22.3,35.0,57.22
+2198,careerviet:35C8A0C5,careerviet,frontend,middle,Hà Nội,20.0,16.01,21.83,38.09,22.08,1,21.74,41.25,63.45
+2201,careerviet:35C8A021,careerviet,other,lead,Hà Nội,30.0,19.42,35.56,60.32,40.9,1,27.66,46.25,112.5
+2206,careerviet:35C88DC2,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,16.5,13.1,19.97,34.23,21.14,1,10.0,15.25,25.0
+2207,careerviet:35C89FEB,careerviet,other,manager,Hà Nội,62.5,18.28,29.58,45.5,27.22,0,26.35,36.25,60.45
+2208,careerviet:35C89F86,careerviet,qa_tester,unknown,Hà Nội,25.0,12.98,19.4,31.86,18.89,1,12.9,19.5,22.98
+2210,careerviet:35C89F99,careerviet,business_analyst,unknown,Hà Nội,25.0,15.9,21.86,33.36,17.47,1,15.84,17.99,24.1
+2213,careerviet:35C89EE5,careerviet,other,unknown,Hồ Chí Minh,14.0,12.81,18.74,31.4,18.58,1,10.5,16.5,25.0
+2220,careerviet:35C89DDC,careerviet,backend,unknown,Hà Nội,9.0,12.01,19.19,32.46,20.45,0,22.5,37.5,60.0
+2223,careerviet:35C89D7A,careerviet,other,unknown,Hồ Chí Minh,17.0,8.65,16.46,29.56,20.91,1,10.0,15.25,25.0
+2226,careerviet:35C89CC4,careerviet,erp,unknown,Hồ Chí Minh,16.5,13.45,22.28,34.31,20.86,1,16.73,20.0,36.24
+2232,careerviet:35C89BD5,careerviet,other,senior,Hồ Chí Minh,30.0,15.13,26.74,46.65,31.52,1,26.25,42.5,75.0
+2234,careerviet:35C89B9C,careerviet,other,unknown,Hồ Chí Minh,12.5,8.25,14.41,25.56,17.31,1,10.0,15.25,25.0
+2235,careerviet:35C89B5C,careerviet,mobile,unknown,Hà Nội,20.0,13.33,18.57,32.7,19.37,1,12.5,19.0,27.99
+2237,careerviet:35C89B0F,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,10.5,9.54,16.38,26.49,16.95,1,11.0,16.0,23.69
+2239,careerviet:35C89A56,careerviet,other,senior,Hà Nội,14.0,12.8,21.5,36.17,23.37,1,26.25,40.0,76.21
+2241,careerviet:35C89A4E,careerviet,other,unknown,Hồ Chí Minh,19.0,11.54,16.17,27.26,15.72,1,11.0,16.0,23.69
+2252,careerviet:35C89A3C,careerviet,other,unknown,Hồ Chí Minh,17.5,10.01,15.18,27.07,17.06,1,10.0,15.25,25.0
+2253,careerviet:35C5BDE1,careerviet,other,unknown,Hà Nội,15.0,10.88,18.22,28.75,17.87,1,10.5,15.75,22.5
+2257,careerviet:35C89996,careerviet,erp,unknown,Hà Nội,23.5,13.26,18.26,28.8,15.55,1,15.79,20.49,39.55
+2259,careerviet:35C8995E,careerviet,other,unknown,Hồ Chí Minh,13.5,9.89,16.43,27.59,17.69,1,10.25,16.0,23.24
+2274,careerviet:35C89683,careerviet,business_analyst,unknown,Hà Nội,16.5,14.62,20.54,29.59,14.96,1,17.5,24.0,27.24
+2292,careerviet:35C89455,careerviet,data_analyst_bi,unknown,Hà Nội,20.0,13.95,18.99,30.08,16.13,1,14.0,26.25,37.5
+2299,careerviet:35C892C6,careerviet,other,unknown,Hồ Chí Minh,10.0,11.79,16.87,31.29,19.51,0,10.5,15.75,22.5
+2302,careerviet:35C8924B,careerviet,data_analyst_bi,unknown,Hà Nội,20.0,13.94,19.47,30.57,16.63,1,14.0,26.25,37.5
+2305,careerviet:35C891FA,careerviet,erp,unknown,Hà Nội,20.0,12.44,18.98,30.63,18.19,1,16.29,20.5,32.83
+2319,careerviet:35C89039,careerviet,data_analyst_bi,intern,Hồ Chí Minh,3.0,4.39,11.04,20.64,16.25,0,14.0,26.25,35.0
+2326,careerviet:35C88F77,careerviet,data_scientist_ai,senior,Hà Nội,43.75,15.53,25.9,44.52,28.98,1,31.25,49.0,103.74
+2327,careerviet:35C88F14,careerviet,system_network,unknown,Hà Nội,21.5,14.29,20.67,30.81,16.52,1,16.0,20.71,31.55
+2333,careerviet:35C88E0E,careerviet,other,unknown,Hồ Chí Minh,11.0,9.73,14.38,24.29,14.56,1,10.5,16.5,25.0
+2336,careerviet:35C88C7C,careerviet,system_network,lead,Hà Nội,42.5,22.12,36.98,62.71,40.59,1,14.9,18.47,27.74
+2337,careerviet:35C88C27,careerviet,other,unknown,Hồ Chí Minh,17.0,13.33,19.46,32.64,19.31,1,10.5,15.75,22.5
+2342,careerviet:35C88B89,careerviet,other,unknown,Hà Nội,10.0,9.81,14.17,24.04,14.23,1,11.0,16.0,23.69
+2345,careerviet:35C88AC6,careerviet,other,unknown,Hồ Chí Minh,35.0,17.62,26.35,40.2,22.58,1,10.5,15.75,22.5
+2348,careerviet:35C88A9E,careerviet,system_network,unknown,Hà Nội,28.5,12.54,18.65,30.76,18.21,1,14.79,17.5,22.58
+2353,careerviet:35C88A74,careerviet,devops_cloud,intern,Tỉnh khác / nhiều tỉnh,3.12,4.49,12.33,25.27,20.77,0,21.25,35.0,63.55
+2358,careerviet:35C88A2E,careerviet,erp,unknown,Hồ Chí Minh,15.5,12.42,18.21,28.55,16.14,1,18.75,21.0,41.46
+2364,careerviet:35C889BC,careerviet,other,manager,Hà Nội,42.5,18.0,27.88,45.03,27.03,1,26.35,36.25,60.45
+2365,careerviet:35C889AE,careerviet,system_network,unknown,Hà Nội,14.0,12.27,19.52,30.46,18.18,1,16.0,20.71,31.55
+2367,careerviet:35C88995,careerviet,data_analyst_bi,unknown,Hà Nội,14.0,11.76,19.46,30.33,18.56,1,14.0,20.0,37.5
+2368,careerviet:35C888E4,careerviet,other,unknown,Hồ Chí Minh,17.5,12.06,18.81,31.49,19.43,1,10.0,15.25,25.0
+2371,careerviet:35C88876,careerviet,other,unknown,Hà Nội,27.5,15.57,21.86,37.65,22.08,1,11.0,16.0,23.69
+2372,careerviet:35C88873,careerviet,backend,middle,Hà Nội,20.0,14.8,20.7,35.54,20.75,1,22.91,38.0,55.0
+2373,careerviet:35C88490,careerviet,other,director,Hà Nội,65.0,22.87,39.04,67.82,44.95,1,10.0,17.0,30.0
+2375,careerviet:35C88768,careerviet,backend,unknown,Hà Nội,35.0,15.94,23.52,38.95,23.01,1,22.29,37.75,60.0
+2380,careerviet:35C88683,careerviet,business_analyst,unknown,Hà Nội,24.0,14.71,20.72,30.0,15.3,1,15.19,17.5,26.98
+2381,careerviet:35C88682,careerviet,qa_tester,unknown,Hà Nội,20.0,13.05,18.53,29.36,16.31,1,16.71,19.49,25.0
+2382,careerviet:35C88679,careerviet,other,unknown,Hà Nội,14.0,10.54,14.19,24.06,13.53,1,10.25,16.0,23.24
+2383,careerviet:35C88655,careerviet,backend,senior,Hồ Chí Minh,23.5,20.47,31.2,46.69,26.22,1,33.75,50.0,70.57
+2386,careerviet:35C88629,careerviet,pm_po,unknown,Hà Nội,35.0,12.89,20.69,33.95,21.06,0,21.88,37.5,66.25
+2387,careerviet:35C885E3,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,9.5,11.04,16.94,30.75,19.71,0,10.5,16.5,25.0
+2394,careerviet:35C884E0,careerviet,security,lead,Hà Nội,30.0,17.05,31.67,47.33,30.28,1,14.58,39.92,70.86
+2395,careerviet:35C8841D,careerviet,fullstack,unknown,Hà Nội,14.5,14.83,22.37,33.91,19.09,0,28.75,37.5,75.0
+2397,careerviet:35C8840C,careerviet,data_scientist_ai,unknown,Hồ Chí Minh,18.5,17.72,28.98,44.44,26.71,1,21.37,35.0,108.03
+2402,careerviet:35C882B7,careerviet,data_scientist_ai,unknown,Tỉnh khác / nhiều tỉnh,16.0,15.04,24.6,39.59,24.56,1,28.75,35.0,112.5
+2408,careerviet:35C8818A,careerviet,data_engineer,fresher,Hà Nội,12.5,13.7,24.77,37.95,24.25,0,21.72,34.69,49.61
+2409,careerviet:35C88194,careerviet,backend,unknown,Hồ Chí Minh,35.0,22.72,34.39,59.33,36.61,1,22.5,37.5,60.0
+2421,careerviet:35C88070,careerviet,other,senior,Hà Nội,30.0,17.01,27.86,42.89,25.87,1,26.25,40.0,76.21
+2423,careerviet:35C8806D,careerviet,qa_tester,unknown,Hồ Chí Minh,25.0,13.38,18.3,30.45,17.06,1,12.95,19.25,22.74
+2426,careerviet:35C88056,careerviet,backend,unknown,Hồ Chí Minh,40.0,18.32,25.86,38.92,20.6,0,22.5,37.5,60.0
+2427,careerviet:35C87E73,careerviet,other,unknown,Hà Nội,20.0,12.03,18.18,32.17,20.14,1,11.0,16.0,23.69
+2428,careerviet:35C87FF0,careerviet,other,unknown,Hồ Chí Minh,12.5,9.67,14.19,25.07,15.4,1,10.0,15.25,25.0
+2429,careerviet:35C87FDB,careerviet,backend,unknown,Hà Nội,20.5,13.72,21.5,34.93,21.21,1,17.09,32.94,36.43
+2430,careerviet:35C87FA4,careerviet,qa_tester,unknown,Hà Nội,17.5,13.99,19.9,30.71,16.72,1,13.0,19.5,25.0
+2437,careerviet:35C87E98,careerviet,other,unknown,Hà Nội,20.0,11.03,16.05,29.27,18.24,1,11.0,16.0,23.69
+2441,careerviet:35C87E13,careerviet,other,unknown,Hà Nội,14.0,13.75,19.61,30.39,16.64,1,10.5,15.75,22.5
+2444,careerviet:35C87CBE,careerviet,other,unknown,Hồ Chí Minh,12.5,13.28,20.29,34.06,20.78,0,10.0,15.25,25.0
+2446,careerviet:35C87C86,careerviet,business_analyst,unknown,Hà Nội,17.5,12.95,18.87,29.64,16.69,1,15.84,17.99,24.1
+2449,careerviet:35C87BDE,careerviet,other,unknown,Hồ Chí Minh,18.5,13.86,20.82,35.45,21.59,1,10.5,15.75,22.5
+2452,careerviet:35C87B81,careerviet,business_analyst,unknown,Hà Nội,25.0,14.17,18.2,29.47,15.3,1,15.39,18.5,26.47
+2455,careerviet:35C87B2E,careerviet,other,unknown,Hà Nội,17.0,11.74,18.33,27.78,16.04,1,10.25,16.0,23.24
+2460,careerviet:35C87A98,careerviet,system_network,unknown,Hồ Chí Minh,16.0,15.81,21.27,33.94,18.12,1,14.9,20.74,29.48
+2461,careerviet:35C87A96,careerviet,data_scientist_ai,unknown,Hà Nội,25.0,17.38,29.74,47.56,30.18,1,18.4,35.0,112.5
+2463,careerviet:35C87A4A,careerviet,erp,unknown,Hồ Chí Minh,20.5,13.09,17.72,29.81,16.72,1,15.79,20.49,39.55
+2466,careerviet:35C879C1,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,11.0,10.47,15.09,26.1,15.63,1,10.0,15.25,25.0
+2474,careerviet:35C87912,careerviet,data_engineer,senior,Hồ Chí Minh,28.0,17.67,28.63,43.62,25.95,1,27.99,41.23,54.3
+2475,careerviet:35C87909,careerviet,other,senior,Hà Nội,27.0,17.4,27.58,39.28,21.88,1,24.87,42.5,88.68
+2476,careerviet:35C878F4,careerviet,business_analyst,senior,Hồ Chí Minh,26.5,17.05,26.32,41.46,24.41,1,28.12,34.91,72.2
+2481,careerviet:35C87855,careerviet,pm_po,unknown,Hà Nội,19.5,17.37,27.41,43.59,26.22,1,23.75,43.75,66.25
+2495,careerviet:35C875E6,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,12.5,9.95,15.2,26.49,16.54,1,10.0,15.25,25.0
+2496,careerviet:35C875CF,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,21.0,12.33,17.13,28.79,16.46,1,10.5,16.5,25.0
+2499,careerviet:35C87557,careerviet,other,manager,Hồ Chí Minh,28.5,20.26,35.65,58.77,38.51,1,29.89,42.5,63.7
+2505,careerviet:35C87489,careerviet,embedded,unknown,Hồ Chí Minh,13.5,13.38,19.85,34.41,21.03,1,24.21,34.67,46.39
+2506,careerviet:35C8748B,careerviet,system_network,lead,Hồ Chí Minh,30.0,17.44,27.51,43.62,26.18,1,14.9,20.74,40.24
+2511,careerviet:35C873DF,careerviet,other,unknown,Hà Nội,12.5,10.59,18.06,30.69,20.11,1,10.5,15.75,22.5
+2512,careerviet:35C873C4,careerviet,qa_tester,unknown,Hà Nội,17.5,13.54,20.5,32.16,18.63,1,12.9,19.5,22.98
+2513,careerviet:35C873AC,careerviet,security,unknown,Hà Nội,21.0,14.4,21.45,37.03,22.63,1,21.01,39.33,81.45
+2514,careerviet:35C8739D,careerviet,pm_po,unknown,Hà Nội,27.5,15.57,23.5,38.31,22.74,1,23.75,43.75,66.25
+2515,careerviet:35C8738C,careerviet,other,unknown,Hà Nội,17.5,11.84,17.96,29.12,17.29,1,10.0,15.25,25.0
+2518,careerviet:35C87381,careerviet,fullstack,unknown,Hà Nội,21.0,16.81,23.5,37.75,20.94,1,28.75,36.25,91.86
+2522,careerviet:35C87339,careerviet,qa_tester,unknown,Hà Nội,12.5,13.78,18.94,29.6,15.82,0,16.71,19.49,25.0
+2529,careerviet:35C87201,careerviet,other,unknown,Hồ Chí Minh,14.5,12.77,17.48,30.1,17.32,1,11.0,16.0,23.69
+2531,careerviet:35C871E9,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,13.0,11.44,16.33,27.54,16.09,1,10.5,15.75,22.5
+2533,careerviet:35C8712E,careerviet,other,unknown,Hà Nội,17.5,11.51,18.13,29.24,17.73,1,10.0,15.25,25.0
+2534,careerviet:35C87102,careerviet,business_analyst,unknown,Hồ Chí Minh,14.5,14.98,21.45,33.52,18.54,0,17.5,24.0,27.24
+2535,careerviet:35C87054,careerviet,data_engineer,unknown,Tỉnh khác / nhiều tỉnh,25.0,15.77,23.15,38.28,22.51,1,21.15,31.87,50.0
+2538,careerviet:35C87036,careerviet,system_network,unknown,Hồ Chí Minh,15.0,12.87,19.83,31.24,18.36,1,16.0,20.71,31.55
+2541,careerviet:35C86FDD,careerviet,pm_po,unknown,Hà Nội,17.5,15.34,23.2,36.49,21.16,1,23.75,43.75,66.25
+2550,careerviet:35C86E8A,careerviet,system_network,unknown,Hà Nội,22.0,13.4,19.14,30.65,17.26,1,14.79,17.5,22.58
+2553,careerviet:35C86CE7,careerviet,other,unknown,Hà Nội,20.0,12.08,17.0,27.97,15.89,1,10.0,15.25,25.0
+2555,careerviet:35C86C63,careerviet,business_analyst,unknown,Hà Nội,24.0,14.33,20.4,30.77,16.44,1,15.19,17.5,26.98
+2570,careerviet:35C866E2,careerviet,other,unknown,Hồ Chí Minh,19.0,16.98,26.75,43.2,26.22,1,10.25,16.0,23.24
+2572,careerviet:35C32FB4,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,12.5,13.53,19.08,31.36,17.83,0,10.5,16.5,25.0
+2575,careerviet:35C865D3,careerviet,business_analyst,unknown,Hà Nội,16.0,15.31,21.14,33.6,18.29,1,17.5,24.0,27.24
+2578,careerviet:35C86514,careerviet,data_scientist_ai,manager,Hồ Chí Minh,65.0,19.74,33.93,52.25,32.51,0,17.19,35.0,44.75
+2579,careerviet:35C864C3,careerviet,system_network,unknown,Hà Nội,40.0,11.82,18.33,28.21,16.39,0,14.79,17.5,22.58
+2585,careerviet:35C8643C,careerviet,other,lead,Hà Nội,37.5,16.07,25.6,39.15,23.08,1,28.81,40.23,112.5
+2603,careerviet:35C85B46,careerviet,other,unknown,Hồ Chí Minh,10.0,11.04,15.91,24.32,13.28,0,10.25,16.0,23.24
+2606,careerviet:35C85A4E,careerviet,pm_po,unknown,Hồ Chí Minh,19.0,13.59,20.17,35.51,21.92,1,22.79,38.73,64.35
+2608,careerviet:35C8575C,careerviet,data_analyst_bi,unknown,Hà Nội,20.0,12.55,18.24,28.73,16.19,1,14.32,22.91,37.5
+2613,careerviet:35C85499,careerviet,business_analyst,lead,Hà Nội,35.0,18.17,30.32,44.69,26.52,1,15.39,21.5,27.1
+2614,careerviet:35C85475,careerviet,other,unknown,Hà Nội,14.5,11.72,16.76,27.46,15.74,1,10.25,16.0,23.24
+2616,careerviet:35C84F8B,careerviet,qa_tester,unknown,Hà Nội,19.0,13.56,19.78,32.51,18.94,1,12.9,19.5,22.98
+2618,careerviet:35C84F85,careerviet,business_analyst,unknown,Hà Nội,15.0,12.16,18.62,31.14,18.97,1,15.84,17.99,24.1
+2639,careerviet:35C84988,careerviet,other,unknown,Hồ Chí Minh,20.0,13.08,18.35,29.19,16.1,1,11.0,16.0,23.69
+2643,careerviet:35C84857,careerviet,other,unknown,Hà Nội,17.5,16.22,23.68,34.12,17.9,1,10.5,16.5,25.0
+2645,careerviet:35C846A8,careerviet,business_analyst,senior,Hà Nội,27.5,17.48,27.98,41.35,23.87,1,26.72,34.91,74.43
+2651,careerviet:35C84493,careerviet,other,unknown,Hà Nội,15.5,11.24,16.29,28.36,17.13,1,10.25,16.0,23.24
+2657,careerviet:35C843B5,careerviet,other,unknown,Hồ Chí Minh,11.0,11.73,16.66,29.72,18.0,0,11.0,16.0,23.69
+2677,careerviet:35C13B15,careerviet,other,unknown,Hồ Chí Minh,20.0,15.6,22.68,34.89,19.29,1,10.5,16.5,25.0
+2678,careerviet:35C837CF,careerviet,pm_po,manager,Hồ Chí Minh,32.5,16.42,30.75,57.77,41.35,1,21.63,43.75,66.25
+2686,careerviet:35C839F8,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,16.0,8.67,15.84,28.07,19.39,1,10.0,15.25,25.0
+2688,careerviet:35C839D2,careerviet,other,unknown,Hồ Chí Minh,16.0,10.62,16.97,32.7,22.08,1,10.5,15.75,22.5
+2690,careerviet:35C8391B,careerviet,other,unknown,Đà Nẵng,11.25,12.37,16.87,31.22,18.85,0,10.5,16.5,25.0
+2693,careerviet:35C83733,careerviet,backend,unknown,Hà Nội,20.0,16.19,26.17,37.62,21.43,1,17.09,32.94,36.43
+2695,careerviet:35C83730,careerviet,other,unknown,Hà Nội,20.0,14.79,21.98,37.09,22.29,1,10.5,15.75,22.5
+2696,careerviet:35C8372C,careerviet,business_analyst,unknown,Hà Nội,17.5,16.21,23.69,34.57,18.36,1,15.29,19.94,26.72
+2698,careerviet:35C832FF,careerviet,system_network,unknown,Hà Nội,27.5,16.26,22.48,36.68,20.42,1,14.79,20.0,30.5
+2700,careerviet:35C835F3,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,9.5,8.91,13.6,23.93,15.02,1,11.0,16.0,23.69
+2705,careerviet:35C8348A,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,17.5,9.59,17.64,29.66,20.07,1,10.0,15.25,25.0
+2708,careerviet:35C833DD,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,24.0,11.22,18.5,34.64,23.42,1,10.0,15.25,25.0
+2709,careerviet:35C83336,careerviet,system_network,unknown,Hồ Chí Minh,19.5,15.52,22.86,37.26,21.75,1,14.9,20.74,29.48
+2717,careerviet:35C82F4C,careerviet,other,manager,Hà Nội,22.5,17.84,33.11,47.52,29.68,1,30.68,42.5,63.7
+2731,careerviet:35C82559,careerviet,data_scientist_ai,senior,Hà Nội,42.5,20.57,35.16,54.67,34.1,1,31.25,49.0,103.74
+2734,careerviet:35C8248B,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,11.0,11.26,16.33,28.72,17.46,0,10.5,16.5,25.0
+2742,careerviet:35C81F88,careerviet,other,unknown,Hà Nội,13.5,11.23,17.84,28.1,16.87,1,10.0,15.25,25.0
+2773,careerviet:35C81054,careerviet,pm_po,unknown,Hà Nội,27.5,15.7,23.79,38.76,23.06,1,23.75,43.75,66.25
+2780,careerviet:35C808E7,careerviet,other,unknown,Hà Nội,8.75,9.78,14.23,24.18,14.39,0,10.5,16.5,25.0
+2786,careerviet:35C8048D,careerviet,erp,junior,Hà Nội,15.0,11.9,19.51,34.59,22.69,1,16.19,20.75,29.56
+2787,careerviet:35C803FE,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,20.0,12.49,18.06,30.49,18.0,1,10.5,16.5,25.0
+2801,careerviet:35C7FDE9,careerviet,data_scientist_ai,unknown,Hà Nội,30.0,15.82,22.38,38.67,22.85,1,21.37,35.0,108.03
+2804,careerviet:35C7FCCA,careerviet,security,unknown,Hà Nội,25.0,14.54,23.4,37.66,23.12,1,18.78,42.5,50.31
+2805,careerviet:35C7FB6A,careerviet,other,manager,Hà Nội,45.0,17.47,28.38,51.57,34.1,1,30.68,42.5,63.7
+2816,careerviet:35C7F9DD,careerviet,data_engineer,unknown,Tỉnh khác / nhiều tỉnh,25.0,12.26,18.71,31.36,19.1,1,23.05,33.73,53.46
+2818,careerviet:35C7F95A,careerviet,other,unknown,Hà Nội,25.0,15.93,25.26,36.93,21.01,1,10.5,15.75,22.5
+2819,careerviet:35C7F952,careerviet,system_network,unknown,Hà Nội,20.0,14.47,21.44,35.48,21.01,1,16.0,20.71,31.55
+2821,careerviet:35C7F594,careerviet,other,unknown,Hà Nội,13.0,11.63,15.33,26.01,14.39,1,10.5,16.5,25.0
+2824,careerviet:35C7F3F0,careerviet,fullstack,unknown,Hà Nội,28.75,16.23,26.35,42.81,26.58,1,28.75,36.25,91.86
+2826,careerviet:35C8ABD2,careerviet,other,unknown,Hà Nội,17.5,12.65,17.96,29.79,17.15,1,11.0,16.0,23.69
+2829,careerviet:35C8AB1D,careerviet,other,unknown,Hà Nội,12.5,10.73,18.7,31.1,20.38,1,10.5,15.75,22.5
+2833,careerviet:35C88FF4,careerviet,other,unknown,Hồ Chí Minh,10.5,11.6,18.43,29.48,17.88,0,10.25,16.0,23.24
+2834,careerviet:35C8AA1A,careerviet,business_analyst,unknown,Tỉnh khác / nhiều tỉnh,27.5,14.55,20.27,31.44,16.89,1,15.84,17.99,24.1
+2838,careerviet:35C8A94A,careerviet,qa_tester,unknown,Hà Nội,15.0,13.81,19.25,31.97,18.16,1,12.95,19.25,22.74
+2840,careerviet:35C8A8FF,careerviet,erp,unknown,Hà Nội,27.5,14.99,21.76,32.88,17.89,1,18.75,21.0,41.46
+2843,careerviet:35C8A834,careerviet,business_analyst,unknown,Hà Nội,24.0,18.04,27.33,36.93,18.9,1,15.29,19.94,26.72
+2855,careerviet:35C8AC9F,careerviet,other,unknown,Hồ Chí Minh,18.0,12.22,19.41,30.94,18.72,1,11.0,16.0,23.69
+2858,careerviet:35C8B110,careerviet,qa_tester,middle,Hồ Chí Minh,19.5,15.88,24.69,38.09,22.21,1,30.99,36.25,48.52
+2859,careerviet:35C8A33C,careerviet,business_analyst,middle,Hồ Chí Minh,25.0,15.86,24.78,37.57,21.71,1,15.69,22.72,27.5
+2861,careerviet:35C8AEC6,careerviet,frontend,unknown,Hà Nội,17.5,15.29,22.62,38.0,22.7,1,23.57,53.03,63.1
+2864,careerviet:35C8AEAD,careerviet,other,unknown,Hồ Chí Minh,20.0,12.56,20.39,34.17,21.61,1,10.5,15.75,22.5
+2866,careerviet:35C8AE51,careerviet,data_analyst_bi,senior,Hà Nội,16.5,20.58,32.52,53.39,32.81,0,24.16,30.0,43.5
+2874,careerviet:35C8AE23,careerviet,other,unknown,Hồ Chí Minh,16.0,12.79,17.74,33.78,20.99,1,10.25,16.0,23.24
+2881,careerviet:35C8ADC6,careerviet,devops_cloud,unknown,Hà Nội,27.5,16.12,21.93,35.42,19.3,1,21.25,35.0,53.7
+2882,careerviet:35C8ADC5,careerviet,data_scientist_ai,unknown,Hà Nội,35.0,18.26,28.14,44.27,26.01,1,18.4,35.0,112.5
+2883,careerviet:35C8ADC2,careerviet,data_engineer,unknown,Hà Nội,32.5,15.83,22.62,37.24,21.41,1,21.15,31.87,50.0
+2884,careerviet:35C8AD96,careerviet,backend,senior,Hà Nội,40.0,18.84,27.36,40.85,22.01,1,33.75,50.0,70.57
+2891,careerviet:35C8B14F,careerviet,erp,senior,Hà Nội,35.0,15.83,24.52,39.58,23.75,1,17.09,27.75,39.47
+2892,careerviet:35C8B646,careerviet,other,intern,Hồ Chí Minh,3.0,5.73,14.53,31.87,26.14,0,10.5,17.25,30.47
+2894,careerviet:35C8B5A3,careerviet,other,manager,Hồ Chí Minh,47.5,18.69,32.62,58.65,39.96,1,30.84,42.5,64.93
+2898,careerviet:35C8B50F,careerviet,other,unknown,Hà Nội,14.0,10.08,14.03,23.76,13.68,1,11.0,16.0,23.69
+2900,careerviet:35C8B4BC,careerviet,other,unknown,Hà Nội,13.0,13.02,17.73,31.55,18.53,0,10.25,16.0,23.24
+2906,careerviet:35C8B3C4,careerviet,backend,unknown,Hồ Chí Minh,26.0,18.2,28.18,42.87,24.67,1,15.74,28.06,36.43
+2908,careerviet:35C8B3B7,careerviet,other,unknown,Hồ Chí Minh,9.5,10.07,14.26,23.38,13.31,0,10.5,15.75,22.5
+2909,careerviet:35C8B37A,careerviet,other,manager,Hồ Chí Minh,35.0,15.34,24.23,41.48,26.15,1,26.35,36.25,60.45
+2910,careerviet:35C8B374,careerviet,other,unknown,Hồ Chí Minh,31.25,17.12,26.58,41.16,24.03,1,10.5,15.75,22.5
+2914,careerviet:35C8B309,careerviet,qa_tester,unknown,Hồ Chí Minh,19.5,14.76,20.77,32.26,17.5,1,16.71,19.49,25.0
+2917,careerviet:35C8B298,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,11.5,11.39,17.29,27.6,16.21,1,10.5,16.5,25.0
+2928,careerviet:35C8B7CE,careerviet,business_analyst,unknown,Hà Nội,21.5,12.29,18.77,29.73,17.45,1,15.84,17.99,24.1
+2929,careerviet:35C8B79F,careerviet,qa_tester,fresher,Hà Nội,11.5,12.46,20.51,38.32,25.86,0,13.0,19.5,25.0
+2938,careerviet:35C8B9AD,careerviet,other,unknown,Hà Nội,30.0,15.22,21.76,35.04,19.82,1,10.25,16.0,23.24
+2941,careerviet:35C8B92D,careerviet,backend,middle,Hà Nội,38.0,15.16,23.77,41.43,26.27,1,22.3,35.0,57.22
+2942,careerviet:35C8B926,careerviet,data_scientist_ai,senior,Hà Nội,49.0,19.16,30.91,47.91,28.74,0,31.25,35.0,112.5
+2945,careerviet:35C8B92A,careerviet,data_scientist_ai,unknown,Hà Nội,35.0,13.61,23.7,43.01,29.4,1,20.47,35.0,112.5
+2949,careerviet:35C8B908,careerviet,data_scientist_ai,unknown,Hà Nội,35.0,13.99,23.88,42.46,28.47,1,20.47,35.0,112.5
+2950,careerviet:35C8B905,careerviet,backend,unknown,Hà Nội,35.0,14.95,23.33,38.53,23.58,1,22.29,37.75,60.0
+2952,careerviet:35C8B87B,careerviet,other,unknown,Hồ Chí Minh,12.5,12.54,18.91,32.15,19.6,0,10.0,15.25,25.0
+2959,careerviet:35C8BB2C,careerviet,pm_po,unknown,Hà Nội,36.0,19.49,28.07,41.04,21.55,1,19.5,42.5,66.25
+2960,careerviet:35C8BAFD,careerviet,other,lead,Hà Nội,30.0,21.86,34.72,48.56,26.7,1,32.58,53.03,112.5
+2967,careerviet:35C8BA64,careerviet,data_engineer,unknown,Hồ Chí Minh,21.0,14.07,21.88,40.6,26.54,1,24.24,32.5,57.16
+2970,careerviet:35C8C417,careerviet,other,unknown,Hồ Chí Minh,21.15,11.98,19.76,30.19,18.2,1,10.5,15.75,22.5
+2978,careerviet:35C8C49B,careerviet,other,senior,Hà Nội,35.0,16.95,25.97,40.49,23.54,1,26.25,42.5,75.0
+2988,careerviet:35C8C2F7,careerviet,data_engineer,unknown,Hà Nội,21.5,18.81,26.63,38.97,20.16,1,22.52,32.5,57.16
+2990,careerviet:35C8C297,careerviet,qa_tester,unknown,Hà Nội,22.5,15.96,22.86,33.93,17.97,1,12.95,18.23,25.0
+2992,careerviet:35C8C265,careerviet,pm_po,unknown,Hà Nội,25.0,16.03,25.05,39.91,23.88,1,23.75,43.75,66.25
+2993,careerviet:35C8C225,careerviet,other,unknown,Hồ Chí Minh,37.5,11.74,17.12,29.55,17.82,0,10.0,15.25,25.0
+2997,careerviet:35C8C035,careerviet,business_analyst,unknown,Hà Nội,27.5,15.0,20.75,33.62,18.62,1,15.84,17.99,24.1
+2998,careerviet:35C8BFE1,careerviet,embedded,unknown,Hồ Chí Minh,30.0,15.07,21.11,36.64,21.57,1,19.34,34.67,49.24
+2999,careerviet:35C8BFAC,careerviet,data_scientist_ai,unknown,Hà Nội,17.5,17.1,24.6,42.76,25.65,1,20.47,35.0,112.5
+3004,careerviet:35C8BF08,careerviet,other,unknown,Hà Nội,15.0,12.26,17.83,27.79,15.53,1,11.0,16.0,23.69
+3005,careerviet:35C8BEFB,careerviet,other,manager,Hà Nội,25.0,16.05,27.37,48.98,32.94,1,30.84,42.5,64.93
+3006,careerviet:35C8BEF8,careerviet,other,unknown,Hà Nội,16.5,10.08,16.08,27.04,16.96,1,11.0,16.0,23.69
+3007,careerviet:35C8BE9D,careerviet,backend,unknown,Hồ Chí Minh,31.0,18.16,27.96,42.56,24.41,1,15.74,28.06,36.43
+3012,careerviet:35C8BDFB,careerviet,other,intern,Hà Nội,3.12,4.29,11.01,23.88,19.59,0,10.7,17.5,33.45
+3014,careerviet:35C8BDA6,careerviet,qa_tester,unknown,Hà Nội,20.0,12.48,18.23,30.68,18.21,1,12.95,18.23,25.0
+3031,careerviet:35C8BBDA,careerviet,data_analyst_bi,intern,Hà Nội,3.12,3.77,6.74,23.57,19.81,0,14.23,26.25,37.95
+3034,careerviet:35C8BB67,careerviet,other,unknown,Tỉnh khác / nhiều tỉnh,25.0,13.17,18.56,30.66,17.5,1,11.0,16.0,23.69
+3040,careerviet:35C8B6A6,careerviet,other,unknown,Hà Nội,22.5,13.06,18.25,29.77,16.71,1,10.25,16.0,23.24
+3045,careerviet:35C83577,careerviet,other,unknown,Hà Nội,5.5,14.05,22.58,40.12,26.07,0,11.0,16.0,23.69
+3047,careerviet:35C83565,careerviet,other,unknown,Hà Nội,15.0,12.04,16.75,27.02,14.98,1,10.0,15.25,25.0
+3048,careerviet:35C83485,careerviet,system_network,unknown,Tỉnh khác / nhiều tỉnh,17.5,8.79,15.98,29.8,21.01,1,14.79,20.0,30.5

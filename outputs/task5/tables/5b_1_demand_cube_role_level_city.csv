@@ -1,0 +1,235 @@
+﻿role_group,level_norm,city3,suppress_lt5,n_jobs_public,n_jobs_display,share_total_pct_display,hhi_city,hhi_level,lq_hanoi,lq_hcm,lq_danang,role_vn
+backend,unknown,Hồ Chí Minh,False,45.0,45,1.68%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,unknown,Hà Nội,False,40.0,40,1.49%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,senior,Hồ Chí Minh,False,38.0,38,1.41%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,senior,Hà Nội,False,17.0,17,0.63%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,middle,Hồ Chí Minh,False,15.0,15,0.56%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,middle,Hà Nội,False,10.0,10,0.37%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,lead,Hồ Chí Minh,False,5.0,5,0.19%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,fresher,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,intern,Hà Nội,True,,<5,<0.2%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,junior,Hà Nội,True,,<5,<0.2%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,junior,Hồ Chí Minh,True,,<5,<0.2%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,lead,Hà Nội,True,,<5,<0.2%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,lead,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,lead,Đà Nẵng,True,,<5,<0.2%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,middle,Đà Nẵng,True,,<5,<0.2%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,unknown,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.46,0.337,0.83,1.21,2.44,Backend
+backend,unknown,Đà Nẵng,True,,<5,<0.2%,0.46,0.337,0.83,1.21,2.44,Backend
+business_analyst,unknown,Hà Nội,False,73.0,73,2.72%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,unknown,Hồ Chí Minh,False,44.0,44,1.64%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,senior,Hồ Chí Minh,False,19.0,19,0.71%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,senior,Hà Nội,False,14.0,14,0.52%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,lead,Hà Nội,False,5.0,5,0.19%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,unknown,Tỉnh khác / nhiều tỉnh,False,5.0,5,0.19%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,intern,Hà Nội,True,,<5,<0.2%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,intern,Hồ Chí Minh,True,,<5,<0.2%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,junior,Hà Nội,True,,<5,<0.2%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,junior,Hồ Chí Minh,True,,<5,<0.2%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,lead,Hồ Chí Minh,True,,<5,<0.2%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,manager,Hà Nội,True,,<5,<0.2%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,middle,Hà Nội,True,,<5,<0.2%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,middle,Hồ Chí Minh,True,,<5,<0.2%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,senior,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.474,0.506,1.2,0.88,,Business Analyst
+business_analyst,unknown,Đà Nẵng,True,,<5,<0.2%,0.474,0.506,1.2,0.88,,Business Analyst
+data_analyst_bi,unknown,Hà Nội,False,34.0,34,1.27%,0.439,0.519,1.04,0.99,,Data Analyst/BI
+data_analyst_bi,unknown,Hồ Chí Minh,False,29.0,29,1.08%,0.439,0.519,1.04,0.99,,Data Analyst/BI
+data_analyst_bi,senior,Hà Nội,False,15.0,15,0.56%,0.439,0.519,1.04,0.99,,Data Analyst/BI
+data_analyst_bi,senior,Hồ Chí Minh,False,14.0,14,0.52%,0.439,0.519,1.04,0.99,,Data Analyst/BI
+data_analyst_bi,unknown,Tỉnh khác / nhiều tỉnh,False,6.0,6,0.22%,0.439,0.519,1.04,0.99,,Data Analyst/BI
+data_analyst_bi,intern,Hà Nội,True,,<5,<0.2%,0.439,0.519,1.04,0.99,,Data Analyst/BI
+data_analyst_bi,intern,Hồ Chí Minh,True,,<5,<0.2%,0.439,0.519,1.04,0.99,,Data Analyst/BI
+data_analyst_bi,junior,Hồ Chí Minh,True,,<5,<0.2%,0.439,0.519,1.04,0.99,,Data Analyst/BI
+data_analyst_bi,lead,Hồ Chí Minh,True,,<5,<0.2%,0.439,0.519,1.04,0.99,,Data Analyst/BI
+data_analyst_bi,middle,Đà Nẵng,True,,<5,<0.2%,0.439,0.519,1.04,0.99,,Data Analyst/BI
+data_engineer,unknown,Hà Nội,False,38.0,38,1.41%,0.465,0.481,1.05,1.04,,Data Engineer
+data_engineer,unknown,Hồ Chí Minh,False,30.0,30,1.12%,0.465,0.481,1.05,1.04,,Data Engineer
+data_engineer,senior,Hồ Chí Minh,False,19.0,19,0.71%,0.465,0.481,1.05,1.04,,Data Engineer
+data_engineer,senior,Hà Nội,False,9.0,9,0.34%,0.465,0.481,1.05,1.04,,Data Engineer
+data_engineer,fresher,Hà Nội,True,,<5,<0.2%,0.465,0.481,1.05,1.04,,Data Engineer
+data_engineer,junior,Hồ Chí Minh,True,,<5,<0.2%,0.465,0.481,1.05,1.04,,Data Engineer
+data_engineer,lead,Hồ Chí Minh,True,,<5,<0.2%,0.465,0.481,1.05,1.04,,Data Engineer
+data_engineer,lead,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.465,0.481,1.05,1.04,,Data Engineer
+data_engineer,manager,Hà Nội,True,,<5,<0.2%,0.465,0.481,1.05,1.04,,Data Engineer
+data_engineer,manager,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.465,0.481,1.05,1.04,,Data Engineer
+data_engineer,middle,Hà Nội,True,,<5,<0.2%,0.465,0.481,1.05,1.04,,Data Engineer
+data_engineer,unknown,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.465,0.481,1.05,1.04,,Data Engineer
+data_scientist_ai,unknown,Hà Nội,False,41.0,41,1.53%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,unknown,Hồ Chí Minh,False,24.0,24,0.89%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,senior,Hà Nội,False,21.0,21,0.78%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,senior,Hồ Chí Minh,False,14.0,14,0.52%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,director,Hồ Chí Minh,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,fresher,Hà Nội,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,intern,Hà Nội,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,intern,Hồ Chí Minh,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,intern,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,junior,Hà Nội,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,junior,Hồ Chí Minh,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,lead,Hồ Chí Minh,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,manager,Hà Nội,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,manager,Hồ Chí Minh,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,middle,Hồ Chí Minh,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,middle,Đà Nẵng,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,unknown,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+data_scientist_ai,unknown,Đà Nẵng,True,,<5,<0.2%,0.449,0.36,1.17,0.86,,Data Scientist/AI
+devops_cloud,unknown,Hà Nội,False,34.0,34,1.27%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,unknown,Hồ Chí Minh,False,28.0,28,1.04%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,senior,Hồ Chí Minh,False,23.0,23,0.86%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,senior,Hà Nội,False,10.0,10,0.37%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,middle,Hồ Chí Minh,False,5.0,5,0.19%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,fresher,Hà Nội,True,,<5,<0.2%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,intern,Hà Nội,True,,<5,<0.2%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,intern,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,junior,Hà Nội,True,,<5,<0.2%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,lead,Hồ Chí Minh,True,,<5,<0.2%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,manager,Hà Nội,True,,<5,<0.2%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,middle,Hà Nội,True,,<5,<0.2%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,senior,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+devops_cloud,unknown,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.475,0.413,1.0,1.11,,DevOps/Cloud
+embedded,unknown,Hồ Chí Minh,False,25.0,25,0.93%,0.481,0.59,0.65,1.35,,Embedded
+embedded,unknown,Hà Nội,False,12.0,12,0.45%,0.481,0.59,0.65,1.35,,Embedded
+embedded,fresher,Hồ Chí Minh,True,,<5,<0.2%,0.481,0.59,0.65,1.35,,Embedded
+embedded,intern,Hồ Chí Minh,True,,<5,<0.2%,0.481,0.59,0.65,1.35,,Embedded
+embedded,junior,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.481,0.59,0.65,1.35,,Embedded
+embedded,lead,Hà Nội,True,,<5,<0.2%,0.481,0.59,0.65,1.35,,Embedded
+embedded,middle,Hồ Chí Minh,True,,<5,<0.2%,0.481,0.59,0.65,1.35,,Embedded
+embedded,senior,Hà Nội,True,,<5,<0.2%,0.481,0.59,0.65,1.35,,Embedded
+embedded,senior,Hồ Chí Minh,True,,<5,<0.2%,0.481,0.59,0.65,1.35,,Embedded
+embedded,senior,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.481,0.59,0.65,1.35,,Embedded
+embedded,unknown,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.481,0.59,0.65,1.35,,Embedded
+erp,unknown,Hồ Chí Minh,False,37.0,37,1.38%,0.468,0.633,0.63,1.33,,ERP
+erp,unknown,Hà Nội,False,14.0,14,0.52%,0.468,0.633,0.63,1.33,,ERP
+erp,senior,Hà Nội,False,6.0,6,0.22%,0.468,0.633,0.63,1.33,,ERP
+erp,senior,Hồ Chí Minh,False,5.0,5,0.19%,0.468,0.633,0.63,1.33,,ERP
+erp,unknown,Tỉnh khác / nhiều tỉnh,False,5.0,5,0.19%,0.468,0.633,0.63,1.33,,ERP
+erp,director,Hồ Chí Minh,True,,<5,<0.2%,0.468,0.633,0.63,1.33,,ERP
+erp,intern,Hồ Chí Minh,True,,<5,<0.2%,0.468,0.633,0.63,1.33,,ERP
+erp,junior,Hà Nội,True,,<5,<0.2%,0.468,0.633,0.63,1.33,,ERP
+erp,lead,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.468,0.633,0.63,1.33,,ERP
+erp,senior,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.468,0.633,0.63,1.33,,ERP
+frontend,unknown,Hồ Chí Minh,False,9.0,9,0.34%,0.475,0.456,0.86,1.22,,Frontend
+frontend,unknown,Hà Nội,False,6.0,6,0.22%,0.475,0.456,0.86,1.22,,Frontend
+frontend,junior,Hà Nội,True,,<5,<0.2%,0.475,0.456,0.86,1.22,,Frontend
+frontend,junior,Hồ Chí Minh,True,,<5,<0.2%,0.475,0.456,0.86,1.22,,Frontend
+frontend,middle,Hà Nội,True,,<5,<0.2%,0.475,0.456,0.86,1.22,,Frontend
+frontend,senior,Hồ Chí Minh,True,,<5,<0.2%,0.475,0.456,0.86,1.22,,Frontend
+frontend,unknown,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.475,0.456,0.86,1.22,,Frontend
+fullstack,unknown,Hồ Chí Minh,False,24.0,24,0.89%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,senior,Hồ Chí Minh,False,23.0,23,0.86%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,unknown,Hà Nội,False,22.0,22,0.82%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,senior,Hà Nội,False,19.0,19,0.71%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,middle,Hà Nội,False,5.0,5,0.19%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,intern,Hà Nội,True,,<5,<0.2%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,intern,Hồ Chí Minh,True,,<5,<0.2%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,intern,Đà Nẵng,True,,<5,<0.2%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,junior,Hà Nội,True,,<5,<0.2%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,junior,Hồ Chí Minh,True,,<5,<0.2%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,lead,Hà Nội,True,,<5,<0.2%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,lead,Hồ Chí Minh,True,,<5,<0.2%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,middle,Hồ Chí Minh,True,,<5,<0.2%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,senior,Đà Nẵng,True,,<5,<0.2%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,unknown,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.445,0.345,0.96,1.08,3.34,Fullstack
+fullstack,unknown,Đà Nẵng,True,,<5,<0.2%,0.445,0.345,0.96,1.08,3.34,Fullstack
+game,unknown,Hồ Chí Minh,False,6.0,6,0.22%,0.57,0.43,0.67,1.5,,Game
+game,director,Hồ Chí Minh,True,,<5,<0.2%,0.57,0.43,0.67,1.5,,Game
+game,fresher,Hà Nội,True,,<5,<0.2%,0.57,0.43,0.67,1.5,,Game
+game,middle,Hồ Chí Minh,True,,<5,<0.2%,0.57,0.43,0.67,1.5,,Game
+game,senior,Hồ Chí Minh,True,,<5,<0.2%,0.57,0.43,0.67,1.5,,Game
+game,unknown,Hà Nội,True,,<5,<0.2%,0.57,0.43,0.67,1.5,,Game
+mobile,senior,Hồ Chí Minh,False,8.0,8,0.3%,0.484,0.396,0.67,1.35,,Mobile
+mobile,unknown,Hồ Chí Minh,False,7.0,7,0.26%,0.484,0.396,0.67,1.35,,Mobile
+mobile,unknown,Hà Nội,False,6.0,6,0.22%,0.484,0.396,0.67,1.35,,Mobile
+mobile,junior,Hà Nội,True,,<5,<0.2%,0.484,0.396,0.67,1.35,,Mobile
+mobile,junior,Hồ Chí Minh,True,,<5,<0.2%,0.484,0.396,0.67,1.35,,Mobile
+mobile,middle,Hồ Chí Minh,True,,<5,<0.2%,0.484,0.396,0.67,1.35,,Mobile
+mobile,senior,Hà Nội,True,,<5,<0.2%,0.484,0.396,0.67,1.35,,Mobile
+mobile,unknown,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.484,0.396,0.67,1.35,,Mobile
+mobile,unknown,Đà Nẵng,True,,<5,<0.2%,0.484,0.396,0.67,1.35,,Mobile
+other,unknown,Hà Nội,False,293.0,293,10.91%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,unknown,Hồ Chí Minh,False,287.0,287,10.69%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,senior,Hà Nội,False,85.0,85,3.16%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,unknown,Tỉnh khác / nhiều tỉnh,False,81.0,81,3.02%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,senior,Hồ Chí Minh,False,59.0,59,2.2%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,manager,Hà Nội,False,42.0,42,1.56%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,manager,Hồ Chí Minh,False,36.0,36,1.34%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,lead,Hà Nội,False,19.0,19,0.71%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,lead,Hồ Chí Minh,False,18.0,18,0.67%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,intern,Hồ Chí Minh,False,16.0,16,0.6%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,intern,Hà Nội,False,14.0,14,0.52%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,director,Hồ Chí Minh,False,11.0,11,0.41%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,director,Hà Nội,False,9.0,9,0.34%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,senior,Tỉnh khác / nhiều tỉnh,False,9.0,9,0.34%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,fresher,Hồ Chí Minh,False,7.0,7,0.26%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,middle,Hà Nội,False,7.0,7,0.26%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,junior,Hồ Chí Minh,False,6.0,6,0.22%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,manager,Tỉnh khác / nhiều tỉnh,False,5.0,5,0.19%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,unknown,Đà Nẵng,False,5.0,5,0.19%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,director,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,fresher,Hà Nội,True,,<5,<0.2%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,intern,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,junior,Hà Nội,True,,<5,<0.2%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,junior,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,lead,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,middle,Hồ Chí Minh,True,,<5,<0.2%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+other,middle,Đà Nẵng,True,,<5,<0.2%,0.41,0.453,0.99,0.94,0.45,Khác (other)
+pm_po,unknown,Hà Nội,False,63.0,63,2.35%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,unknown,Hồ Chí Minh,False,50.0,50,1.86%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,senior,Hồ Chí Minh,False,19.0,19,0.71%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,senior,Hà Nội,False,16.0,16,0.6%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,unknown,Tỉnh khác / nhiều tỉnh,False,6.0,6,0.22%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,director,Hồ Chí Minh,True,,<5,<0.2%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,intern,Hồ Chí Minh,True,,<5,<0.2%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,junior,Hồ Chí Minh,True,,<5,<0.2%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,lead,Hà Nội,True,,<5,<0.2%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,manager,Hà Nội,True,,<5,<0.2%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,manager,Hồ Chí Minh,True,,<5,<0.2%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,middle,Hà Nội,True,,<5,<0.2%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,middle,Hồ Chí Minh,True,,<5,<0.2%,0.445,0.561,1.03,1.01,,PM/PO
+pm_po,unknown,Đà Nẵng,True,,<5,<0.2%,0.445,0.561,1.03,1.01,,PM/PO
+qa_tester,unknown,Hà Nội,False,50.0,50,1.86%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,unknown,Hồ Chí Minh,False,37.0,37,1.38%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,senior,Hồ Chí Minh,False,24.0,24,0.89%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,senior,Hà Nội,False,14.0,14,0.52%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,middle,Hồ Chí Minh,False,8.0,8,0.3%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,fresher,Hà Nội,True,,<5,<0.2%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,fresher,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,intern,Hà Nội,True,,<5,<0.2%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,intern,Hồ Chí Minh,True,,<5,<0.2%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,junior,Hà Nội,True,,<5,<0.2%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,lead,Hồ Chí Minh,True,,<5,<0.2%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,manager,Hà Nội,True,,<5,<0.2%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,manager,Hồ Chí Minh,True,,<5,<0.2%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,middle,Hà Nội,True,,<5,<0.2%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,middle,Đà Nẵng,True,,<5,<0.2%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,unknown,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+qa_tester,unknown,Đà Nẵng,True,,<5,<0.2%,0.459,0.381,1.04,1.04,2.37,QA/Tester
+security,unknown,Hà Nội,False,24.0,24,0.89%,0.451,0.4,1.18,0.84,,Security
+security,unknown,Hồ Chí Minh,False,17.0,17,0.63%,0.451,0.4,1.18,0.84,,Security
+security,senior,Hà Nội,False,7.0,7,0.26%,0.451,0.4,1.18,0.84,,Security
+security,director,Hồ Chí Minh,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,fresher,Hà Nội,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,intern,Hà Nội,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,intern,Hồ Chí Minh,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,junior,Hà Nội,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,junior,Hồ Chí Minh,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,lead,Hà Nội,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,lead,Hồ Chí Minh,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,manager,Hà Nội,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,manager,Hồ Chí Minh,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,middle,Hồ Chí Minh,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,senior,Hồ Chí Minh,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,senior,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,senior,Đà Nẵng,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+security,unknown,Tỉnh khác / nhiều tỉnh,True,,<5,<0.2%,0.451,0.4,1.18,0.84,,Security
+system_network,unknown,Hà Nội,False,45.0,45,1.68%,0.406,0.607,1.11,0.78,,System/Network
+system_network,unknown,Hồ Chí Minh,False,30.0,30,1.12%,0.406,0.607,1.11,0.78,,System/Network
+system_network,unknown,Tỉnh khác / nhiều tỉnh,False,14.0,14,0.52%,0.406,0.607,1.11,0.78,,System/Network
+system_network,senior,Hà Nội,False,9.0,9,0.34%,0.406,0.607,1.11,0.78,,System/Network
+system_network,senior,Hồ Chí Minh,False,9.0,9,0.34%,0.406,0.607,1.11,0.78,,System/Network
+system_network,director,Hà Nội,True,,<5,<0.2%,0.406,0.607,1.11,0.78,,System/Network
+system_network,intern,Hồ Chí Minh,True,,<5,<0.2%,0.406,0.607,1.11,0.78,,System/Network
+system_network,lead,Hà Nội,True,,<5,<0.2%,0.406,0.607,1.11,0.78,,System/Network
+system_network,lead,Hồ Chí Minh,True,,<5,<0.2%,0.406,0.607,1.11,0.78,,System/Network
+system_network,manager,Hà Nội,True,,<5,<0.2%,0.406,0.607,1.11,0.78,,System/Network
+system_network,middle,Hà Nội,True,,<5,<0.2%,0.406,0.607,1.11,0.78,,System/Network
+system_network,senior,Đà Nẵng,True,,<5,<0.2%,0.406,0.607,1.11,0.78,,System/Network

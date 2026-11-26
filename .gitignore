@@ -1,0 +1,32 @@
+# Raw and processed datasets + course reference folders
+data/
+slide/
+project/
+đề cương/
+đề cương/
+*.csv
+*.xlsx
+*.parquet
+*.pkl
+*.joblib
+
+# Allow aggregated non-PII Task 5 deliverables & inference bundle (for Task 6b)
+!outputs/task5/tables/*.csv
+!outputs/task5/metrics/*.csv
+!outputs/task5/figures/*.png
+!outputs/task5/bang_task5.xlsx
+!outputs/task5/summary_task5.json
+!outputs/task5/README_task5.md
+!outputs/task5/models/model_card.json
+!outputs/task5/models/salary_model_bundle.joblib
+
+# Python / environment / cache artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+.DS_Store
+catboost_info/
