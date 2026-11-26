@@ -1,20 +1,21 @@
-# Raw and processed datasets + course reference folders
+# Raw, reference, and non-Task-5 local course directories (never commit raw job data or PII)
 data/
 slide/
 project/
 đề cương/
-đề cương/
+đề cương/
+
 *.csv
 *.xlsx
 *.parquet
 *.pkl
 *.joblib
 
-# Allow aggregated non-PII Task 5 deliverables & inference bundle (for Task 6b)
+# Allow public non-PII aggregated Task 5 deliverables & serialized predictor bundle for Task 6b
 !outputs/task5/tables/*.csv
 !outputs/task5/metrics/*.csv
-!outputs/task5/figures/*.png
 !outputs/task5/bang_task5.xlsx
+!outputs/task5/figures/*.png
 !outputs/task5/summary_task5.json
 !outputs/task5/README_task5.md
 !outputs/task5/models/model_card.json
