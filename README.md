@@ -1,4 +1,4 @@
-# IT4930 / IT4142 — Nhập môn Khoa học Dữ liệu (Nhóm 10) — Task 5
+# IT4930 — Nhập môn Khoa học Dữ liệu (GV: Nguyễn Văn Sơn — Nhóm 10) — Task 5
 
 Hệ thống mô hình hóa khoảng lương **\[P10, P50, P90\]** (`Task 5a`), API suy luận cho **Task 6b** (`SalaryIntervalPredictor`), và phân tích phân bố nhu cầu — kiểm định vị trí nóng/nguội — dự báo ngắn hạn **1 tuần** (`Task 5b`) trên dữ liệu tuyển dụng IT Việt Nam.
 

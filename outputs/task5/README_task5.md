@@ -1,6 +1,6 @@
 # Báo cáo Kỹ thuật Task 5 — Dự đoán Khoảng Lương `[P10, P50, P90]` & Phân tích / Dự báo Nhu cầu Tuyển dụng IT Việt Nam
 
-**Môn học:** IT4930 / IT4142 — Nhập môn Khoa học dữ liệu (GV: Thân Quang Khoát — Nhóm 10)  
+**Môn học:** IT4930 — Nhập môn Khoa học dữ liệu (GV: Nguyễn Văn Sơn — Nhóm 10)  
 **Tác vụ:** Task 5a (Hồi quy phân vị khoảng lương & API cho Task 6b) và Task 5b (Phân bố nhu cầu 3D, Kiểm định vị trí nóng/nguội theo tuần & Dự báo 1 tuần)  
 **Khả năng tái lập:** Toàn bộ pipeline chạy cố định `SEED = 42` qua `.venv/bin/python -m src.task5.run_all`, kiểm chứng bằng 30 unit & integration tests (`tests/test_task5.py`).
 

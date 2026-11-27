@@ -259,7 +259,7 @@ def main() -> dict[str, Any]:
     model_card = {
         "model_name": p_name,
         "version": "task5_v1.0",
-        "course": "IT4930/IT4142 Group 10",
+        "course": "IT4930 — Nhóm 10 (GV: Nguyễn Văn Sơn)",
         "target": "Monthly IT salary [P10, P50, P90] in million VND (log-transformed training target)",
         "intended_use": "Task 6b Streamlit interactive estimator (structured inputs + raw Vietnamese/English JD text)",
         "feature_blocks": ["A_metadata", "B_company_language_OOF_TE", "C_multilayer_skills_SVD12", "D_safe_title_seniority"],
