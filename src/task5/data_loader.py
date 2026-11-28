@@ -405,38 +405,78 @@ def infer_level_norm(
     return "unknown", "none"
 
 
-# print(parse_exp_years_from_text("Yêu cầu 3 đến 5 năm kinh nghiệm")) ra (5.0, nan)
-# Thử dùng m_range = re.search(r"(\d{1,2})\s*(?:-|–|~|to|den)\s*(\d{1,2})\s*(?:nam|years?|yrs?)\b", t)
+_EXP_NUM_PAT = r"\d{1,2}(?:[.,]\d)?"
+
+
+def _parse_exp_num(token: str) -> float:
+    return float(token.replace(",", "."))
+
+
 def parse_exp_years_from_text(text: Any) -> tuple[float, float]:
     """Extract (exp_min_years, exp_max_years) safely from description/requirement text."""
     t = strip_accents(text)
     if not t:
         return np.nan, np.nan
 
-    # Old and wrong regular expressions
+    # 1. Explicit range: "3 den 5 nam", "3 toi 5 nam", "3 - 5 years", "2,5 đến 4 năm"
     m_range = re.search(
-        r"(\d{1,2})\s*[-–~tođến]+\s*(\d{1,2})\s*(?:nam|years?|yrs?)\b", t
+        rf"(?<!\d)({_EXP_NUM_PAT})\s*(?:[-–—~]|\b(?:to|den|toi)\b)\s*({_EXP_NUM_PAT})\+?\s*(?:nam|years?|yrs?)\b",
+        t,
     )
-
     if m_range:
-        lo, hi = float(m_range.group(1)), float(m_range.group(2))
+        lo, hi = _parse_exp_num(m_range.group(1)), _parse_exp_num(m_range.group(2))
         if 0 <= lo <= hi <= 20:
             return lo, hi
+
+    # 2. Explicit lower/upper keywords ("toi thieu 2 nam", "duoi 2 nam kinh nghiem")
+    m_explicit_min = re.search(
+        rf"(?:\b(?:at least|min(?:imum)?|it nhat|toi thieu)\b|>=)\s*({_EXP_NUM_PAT})\s*\+?\s*(?:nam|years?|yrs?)\b",
+        t,
+    )
+    m_upper = re.search(
+        rf"(?:\b(?:duoi|toi da|khong qua|under|less than|up to|max(?:imum)?)\b|<=|<)\s*({_EXP_NUM_PAT})\s*(?:nam|years?|yrs?)\b",
+        t,
+    )
+    upper_in_exp_ctx = False
+    if m_upper:
+        ctx = t[max(0, m_upper.start() - 25) : min(len(t), m_upper.end() + 30)]
+        upper_in_exp_ctx = bool(re.search(r"\b(?:kinh nghiem|exp|experience)\b", ctx))
+
+    if m_explicit_min:
+        lo = _parse_exp_num(m_explicit_min.group(1))
+        if 0 <= lo <= 20:
+            if upper_in_exp_ctx and m_upper:
+                hi = _parse_exp_num(m_upper.group(1))
+                if lo <= hi <= 20:
+                    return lo, hi
+            return lo, np.nan
+
+    if upper_in_exp_ctx and m_upper:
+        hi = _parse_exp_num(m_upper.group(1))
+        if 0 < hi <= 20:
+            return 0.0, hi
+
+    # 3. Contextual lower bound: "tren 3 nam kinh nghiem", "2 nam kinh nghiem"
     m_min = re.search(
-        r"(?:at least|min(?:imum)?|it nhat|tu|tren|over|from|\b)\s*(\d{1,2})\s*\+?\s*(?:nam|years?|yrs?)\s*(?:of\s+)?(?:kinh nghiem|exp|experience)",
+        rf"(?:\b(?:tu|tren|hon|over|from)\b|>|(?<!\d))\s*({_EXP_NUM_PAT})\s*\+?\s*(?:nam|years?|yrs?)\s*(?:of\s+)?(?:kinh nghiem|exp|experience)\b",
         t,
     )
     if m_min:
-        lo = float(m_min.group(1))
+        lo = _parse_exp_num(m_min.group(1))
         if 0 <= lo <= 20:
             return lo, np.nan
-    m_plus = re.search(r"\b(\d{1,2})\s*\+\s*(?:nam|years?|yrs?)\b", t)
+
+    # 4. Plus notation: "3+ nam", "2.5+ years"
+    m_plus = re.search(rf"(?<!\d)({_EXP_NUM_PAT})\s*\+\s*(?:nam|years?|yrs?)\b", t)
     if m_plus:
-        lo = float(m_plus.group(1))
+        lo = _parse_exp_num(m_plus.group(1))
         if 0 <= lo <= 20:
             return lo, np.nan
+
+    # 5. Explicitly no experience required
     if re.search(r"khong yeu cau kinh nghiem|no experience required|not required", t):
         return 0.0, np.nan
+
     return np.nan, np.nan
 
 
@@ -1347,7 +1387,3 @@ def load_itviec_pdf_benchmarks() -> dict[str, Any]:
         "selectable_text_excerpt_p1": p1_sample_text[:250],
     }
     return {"summary": summary_benchmarks, "role_benchmarks": role_benchmarks}
-
-
-if __name__ == "__main__":
-    print(parse_exp_years_from_text("Yêu cầu 3 đến 5 năm kinh nghiệm"))

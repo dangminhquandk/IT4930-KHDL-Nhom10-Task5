@@ -350,3 +350,48 @@ def test_30_notebooks_executed_and_readme_present():
             assert cell.execution_count is not None
             for out in cell.outputs:
                 assert out.output_type != "error"
+
+
+def test_31_parse_exp_years_from_text_vietnamese_and_edge_cases():
+    from src.task5.data_loader import parse_exp_years_from_text
+
+    assert parse_exp_years_from_text("yêu cầu 3 đến 5 năm kinh nghiệm") == (3.0, 5.0)
+    assert parse_exp_years_from_text("từ 3 đến 5 năm kinh nghiệm") == (3.0, 5.0)
+    assert parse_exp_years_from_text("03 đến 05 năm kinh nghiệm") == (3.0, 5.0)
+    assert parse_exp_years_from_text("3 tới 5 năm kinh nghiệm") == (3.0, 5.0)
+    for sample in ("3 - 5 năm", "3-5 years", "3–5 yrs", "3~5 năm", "3 to 5 years"):
+        assert parse_exp_years_from_text(sample) == (3.0, 5.0)
+    assert parse_exp_years_from_text("kinh nghiệm 2.5 - 4 năm") == (2.5, 4.0)
+    assert parse_exp_years_from_text("2,5 đến 4 năm kinh nghiệm") == (2.5, 4.0)
+
+    e_min2, e_max2 = parse_exp_years_from_text("tối thiểu 2 năm")
+    assert e_min2 == 2.0 and np.isnan(e_max2)
+    for txt in ("ít nhất 3 năm kinh nghiệm", "trên 3 năm kinh nghiệm", "3+ năm kinh nghiệm"):
+        lo, hi = parse_exp_years_from_text(txt)
+        assert lo == 3.0 and np.isnan(hi)
+
+    assert parse_exp_years_from_text("dưới 2 năm kinh nghiệm") == (0.0, 2.0)
+    assert parse_exp_years_from_text("tối đa 3 năm kinh nghiệm") == (0.0, 3.0)
+
+    lo0, hi0 = parse_exp_years_from_text("không yêu cầu kinh nghiệm")
+    assert lo0 == 0.0 and np.isnan(hi0)
+
+    # Ensure single character from old character class no longer matches as range connector
+    assert parse_exp_years_from_text("3 t 5 năm kinh nghiệm") != (3.0, 5.0)
+
+    for empty in ("", None, np.nan):
+        lo_n, hi_n = parse_exp_years_from_text(empty)
+        assert np.isnan(lo_n) and np.isnan(hi_n)
+
+
+def test_32_predictor_raw_jd_vietnamese_exp_range():
+    from src.task5.predictor_api import SalaryIntervalPredictor
+
+    predictor = SalaryIntervalPredictor()
+    res = predictor.predict_from_raw_jd(
+        "Yêu cầu 3 đến 5 năm kinh nghiệm Python, PostgreSQL, Docker tại Hà Nội",
+        title="Backend Developer",
+    )
+    assert res["inferred_inputs"]["exp_min_years"] == 3.0
+    assert res["inferred_inputs"]["level_norm"] == "middle"
+    assert res["p10_m"] <= res["p50_m"] <= res["p90_m"]

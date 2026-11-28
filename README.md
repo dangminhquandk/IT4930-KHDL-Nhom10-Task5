@@ -14,7 +14,7 @@ Hệ thống mô hình hóa khoảng lương **\[P10, P50, P90\]** (`Task 5a`), 
 - **$R^2_{\log}$:** **`0,4506`** (Baseline: `0,2471`); trên tập bỏ `intern` (`n = 1.186`): **`0,4256`**.
 - **Mean Pinball Loss / Winkler 80%:** `4,14 tr` (vs `4,82 tr`) / `60,83 tr` (vs `74,81 tr`).
 - **Hiệu chuẩn & Đơn điệu:** Độ phủ thực nghiệm `[P10, P90]` đạt **`80,05%`** (mục tiêu `80%`), độ rộng trung bình **`39,95 tr`** (hẹp hơn Baseline `40,11 tr`), **`0,00%` quantile crossing**.
-- **Kiểm chứng Ngoại thời gian Wave 2 (Tháng 11, `n = 164` tin mới):** `MAE = 10,80 tr` (Baseline: `13,76 tr`), $R^2_{\log} = 0,4338$, độ phủ `81,71%` (`78,05%` trên `82` công ty chưa từng xuất hiện).
+- **Kiểm chứng Ngoại thời gian Wave 2 (Tháng 11, `n = 164` tin mới):** `MAE = 10,86 tr` (Baseline: `13,78 tr`), $R^2_{\log} = 0,4346$, độ phủ `82,32%` (`79,27%` trên `82` công ty chưa từng xuất hiện).
 
 ### Task 5b — Phân bố Nhu cầu, Tín hiệu Nóng/Nguội & Dự báo 1 Tuần (`n = 2.686` tin IT hợp lệ)
 - **Khối nhu cầu 3D (`role_group × level_norm × city3`):** `234` tổ hợp, tự động che **`148` ô `<5` tin**.
@@ -49,7 +49,7 @@ Hệ thống mô hình hóa khoảng lương **\[P10, P50, P90\]** (`Task 5a`), 
 │   ├── models/                 # salary_model_bundle.joblib (3,34 MB) & model_card.json
 │   ├── tables/                 # 14 bảng CSV kết quả (5a_1..5a_8, 5b_1..5b_6)
 │   └── figures/                # 12 biểu đồ chuẩn xuất bản (f5a_01..07, f5b_01..05)
-├── tests/test_task5.py         # 30 unit & integration tests
+├── tests/test_task5.py         # 32 unit & integration tests
 ├── requirements.txt
 └── README.md
 ```
@@ -60,7 +60,7 @@ Báo cáo kỹ thuật chi tiết xem tại [outputs/task5/README_task5.md](outp
 
 ## Tích hợp Nhanh cho Task 6b (Không cần `data/`)
 
-Gói mô hình [`outputs/task5/models/salary_model_bundle.joblib`](outputs/task5/models/salary_model_bundle.joblib) đã được đóng gói sẵn trong repo (stateless, độ trễ trung bình `20,90 ms/JD`):
+Gói mô hình [`outputs/task5/models/salary_model_bundle.joblib`](outputs/task5/models/salary_model_bundle.joblib) đã được đóng gói sẵn trong repo (stateless, độ trễ trung bình `21,58 ms/JD`):
 
 ```python
 from src.task5.predictor_api import SalaryIntervalPredictor
@@ -68,13 +68,10 @@ from src.task5.predictor_api import SalaryIntervalPredictor
 predictor = SalaryIntervalPredictor()  # tự nạp outputs/task5/models/salary_model_bundle.joblib
 res = predictor.predict_from_raw_jd(
     title="Senior Backend Engineer (Python, Go, Kubernetes)",
-    jd_text="Yêu cầu 4 năm kinh nghiệm Python, PostgreSQL, Docker, Kubernetes, AWS...",
+    jd_text="Yêu cầu 3 đến 5 năm kinh nghiệm Python, PostgreSQL, Docker, Kubernetes, AWS...",
     city="Hồ Chí Minh",
-    role_group="backend",
-    level_norm="senior",
-    exp_min_years=4.0,
 )
-print(res["p10_m"], res["p50_m"], res["p90_m"], res["top_drivers"])
+print(res["p10_m"], res["p50_m"], res["p90_m"], res["top_positive_drivers"])
 ```
 
 ---
@@ -86,7 +83,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 
-# Chạy 30 kiểm thử tự động
+# Chạy 32 kiểm thử tự động
 pytest -v tests/test_task5.py
 
 # Tái lập toàn bộ pipeline 5a + 5b (yêu cầu gắn thư mục data/raw_group/ cục bộ)

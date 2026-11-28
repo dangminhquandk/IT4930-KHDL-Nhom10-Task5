@@ -2,7 +2,7 @@
 
 **Môn học:** IT4930 — Nhập môn Khoa học dữ liệu (GV: Nguyễn Văn Sơn — Nhóm 10)  
 **Tác vụ:** Task 5a (Hồi quy phân vị khoảng lương & API cho Task 6b) và Task 5b (Phân bố nhu cầu 3D, Kiểm định vị trí nóng/nguội theo tuần & Dự báo 1 tuần)  
-**Khả năng tái lập:** Toàn bộ pipeline chạy cố định `SEED = 42` qua `.venv/bin/python -m src.task5.run_all`, kiểm chứng bằng 30 unit & integration tests (`tests/test_task5.py`).
+**Khả năng tái lập:** Toàn bộ pipeline chạy cố định `SEED = 42` qua `.venv/bin/python -m src.task5.run_all`, kiểm chứng bằng 32 unit & integration tests (`tests/test_task5.py`).
 
 ---
 
@@ -12,8 +12,8 @@
    - **$R^2_{\log}$:** **`0,4506`** (Baseline: `0,2471`); trên tập bỏ `intern` đạt **`0,4256`** (vượt mốc `0,363` chỉ dùng biến kiểm soát của Task 4b).
    - **Mean Pinball Loss & Winkler 80%:** `4,14 tr` (vs `4,82 tr`, $p < 0,001$) và `60,83 tr` (vs `74,81 tr`, $p < 0,001$).
    - **Hiệu chuẩn & Đơn điệu:** Độ phủ thực nghiệm `[P10, P90]` đạt **`80,05%`** (mục tiêu danh nghĩa 80%) với độ rộng trung bình **`39,95 tr`** hẹp hơn Baseline (`40,11 tr`), và **`0,00%` quantile crossing** trên mọi tập kiểm thử.
-   - **Kiểm chứng ngoại thời gian Wave 2 Tháng 11 (`n = 164` tin mới):** Đạt **MAE `10,80 tr`** (Baseline `13,76 tr`), **$R^2_{\log} = 0,4338$**, **độ phủ `81,71%`** (`78,05%` trên 82 công ty hoàn toàn chưa từng thấy).
-2. **Task 6b API (`SalaryIntervalPredictor`):** Đóng gói tại `outputs/task5/models/salary_model_bundle.joblib` (`3,34 MB`), hỗ trợ cả `predict_from_structured` lẫn `predict_from_raw_jd`, hoàn toàn **stateless**, độ trễ trung bình **`20,90 ms/JD`** (`< 50 ms` SLA).
+   - **Kiểm chứng ngoại thời gian Wave 2 Tháng 11 (`n = 164` tin mới):** Đạt **MAE `10,86 tr`** (Baseline `13,78 tr`), **$R^2_{\log} = 0,4346$**, **độ phủ `82,32%`** (`79,27%` trên 82 công ty hoàn toàn chưa từng thấy).
+2. **Task 6b API (`SalaryIntervalPredictor`):** Đóng gói tại `outputs/task5/models/salary_model_bundle.joblib` (`3,34 MB`), hỗ trợ cả `predict_from_structured` lẫn `predict_from_raw_jd`, hoàn toàn **stateless**, độ trễ trung bình **`21,58 ms/JD`** (`< 50 ms` SLA).
 3. **Task 5b (Nhu cầu & Dự báo):** Demand Cube `2.686` tin IT hợp lệ (`0` thiếu ngày đăng sau bản vá) che bảo mật `148/234` ô `< 5` tin; chẩn đoán chuỗi ngày phát hiện chu kỳ 7 ngày mạnh ($r_{\text{Lag-7}} = 0,776 \gg r_{\text{Lag-1}} = 0,314$, ngày thường gấp `7,7x` cuối tuần). Trên 7 tuần đồng bộ Wave 1, sau kiểm soát quá phân tán và hiệu chỉnh Benjamini–Hochberg FDR, chưa có nhóm vị trí nào đạt $q_{\text{BH}} < 0,05$ (`0` tín hiệu vững; `embedded` và `erp` ở mức thăm dò $p_{\text{raw}} < 0,05$), nhưng mở rộng lên **panel 10 tuần Wave 1+2** làm lộ rõ làn sóng tăng nhu cầu tháng 11 ở `Data Scientist/AI` ($q_{\text{BH}} = 0,0000$), `DevOps/Cloud` ($q_{\text{BH}} = 0,0077$) và `Security` ($q_{\text{BH}} = 0,0266$). Trong dự báo 1 tuần trên Wave 2 OOT, **SES** đạt **`sMAPE = 12,92%`** (`MAE = 30,82 tin/tuần`) cho toàn thị trường và **Damped Holt** dẫn đầu nhóm vị trí lớn (`sMAPE = 31,98%`).
 
 ---
@@ -116,7 +116,7 @@ res = predictor.predict_from_raw_jd(
     jd_text="Senior Backend Engineer (Java, Spring Boot, AWS, Docker). 4+ years in Ho Chi Minh City.",
     title="Senior Java Backend Engineer",
 )
-# -> {'p10_m': ..., 'p50_m': ..., 'p90_m': ..., 'top_positive_drivers': [...], 'latency_ms': ~20.9}
+# -> {'p10_m': ..., 'p50_m': ..., 'p90_m': ..., 'top_positive_drivers': [...], 'latency_ms': ~21.6}
 ```
 
 ---
