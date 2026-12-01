@@ -395,3 +395,29 @@ def test_32_predictor_raw_jd_vietnamese_exp_range():
     assert res["inferred_inputs"]["exp_min_years"] == 3.0
     assert res["inferred_inputs"]["level_norm"] == "middle"
     assert res["p10_m"] <= res["p50_m"] <= res["p90_m"]
+
+
+def test_33_pure_203_skill_dictionary_no_233_features(wave1_data):
+    from src.task5.predictor_api import SalaryIntervalPredictor
+
+    forbidden_cols = {"n_skills_advanced", "total_match_weight"}
+    assert forbidden_cols.isdisjoint(set(wave1_data["df_demand"].columns))
+    assert forbidden_cols.isdisjoint(set(wave1_data["df_salary"].columns))
+
+    forbidden_feats = {"n_skills_advanced", "total_match_weight", "skills_advanced"}
+    imp = pd.read_csv(PATHS.tables_dir / "5a_6_feature_importance_and_linear_coefs.csv")
+    assert forbidden_feats.isdisjoint(set(imp["feature"].astype(str)))
+
+    valid_203 = set(pd.read_csv(PATHS.skill_dict_csv)["skill_id"].astype(str))
+    assert len(valid_203) == 203
+    binary_skill_feats = [
+        f[len("skill_"):]
+        for f in imp["feature"].astype(str)
+        if f.startswith("skill_") and not f.startswith("skill_svd_")
+    ]
+    assert len(binary_skill_feats) > 0
+    assert set(binary_skill_feats).issubset(valid_203)
+
+    predictor = SalaryIntervalPredictor()
+    assert forbidden_feats.isdisjoint(set(predictor.pipeline.feature_names_))
+    assert len(predictor.pipeline.feature_names_) == len(imp)

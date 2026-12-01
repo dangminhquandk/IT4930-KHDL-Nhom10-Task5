@@ -558,42 +558,14 @@ def parse_itviec_wave2_salary(
     return "missing", np.nan, np.nan
 
 
-def _enrich_skills_from_wave1(
-    df: pd.DataFrame, jsl: pd.DataFrame | None = None
-) -> pd.DataFrame:
-    """Attach multi-layer skill lists & scalar metrics from Wave 1 skill tables."""
+def _enrich_skills_from_wave1(df: pd.DataFrame) -> pd.DataFrame:
+    """Attach multi-layer skill lists & scalar metrics purely from the 203-skill Wave 1 tables."""
     js = pd.read_csv(PATHS.skills_csv)
     sd = pd.read_csv(PATHS.skill_dict_csv)
-    if jsl is None:
-        jsl = pd.read_excel(PATHS.wave1_xlsx, sheet_name="job_skill_level")
-    if "hop_le" in jsl.columns:
-        jsl = jsl[jsl["hop_le"] == 1].copy()
 
     cat_map = (
         dict(zip(sd["skill_id"], sd["category"])) if "category" in sd.columns else {}
     )
-    # Identify advanced proficiency from job_skill_level (column 'skill' + proficiency/match_weight)
-    adv_uids: dict[int, set[str]] = {}
-    weight_by_stt: dict[int, float] = {}
-    if not jsl.empty and "stt" in jsl.columns:
-        skill_col = "skill_id" if "skill_id" in jsl.columns else "skill"
-        for stt_val, grp in jsl.groupby("stt"):
-            adv = set(
-                grp.loc[
-                    grp["proficiency"]
-                    .astype(str)
-                    .str.lower()
-                    .isin(["advanced", "expert"]),
-                    skill_col,
-                ].astype(str)
-            )
-            adv_uids[int(stt_val)] = adv
-            if "match_weight" in grp.columns:
-                weight_by_stt[int(stt_val)] = float(
-                    pd.to_numeric(grp["match_weight"], errors="coerce")
-                    .fillna(1.0)
-                    .sum()
-                )
 
     skills_by_uid: dict[str, dict[str, Any]] = {}
     for uid, grp in js.groupby("job_uid"):
@@ -634,57 +606,44 @@ def _enrich_skills_from_wave1(
         }
 
     out = df.copy()
-    all_col, req_col, pref_col, adv_col, cat_col = [], [], [], [], []
-    n_tot, n_tech, n_req, n_pref, n_adv, w_tot = [], [], [], [], [], []
-    for row in out[["job_uid", "stt"]].itertuples(index=False):
+    all_col, req_col, pref_col, cat_col = [], [], [], []
+    n_tot, n_tech, n_req, n_pref = [], [], [], []
+    for row in out[["job_uid"]].itertuples(index=False):
         uid = str(row.job_uid)
-        stt_val = int(row.stt) if pd.notna(row.stt) else -1
         info = skills_by_uid.get(uid)
-        adv_set = adv_uids.get(stt_val, set())
         if info is None:
             all_col.append([])
             req_col.append([])
             pref_col.append([])
-            adv_col.append(sorted(adv_set))
             cat_col.append({})
             n_tot.append(0)
             n_tech.append(0)
             n_req.append(0)
             n_pref.append(0)
-            n_adv.append(len(adv_set))
-            w_tot.append(weight_by_stt.get(stt_val, 0.0))
         else:
             all_col.append(info["skills_all"])
             req_col.append(info["skills_required"])
             pref_col.append(info["skills_preferred"])
-            adv_col.append(sorted(adv_set))
             cat_col.append(info["skill_categories"])
             n_tot.append(info["n_skills_total"])
             n_tech.append(info["n_skills_tech"])
             n_req.append(info["n_skills_required"])
             n_pref.append(info["n_skills_preferred"])
-            n_adv.append(len(adv_set))
-            w_tot.append(weight_by_stt.get(stt_val, float(info["n_skills_total"])))
 
     out["skills_all"] = all_col
     out["skills_required"] = req_col
     out["skills_preferred"] = pref_col
-    out["skills_advanced"] = adv_col
     out["skill_categories"] = cat_col
     out["n_skills_total"] = n_tot
     out["n_skills_tech"] = n_tech
     out["n_skills_required"] = n_req
     out["n_skills_preferred"] = n_pref
-    out["n_skills_advanced"] = n_adv
-    out["total_match_weight"] = w_tot
     return out
 
 
 def load_wave1_datasets() -> dict[str, pd.DataFrame]:
     """Load Wave 1 dataset, apply mandatory Patch #1 (coalesce) and Patch #2 (company_group_key)."""
-    with pd.ExcelFile(PATHS.wave1_xlsx) as xf:
-        raw_xl = xf.parse("combine_clean")
-        jsl_df = xf.parse("job_skill_level")
+    raw_xl = pd.read_excel(PATHS.wave1_xlsx, sheet_name="combine_clean")
     supp = pd.read_csv(PATHS.wave1_supp_csv)
 
     assert (
@@ -773,8 +732,8 @@ def load_wave1_datasets() -> dict[str, pd.DataFrame]:
         h["company_type"],
     )
 
-    # Enrich multi-layer skills
-    h = _enrich_skills_from_wave1(h, jsl_df)
+    # Enrich multi-layer skills (pure 203-skill dictionary)
+    h = _enrich_skills_from_wave1(h)
     h["role_group"] = h["role_group"].fillna("other").astype(str)
     h["level_norm"] = h["level_norm"].fillna("unknown").astype(str)
     h["work_mode_clean"] = h["work_mode_clean"].fillna("unknown").astype(str)
@@ -867,14 +826,11 @@ def _extract_skills_for_df(
     out["skills_all"] = skills_all_l
     out["skills_required"] = skills_req_l
     out["skills_preferred"] = skills_pref_l
-    out["skills_advanced"] = [[] for _ in range(len(out))]
     out["skill_categories"] = cats_l
     out["n_skills_total"] = n_tot
     out["n_skills_tech"] = n_tech
     out["n_skills_required"] = n_req
     out["n_skills_preferred"] = n_pref
-    out["n_skills_advanced"] = 0
-    out["total_match_weight"] = [float(x) for x in n_tot]
     return out
 
 

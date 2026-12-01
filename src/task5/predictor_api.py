@@ -36,7 +36,6 @@ DRIVER_LABELS = {
     "n_skills_total": "Tổng số kỹ năng yêu cầu",
     "n_skills_tech": "Số kỹ năng chuyên môn IT",
     "n_skills_required": "Số kỹ năng bắt buộc",
-    "total_match_weight": "Trọng số độ sâu kỹ năng",
     "jd_log_len": "Độ chi tiết của bản mô tả công việc",
     "is_net": "Hình thức lương Net",
     "kw_senior": "Từ khóa Senior trong tiêu đề",
@@ -223,8 +222,6 @@ class SalaryIntervalPredictor:
             "n_skills_tech": tech_cnt,
             "n_skills_required": len(skills),
             "n_skills_preferred": 0,
-            "n_skills_advanced": 0,
-            "total_match_weight": float(len(skills)),
         }])
 
     def _predict_single_df(

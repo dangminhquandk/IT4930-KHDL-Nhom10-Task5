@@ -372,18 +372,13 @@ class SalaryFeaturePipeline(BaseEstimator, TransformerMixin):
             n_tech = pd.to_numeric(df["n_skills_tech"], errors="coerce").fillna(0.0).to_numpy()
             n_req = pd.to_numeric(df["n_skills_required"], errors="coerce").fillna(0.0).to_numpy()
             n_pref = pd.to_numeric(df["n_skills_preferred"], errors="coerce").fillna(0.0).to_numpy()
-            n_adv = pd.to_numeric(df["n_skills_advanced"], errors="coerce").fillna(0.0).to_numpy() if "n_skills_advanced" in df.columns else np.zeros(n)
-            w_raw = pd.to_numeric(df["total_match_weight"], errors="coerce").to_numpy(dtype=float) if "total_match_weight" in df.columns else n_tot
-            w_tot = np.where(np.isnan(w_raw), n_tot, w_raw)
             req_ratio = n_req / np.maximum(1.0, n_tot)
-            parts.append(np.column_stack([n_tot, n_tech, n_req, n_pref, n_adv, w_tot, req_ratio]))
+            parts.append(np.column_stack([n_tot, n_tech, n_req, n_pref, req_ratio]))
             names.extend([
                 "n_skills_total",
                 "n_skills_tech",
                 "n_skills_required",
                 "n_skills_preferred",
-                "n_skills_advanced",
-                "total_match_weight",
                 "required_skill_ratio",
             ])
 

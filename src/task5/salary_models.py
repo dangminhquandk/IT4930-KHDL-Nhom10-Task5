@@ -654,7 +654,7 @@ class BlendedQuantileEnsemble(BaseEstimator):
             res = minimize(
                 obj,
                 x0=prior_w,
-                bounds=[(0.10, 0.80)] * 3,
+                bounds=[(0.20, 0.45)] * 3,
                 constraints={"type": "eq", "fun": lambda w: np.sum(w) - 1.0},
             )
             self.weights_[j] = res.x if res.success else prior_w
@@ -741,53 +741,24 @@ class ConformalQuantileWrapper(BaseEstimator):
                     cal_pred[va_idx] = m_fold.predict_log_quantiles(X_arr[va_idx])
             y_cal = y
 
-        lo_cal = np.minimum(cal_pred[:, 0], cal_pred[:, 1])
-        hi_cal = np.maximum(cal_pred[:, 2], cal_pred[:, 1])
-        scores = np.maximum(lo_cal - y_cal, y_cal - hi_cal)
-        n_c = len(scores)
+        cal_m = enforce_monotonic_quantiles(np.exp(cal_pred))
+        ym_cal = np.exp(y_cal)
+        scores_m = np.maximum(cal_m[:, 0] - ym_cal, ym_cal - cal_m[:, 2])
+        n_c = len(scores_m)
         q_level = min(0.99, max(0.01, (1.0 - self.alpha) * (1.0 + 1.0 / n_c)))
-        self.q_margin_ = float(np.quantile(scores, q_level))
-
-        widths_cal = np.maximum(0.08, hi_cal - lo_cal)
-        scores_scaled = scores / widths_cal
-        q_scaled = float(np.quantile(scores_scaled, q_level))
-
-        w_add = winkler_score(
-            np.exp(y_cal),
-            np.clip(np.exp(lo_cal - self.q_margin_), SAL_MIN_M, SAL_MAX_M),
-            np.clip(np.exp(hi_cal + self.q_margin_), SAL_MIN_M, SAL_MAX_M),
-            self.alpha,
-        )
-        w_scl = winkler_score(
-            np.exp(y_cal),
-            np.clip(np.exp(lo_cal - q_scaled * widths_cal), SAL_MIN_M, SAL_MAX_M),
-            np.clip(np.exp(hi_cal + q_scaled * widths_cal), SAL_MIN_M, SAL_MAX_M),
-            self.alpha,
-        )
-        if w_scl < w_add:
-            self.scaling_mode_ = "width_scaled"
-            self.q_factor_ = q_scaled
-        else:
-            self.scaling_mode_ = "additive"
-            self.q_factor_ = self.q_margin_
+        self.q_margin_m_ = float(np.quantile(scores_m, q_level))
+        self.scaling_mode_ = "mvnd_additive"
+        self.q_factor_ = self.q_margin_m_
         return self
 
-    def predict_log_quantiles(self, X: np.ndarray) -> np.ndarray:
-        raw = self.model_.predict_log_quantiles(X)
-        lo = np.minimum(raw[:, 0], raw[:, 1])
-        hi = np.maximum(raw[:, 2], raw[:, 1])
-        mid = raw[:, 1]
-        if self.scaling_mode_ == "width_scaled":
-            w = np.maximum(0.08, hi - lo)
-            adj = self.q_factor_ * w
-        else:
-            adj = self.q_factor_
-        lo_c = np.minimum(lo - adj, mid)
-        hi_c = np.maximum(hi + adj, mid)
-        return np.column_stack([lo_c, mid, hi_c])
-
     def predict_quantiles(self, X: np.ndarray) -> np.ndarray:
-        return enforce_monotonic_quantiles(np.exp(self.predict_log_quantiles(X)))
+        raw_m = enforce_monotonic_quantiles(np.exp(self.model_.predict_log_quantiles(X)))
+        lo_c = np.minimum(raw_m[:, 0] - self.q_margin_m_, raw_m[:, 1])
+        hi_c = np.maximum(raw_m[:, 2] + self.q_margin_m_, raw_m[:, 1])
+        return enforce_monotonic_quantiles(np.column_stack([lo_c, raw_m[:, 1], hi_c]))
+
+    def predict_log_quantiles(self, X: np.ndarray) -> np.ndarray:
+        return np.log(self.predict_quantiles(X))
 
 
 def compute_regularization_paths(
