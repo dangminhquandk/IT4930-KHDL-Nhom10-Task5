@@ -38,7 +38,7 @@
 ## 2. Biểu diễn Đặc trưng & Cơ sở Toán học trong Phạm vi Slide Môn học
 
 ### 2.1 Kiến trúc Đặc trưng 4 Khối (Fit 100% trong từng Fold — Zero Leakage)
-Tất cả phép biến đổi nằm trong [`SalaryFeaturePipeline`](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/src/task5/features.py), tạo **`300` đặc trưng đầu vào** trên toàn Wave 1 (chặn cứng `FORBIDDEN_LEAKAGE_COLS` và biến chứa số tiền; dùng thuần từ điển **203 kỹ năng chuẩn** `skills_rerun`):
+Tất cả phép biến đổi nằm trong [`SalaryFeaturePipeline`](../../src/task5/features.py), tạo **`300` đặc trưng đầu vào** trên toàn Wave 1 (chặn cứng `FORBIDDEN_LEAKAGE_COLS` và biến chứa số tiền; dùng thuần từ điển **203 kỹ năng chuẩn** `skills_rerun`):
 - **Khối A (Core Metadata):** One-hot `role_group`, `level_norm`, `city3`, `site`, `exp_bin`; thứ tự `level_rank`, `exp_min_imputed` (trung vị phân tầng theo `level_norm` trong train fold), cờ `exp_missing`, `is_net`.
 - **Khối B (Company & Language Context):** `company_type`, `work_mode_clean`, `company_size_band`, `n_provinces`, `jd_log_len`, bộ phát hiện JD tiếng Anh (`is_english_jd`, `english_stopword_ratio`), và **Empirical Bayes Target Encoding** (`role × level`, `role × city`, `role × company_type`, độ trơn $m=10$) tính **out-of-fold 5-fold GroupKFold nội bộ** trên train fold để chống rò rỉ nhãn.
 - **Khối C (Multi-Layer Skills + `TruncatedSVD` — `L4` Slides 60–68):** Đếm kỹ năng đa tầng thuần từ bộ 203 kỹ năng (`n_skills_total`, `n_skills_tech`, `n_skills_required`, `n_skills_preferred`, `required_skill_ratio`), đếm theo nhóm `category`, nhị phân hóa kỹ năng phổ biến (`freq >= 15`), và **`TruncatedSVD(12 thành phần)`** trên ma trận TF-IDF 203 kỹ năng (giải thích `29,19%` phương sai chuẩn hóa).
@@ -56,7 +56,7 @@ Biến đổi $z = \log(\text{salary\_mid\_m})$ giảm **Skewness từ `1,735` x
 
 ## 3. Đánh giá Mô hình 5a trên 6 Trục `L12` (Nested GroupKFold & Wave 2 OOT)
 
-Bảng chi tiết đầy đủ xem tại [5a_1_model_comparison_cv.csv](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/outputs/task5/tables/5a_1_model_comparison_cv.csv) và workbook [bang_task5.xlsx](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/outputs/task5/bang_task5.xlsx):
+Bảng chi tiết đầy đủ xem tại [5a_1_model_comparison_cv.csv](tables/5a_1_model_comparison_cv.csv) và workbook [bang_task5.xlsx](bang_task5.xlsx):
 
 | Mô hình | MAE (tr) | MdAE (tr) | $R^2_{\log}$ | Mean Pinball | Cov 80% | Width (tr) | Winkler 80% | $\Delta$ MAE vs Baseline (95% CI, $p$) |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
@@ -97,16 +97,16 @@ Bảng chi tiết đầy đủ xem tại [5a_1_model_comparison_cv.csv](file:///
 
 | Module / File | Vai trò chính & Lớp / Hàm cốt lõi |
 |---|---|
-| [config.py](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/src/task5/config.py) | `PATHS`, `SEED=42`, bảng màu đồng bộ Task 4a, `FORBIDDEN_LEAKAGE_COLS`. |
-| [data_loader.py](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/src/task5/data_loader.py) | `load_wave1_datasets()` (Bản vá #1 & #2), `load_wave2_and_panel()`, `load_itviec_pdf_benchmarks()`. |
-| [features.py](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/src/task5/features.py) | `SalaryFeaturePipeline` (4 khối A–D, OOF Target Encoding, `TruncatedSVD(12)`). |
-| [salary_models.py](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/src/task5/salary_models.py) | `HierarchicalCellMedianModel`, `LinearResidualQuantileModel`, `LinearQuantileRegressorModel`, `DecisionTreeQuantileModel`, `QuantileRandomForestModel`, `LightGBMQuantileModel`, `BlendedQuantileEnsemble`, `ConformalQuantileWrapper`. |
-| [salary_eval.py](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/src/task5/salary_eval.py) | `run_task5a_evaluation()`, `cluster_bootstrap_ci_and_pval()`, `compute_salary_metrics()`. |
-| [predictor_api.py](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/src/task5/predictor_api.py) | **`SalaryIntervalPredictor`** (`predict_from_structured`, `predict_from_raw_jd`) — dành riêng cho **App Task 6b**. |
-| [demand_analysis.py](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/src/task5/demand_analysis.py) | `build_demand_cube()`, `analyze_time_series_and_signals()`, `benjamini_hochberg()`. |
-| [demand_forecast.py](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/src/task5/demand_forecast.py) | `run_demand_forecasting()` (Naive, MA3, SES, Damped Holt, Poisson GLM, Ridge AR + 2-layer backtest). |
-| [plotting.py](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/src/task5/plotting.py) | `generate_all_figures()` xuất 12 biểu đồ PNG DPI 180. |
-| [run_all.py](file:///Users/quandkh/Documents/Learning%20Hub/KHDL/src/task5/run_all.py) | CLI tái lập trọn gói tạo `tables/*.csv`, `bang_task5.xlsx`, `summary_task5.json`, `models/`, `figures/`. |
+| [config.py](../../src/task5/config.py) | `PATHS`, `SEED=42`, bảng màu đồng bộ Task 4a, `FORBIDDEN_LEAKAGE_COLS`. |
+| [data_loader.py](../../src/task5/data_loader.py) | `load_wave1_datasets()` (Bản vá #1 & #2), `load_wave2_and_panel()`, `load_itviec_pdf_benchmarks()`. |
+| [features.py](../../src/task5/features.py) | `SalaryFeaturePipeline` (4 khối A–D, OOF Target Encoding, `TruncatedSVD(12)`). |
+| [salary_models.py](../../src/task5/salary_models.py) | `HierarchicalCellMedianModel`, `LinearResidualQuantileModel`, `LinearQuantileRegressorModel`, `DecisionTreeQuantileModel`, `QuantileRandomForestModel`, `LightGBMQuantileModel`, `BlendedQuantileEnsemble`, `ConformalQuantileWrapper`. |
+| [salary_eval.py](../../src/task5/salary_eval.py) | `run_task5a_evaluation()`, `cluster_bootstrap_ci_and_pval()`, `compute_salary_metrics()`. |
+| [predictor_api.py](../../src/task5/predictor_api.py) | **`SalaryIntervalPredictor`** (`predict_from_structured`, `predict_from_raw_jd`) — dành riêng cho **App Task 6b**. |
+| [demand_analysis.py](../../src/task5/demand_analysis.py) | `build_demand_cube()`, `analyze_time_series_and_signals()`, `benjamini_hochberg()`. |
+| [demand_forecast.py](../../src/task5/demand_forecast.py) | `run_demand_forecasting()` (Naive, MA3, SES, Damped Holt, Poisson GLM, Ridge AR + 2-layer backtest). |
+| [plotting.py](../../src/task5/plotting.py) | `generate_all_figures()` xuất 12 biểu đồ PNG DPI 180. |
+| [run_all.py](../../src/task5/run_all.py) | CLI tái lập trọn gói tạo `tables/*.csv`, `bang_task5.xlsx`, `summary_task5.json`, `models/`, `figures/`. |
 
 ```python
 from src.task5.predictor_api import SalaryIntervalPredictor
